@@ -1,11 +1,18 @@
 <script lang="ts">
   /** Fiche d'une règle : explication, tableau, exceptions, erreurs, exemples, prononciation, glossaire. */
+  import { onMount } from 'svelte';
   import { course } from '../lib/course.svelte';
   import type { GlossaryEntry, Rule } from '../lib/content/types';
   import { inline, renderMarkdown } from '../lib/markdown';
+  import { fitTable } from '../lib/fitTable';
+  import { preloadSound } from '../lib/recordings.svelte';
+  import { cleanForSpeech } from '../lib/speech.svelte';
   import Speak from './Speak.svelte';
 
   let { rule, glossary }: { rule: Rule; glossary: GlossaryEntry[] } = $props();
+
+  // les sons de la leçon se chargent pendant la lecture : le premier 🔊 répond tout de suite
+  onMount(() => rule.examples.forEach((e) => preloadSound(cleanForSpeech(e.target))));
 
   const terms = $derived(
     (rule.glossary_terms ?? []).map((id) => glossary.find((g) => g.id === id)).filter((g): g is GlossaryEntry => !!g),
@@ -36,7 +43,7 @@
   {#each [rule.forms_table, ...(rule.more_tables ?? [])] as table, t (t)}
     <div class="carte">
       {#if table.caption}<h3>{table.caption}</h3>{/if}
-      <div class="tableau">
+      <div class="tableau" use:fitTable>
         <table>
           <thead><tr>{#each table.headers as h, i (i)}<th>{h}</th>{/each}</tr></thead>
           <tbody>
@@ -44,15 +51,16 @@
               <tr>
                 {#each row as cell, c (c)}
                   {#if table.target_columns?.includes(c)}
-                    <td lang={course.language} class:nowrap={cell.length <= 24}>{@html inline(cell)}<Speak text={cell} compact /></td>
+                    <td class="ecoutable" lang={course.language} data-titre={table.headers[c]} class:nowrap={!/\s/.test(cell.trim())}>{@html inline(cell)}<Speak text={cell} compact /></td>
                   {:else}
-                    <td>{@html inline(cell)}</td>
+                    <td data-titre={table.headers[c]}>{@html inline(cell)}</td>
                   {/if}
                 {/each}
               </tr>
             {/each}
           </tbody>
         </table>
+        {#if table.target_columns?.length}<p class="muted petit toucher">Touche un mot souligné pour l'écouter.</p>{/if}
       </div>
     </div>
   {/each}
@@ -115,7 +123,7 @@
 
 <style>
   .petit { font-size: 0.9rem; }
-  /* mot court et icône sur la même ligne ; les cellules longues passent à la ligne */
+  /* un mot seul et son icône restent sur la même ligne ; une phrase passe à la ligne */
   .nowrap { white-space: nowrap; }
   .exemples li, .erreurs li { margin-bottom: 10px; }
   .barre { border: 2px solid var(--rouge); border-radius: 6px; padding: 0 4px; }

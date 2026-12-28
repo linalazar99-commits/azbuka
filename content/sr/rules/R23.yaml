@@ -1,0 +1,56 @@
+id: R23
+title: 'Imperativul: дођи, читајте, немој да касниш'
+level: A2
+order: 23
+prerequisites: [R20]
+review_status: a_relire
+glossary_terms: [imperativ, aspect]
+explanation: |
+  Imperativul se face de la forma „ei” a prezentului, fără ultima vocală:
+
+  - rămâne un **ј** → nu se mai adaugă nimic: **читају** → **читај!**
+  - rămâne altă consoană → **-и**: **раде** → **ради!**, **пишу** → **пиши!**
+
+  Pentru mai multe persoane sau politicos, adaugi **-те**: **читајте!**, **радите!** Pentru „hai să”, adaugi **-мо**: **радимо!**
+
+  **Interdicția** se face cu **немој** (tu) sau **немојте** (voi), urmat de **да** + prezent ori de infinitiv: **Немој да касниш!** = **Немој каснити!** (Nu întârzia!)
+
+  Cu un verb imperfectiv poți spune și **не** + imperativ: **Не брини!** (Nu-ți face griji!), **Не питај!** (Nu întreba!). Cu un perfectiv folosești **немој**; excepție foarte folosită: **Не заборави!** (Nu uita!)
+forms_table:
+  caption: Formele imperativului
+  target_columns: [0, 1, 2]
+  headers: [Infinitiv, tu, voi / dumneavoastră, Înseamnă]
+  rows:
+  - [читати, читај, читајте, a citi]
+  - [радити, ради, радите, a lucra]
+  - [писати, пиши, пишите, a scrie]
+  - [доћи, дођи, дођите, a veni]
+  - [ићи, иди, идите, a merge]
+  - [рећи, реци, реците, a spune]
+  - [помоћи, помози, помозите, a ajuta]
+  - [дати, дај, дајте, a da]
+  - [бити, буди, будите, a fi]
+exceptions:
+- 'Pentru o singură cerere folosești de obicei perfectivul: **Купи хлеб!** Pentru interdicții, cel mai des imperfectivul: **Немој да купујеш хлеб!** După **немој** poate apărea și perfectivul, pentru o singură situație: **Немој да дођеш касно!**'
+- '**Реци**, **помози** și **буди** sunt neregulate: se învață pe de rost.'
+- '**Хајде да** + prezent înseamnă „hai să”: **Хајде да идемо!**'
+- 'Pentru „el” sau „ei” folosești **нека**: **Нека дође.** (Să vină.)'
+- '**Молим те** (te rog) sau **молим Вас** (vă rog) face cererea politicoasă.'
+typical_errors:
+- wrong: Не дођи касно!
+  right: Немој да дођеш касно!
+  why: Cu un verb perfectiv, interdicția se face cu немој.
+- wrong: Читаји!
+  right: Читај!
+  why: După ј nu se mai adaugă -и.
+examples:
+- target: Дођи у пет!
+  translation: Vino la cinci!
+- target: Немој да бринеш.
+  translation: Nu-ți face griji.
+- target: Молим Вас, говорите спорије.
+  translation: Vă rog, vorbiți mai rar.
+- target: Реци ми истину.
+  translation: Spune-mi adevărul.
+- target: Хајде да идемо!
+  translation: Hai să mergem!

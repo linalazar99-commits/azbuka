@@ -1,0 +1,57 @@
+id: R31
+title: 'Trei feluri de „dacă”: ако, кад бих, да сам'
+level: B2
+order: 31
+prerequisites: [R27]
+review_status: a_relire
+glossary_terms: [conditional, viitor_doi]
+explanation: |
+  Româna folosește „dacă” peste tot. Sârba alege cuvântul după cât de reală este condiția:
+
+  - **posibilă, în viitor** → **ако** + prezent sau viitorul II: **Ако будеш имао времена, дођи.** (Dacă vei avea timp, vino.);
+  - **imaginară, acum** → **кад** + condițional: **Кад бих имао времена, дошао бих.** (Dacă aș avea timp, aș veni.);
+  - **nerealizată, în trecut** → **да** + trecut: **Да сам имао времена, дошао бих.** (Dacă aș fi avut timp, aș fi venit.)
+
+  **Viitorul II** se face cu **будем, будеш, буде…** și participiul de la trecut. El apare doar în propoziții secundare, după **ако**, **кад**, **чим**…
+forms_table:
+  caption: Cele trei condiții
+  target_columns: [1]
+  headers: [Condiția, Exemplu, Înseamnă]
+  rows:
+  - [posibilă, 'Ако пада киша, остајем код куће.', 'Dacă plouă, rămân acasă.']
+  - ['posibilă, în viitor', 'Ако будем могла, доћи ћу.', 'Dacă voi putea, voi veni.']
+  - [imaginară, 'Кад бих могла, дошла бих.', 'Dacă aș putea, aș veni.']
+  - [nerealizată, 'Да сам могла, дошла бих.', 'Dacă aș fi putut, aș fi venit.']
+more_tables:
+- caption: 'Viitorul II: радити'
+  target_columns: [1, 2]
+  headers: [Persoana, Masculin, Feminin]
+  rows:
+  - [eu, будем радио, будем радила]
+  - [tu, будеш радио, будеш радила]
+  - [el / ea, буде радио, буде радила]
+  - [noi, будемо радили, будемо радиле]
+  - [voi, будете радили, будете радиле]
+  - [ei / ele, буду радили, буду радиле]
+exceptions:
+- 'După **ако** nu folosești viitorul cu **ћу** pentru o condiție: spui **ако дођеш** sau **ако будеш радио**.'
+- 'Viitorul II se face mai ales cu verbe imperfective. Cu un verb perfectiv, folosești prezentul: **Ако дођеш, јави ми.**'
+- '**Да** + prezent poate arăta și ceva imaginar, acum: **Да имам времена, дошао бих.** La fel cu „a fi”: **да си на мом месту** (dacă ai fi în locul meu).'
+typical_errors:
+- wrong: Ако ћеш доћи, јави ми.
+  right: Ако дођеш, јави ми.
+  why: După ако, condiția nu se spune cu ћеш.
+- wrong: Ако бих знао, рекао бих ти.
+  right: Кад бих знао, рекао бих ти.
+  why: Pentru o condiție imaginară, norma preferă кад.
+examples:
+- target: Ако пада киша, остаћемо код куће.
+  translation: Dacă plouă, vom rămâne acasă.
+- target: Кад бих знала одговор, рекла бих ти.
+  translation: Dacă aș ști răspunsul, ți l-aș spune.
+- target: Да сам знао, дошао бих раније.
+  translation: Dacă aș fi știut, aș fi venit mai devreme.
+- target: Ако будеш имала времена, јави се.
+  translation: Dacă vei avea timp, dă-mi un semn.
+- target: Шта би урадио да си на мом месту?
+  translation: Ce ai face dacă ai fi în locul meu?

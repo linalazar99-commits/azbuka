@@ -1,6 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Rule } from '../src/lib/content/types';
-import { filterLessons, lessonLevels, sortLessons } from '../src/lib/lessons';
+import { filterLessons, lessonLevels, loadLevelFilter, saveLevelFilter, sortLessons } from '../src/lib/lessons';
 
 const r = (id: string, level: string, order: number) => ({ id, level, order }) as unknown as Rule;
 const rules = [r('R05', 'A2', 5), r('R01', 'A1', 1), r('R06', 'A1', 6), r('R07', 'A2', 7), r('R02', 'A1', 2)];
@@ -18,5 +18,16 @@ describe('leçons', () => {
   });
   it('listent les niveaux présents', () => {
     expect(lessonLevels(rules)).toEqual(['A1', 'A2']);
+  });
+
+  afterEach(() => vi.unstubAllGlobals());
+  it('distinguent « rien choisi encore » et « tous les niveaux »', () => {
+    const kept = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => kept.get(k) ?? null, setItem: (k: string, v: string) => kept.set(k, v) });
+    expect(loadLevelFilter()).toBeNull();
+    saveLevelFilter(new Set());
+    expect(loadLevelFilter()).toEqual(new Set());
+    saveLevelFilter(new Set(['B2', 'C1']));
+    expect(loadLevelFilter()).toEqual(new Set(['B2', 'C1']));
   });
 });

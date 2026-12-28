@@ -1,0 +1,66 @@
+id: R39
+title: 'Fiecare verb cu cazul lui: бавити се спортом'
+level: C1
+order: 39
+prerequisites: [R25, R30]
+review_status: a_relire
+glossary_terms: [regim, caz, prepozitie]
+explanation: |
+  La nivel avansat, greșelile nu mai vin din terminații, ci din **cazul cerut de verb**. Româna folosește adesea o prepoziție sau un complement direct, iar sârba cere un anumit caz ori altă prepoziție.
+
+  Învață verbul ca pe un pachet: **бавити се + instrumental**, nu doar **бавити се**.
+
+  Un truc bun: reține întrebarea. **Чиме се бавиш?** (cu ce?) → **спортом**. **Чега се сећаш?** (de ce?) → **детињства**. **Коме верујеш?** (cui?) → **брату**.
+forms_table:
+  caption: Verbe fără prepoziție
+  target_columns: [0, 2]
+  headers: [Verbul, Cazul, Exemplu, Înseamnă]
+  rows:
+  - [бавити се, instrumental, бавити се спортом, a face sport]
+  - [управљати, instrumental, управљати фирмом, a conduce o firmă]
+  - [сећати се, genitiv, сећати се детињства, a-și aminti copilăria]
+  - [плашити се, genitiv, плашити се мрака, a se teme de întuneric]
+  - [одрећи се, genitiv, одрећи се шећера, a renunța la zahăr]
+  - [тицати се, genitiv, тицати се посла, a privi munca]
+  - [радовати се, dativ, радовати се путу, a se bucura că pleacă în călătorie]
+  - [дивити се, dativ, дивити се уметнику, a admira un artist]
+  - [сметати, dativ, сметати суседу, a deranja vecinul]
+  - [претити, dativ, претити суседу, a amenința vecinul]
+  - [тежити, dativ, тежити савршенству, a tinde spre perfecțiune]
+  - [располагати, instrumental, располагати временом, a dispune de timp]
+  - [лишити се, genitiv, лишити се удобности, a se lipsi de confort]
+more_tables:
+- caption: Verbe cu prepoziție
+  target_columns: [0, 2]
+  headers: [Verbul, Cazul, Exemplu, Înseamnă]
+  rows:
+  - [зависити од, genitiv, зависити од времена, a depinde de vreme]
+  - [састојати се од, genitiv, састојати се од делова, a fi format din părți]
+  - [навићи (се) на, acuzativ, навићи се на буку, a se obișnui cu zgomotul]
+  - [утицати на, acuzativ, утицати на здравље, a influența sănătatea]
+  - [учествовати у, locativ, учествовати у разговору, a participa la discuție]
+  - [инсистирати на, locativ, инсистирати на детаљима, a insista asupra detaliilor]
+  - [оскудевати у, locativ, оскудевати у води, a duce lipsă de apă]
+  - [суочити се с, instrumental, суочити се с проблемом, a se confrunta cu o problemă]
+exceptions:
+- 'Substantivele păstrează adesea construcția verbului: **утицај на здравље** (influența asupra sănătății), **учешће у разговору** (participarea la discuție). Uneori însă construcția se schimbă: **сећати се детињства** → **сећање на детињство**; **плашити се мрака** → **страх од мрака**.'
+- 'Diferența o face **се**. Cu **се**, dativ: **Обрадовала сам се поклону.** (M-am bucurat de cadou.) Fără **се**, acuzativ: **Обрадовала си ме.** (M-ai bucurat.)'
+typical_errors:
+- wrong: Сећам се то лето.
+  right: Сећам се тог лета.
+  why: Сећати се cere genitivul.
+- wrong: Навикла сам са буком.
+  right: Навикла сам на буку.
+  why: Навићи (cu sau fără се) cere на + acuzativ, nu „cu” ca în română.
+examples:
+- target: Чиме се бавите?
+  translation: Cu ce vă ocupați?
+- target: То се тебе не тиче.
+  translation: Asta nu te privește.
+- target: Све зависи од времена.
+  translation: Totul depinde de vreme.
+- target: Радујем се твом доласку.
+  translation: Mă bucur că vii.
+  note: 'Literal: „mă bucur de venirea ta”.'
+- target: Навикла сам на буку.
+  translation: M-am obișnuit cu zgomotul.

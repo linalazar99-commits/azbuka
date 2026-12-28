@@ -22,6 +22,10 @@ def check_content(content: dict) -> list[str]:
     return []
 
 
+def check_sheets(content: dict, lexicon) -> list[str]:
+    return []
+
+
 def check_exercise(ex: dict, vocab, rep, order=None):
     return None
 

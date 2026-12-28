@@ -1,0 +1,50 @@
+id: R27
+title: 'Condiționalul: хтела бих, требало би'
+level: B1
+order: 27
+prerequisites: [R14, R19]
+review_status: a_relire
+glossary_terms: [conditional, participiu_activ, enclitic]
+explanation: |
+  „**Aș** vrea, **ai** vrea” se face cu **бих, би, би, бисмо, бисте, би** și participiul de la trecut: **Радио бих.** (Aș lucra.) O femeie spune **Радила бих.**
+
+  Îl folosești pentru:
+
+  - o cerere **politicoasă**: **Хтела бих кафу.** (Aș vrea o cafea.);
+  - o **dorință**: **Волео бих да путујем.** (Mi-ar plăcea să călătoresc.);
+  - un **sfat**: **Требало би да се одмориш.** (Ar trebui să te odihnești.)
+
+  **Бих** este o formă scurtă, deci stă pe locul al doilea. Negația este **не бих**, care poate sta și prima.
+forms_table:
+  caption: Радити la condițional
+  target_columns: [1, 2, 3]
+  headers: [Persoana, Masculin, Feminin, Negativ]
+  rows:
+  - [eu, радио бих, радила бих, не бих радио]
+  - [tu, радио би, радила би, не би радио]
+  - [el / ea, радио би, радила би, не би радио]
+  - [noi, радили бисмо, радиле бисмо, не бисмо радили]
+  - [voi, радили бисте, радиле бисте, не бисте радили]
+  - [ei / ele, радили би, радиле би, не би радили]
+exceptions:
+- În vorbirea de zi cu zi vei auzi **би** la toate persoanele. În scris, păstrează **бих**, **бисмо**, **бисте**.
+- '**Да** + condițional arată un scop, ca „ca să”: **Учим да бих положио испит.** (Învăț ca să trec examenul.)'
+- '**Радо** (cu plăcere) însoțește des condiționalul: **Радо бих дошао.**'
+typical_errors:
+- wrong: Ми би дошли.
+  right: Ми бисмо дошли.
+  why: La „noi”, forma corectă este бисмо.
+- wrong: Бих хтео кафу.
+  right: Хтео бих кафу.
+  why: Бих nu poate sta primul.
+examples:
+- target: Хтела бих да резервишем сто.
+  translation: Aș vrea să rezerv o masă.
+- target: Да ли бисте ми помогли?
+  translation: M-ați ajuta?
+- target: Радо бих дошао, али не могу.
+  translation: Aș veni cu plăcere, dar nu pot.
+- target: На твом месту не бих то урадила.
+  translation: În locul tău, n-aș face asta.
+- target: Требало би да се одмориш.
+  translation: Ar trebui să te odihnești.

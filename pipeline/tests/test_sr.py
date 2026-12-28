@@ -297,3 +297,23 @@ def test_nom_propre_trouve_dans_le_dictionnaire():
 def test_dictionnaire_avec_affixes_refuse():
     with pytest.raises(LexiconError):
         read_dic("1\nкафа/A\n")
+
+
+def test_mot_de_fiche_absent_du_dictionnaire_repere():
+    """La faute citée exprès (wrong), les terminaisons et les formes justifiées ne comptent pas."""
+    sheet = {"id": "R07", "explanation": "**градови**, terminaison **-ама**, п → пљ",
+             "typical_errors": [{"wrong": "гради", "right": "градова", "why": "x"}]}
+    lexicon = Lexicon(read_dic("2\nградови\nкућа\n"), {})
+    assert sr.check_sheets({"rules": [sheet], "glossary": []}, lexicon) == [
+        "fiche R07 : « градова » absent du dictionnaire de référence"]
+
+
+def test_programme_de_a1_a_c1():
+    """Chaque leçon s'appuie sur des leçons déjà vues, et les niveaux montent dans l'ordre du programme."""
+    rules = sorted(v.load_content(COURSE)["rules"], key=lambda r: r["order"])
+    seen, levels = set(), []
+    for rule in rules:
+        assert set(rule["prerequisites"]) <= seen, rule["id"]
+        seen.add(rule["id"])
+        levels.append(rule["level"])
+    assert levels == sorted(levels) and set(levels) == {"A1", "A2", "B1", "B2", "C1"}

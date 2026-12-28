@@ -1,0 +1,53 @@
+id: R37
+title: 'Aoristul: одох, стигосмо, рече'
+level: B2
+order: 37
+prerequisites: [R20]
+review_status: a_relire
+glossary_terms: [aorist, perfectiv]
+explanation: |
+  **Aoristul** este un trecut scurt, dintr-un singur cuvânt, ca „plecai” din română. Se face mai ales de la verbe **perfective**.
+
+  Terminațiile sunt **-х, –, –, -смо, -сте, -ше**: **написати** → **написах**. La verbele în **-ћи** apare un **о** înaintea lor: **доћи** → **дођох**, **отићи** → **одох**, **стићи** → **стигох**; la „tu” și „el, ea”, forma se termină în **-е**: **дође**. Înainte de acest **-е**, **г** devine **ж** și **к** devine **ч**: **стигох** → **стиже**, **рекох** → **рече**.
+
+  Îl întâlnești în două locuri:
+
+  - în **povești și romane**, pentru fapte care se succed repede: **Он уђе, погледа нас и изађе.**;
+  - în **vorbirea de zi cu zi**, pentru ceva care tocmai s-a întâmplat: **Стигосмо!** (Am ajuns!), **Заборавих!** (Am uitat!).
+
+  **Одох!** se spune chiar în clipa în care pleci: „Am plecat!”.
+
+  Pentru restul situațiilor, trecutul cu **сам** rămâne alegerea sigură.
+forms_table:
+  caption: Trei verbe la aorist
+  target_columns: [1, 2, 3]
+  headers: [Persoana, 'написати, a scrie', 'доћи, a veni', 'рећи, a spune']
+  rows:
+  - [eu, написах, дођох, рекох]
+  - [tu, написа, дође, рече]
+  - ['el, ea', написа, дође, рече]
+  - [noi, написасмо, дођосмо, рекосмо]
+  - [voi, написасте, дођосте, рекосте]
+  - ['ei, ele', написаше, дођоше, рекоше]
+exceptions:
+- 'La toate verbele, „tu” și „el, ea” au aceeași formă: **написа**, **дође**, **рече**. Contextul te ajută.'
+- '**Дође** poate fi și prezent (**да он дође**). În scris arată la fel; diferența se aude în accent.'
+- Formele **бих, би, бисмо, бисте**, pe care le știi de la condițional, sunt la origine aoristul verbului **бити**.
+typical_errors:
+- wrong: Они рекох истину.
+  right: Они рекоше истину.
+  why: La „ei”, terminația este -ше.
+- wrong: Ја дође касно.
+  right: Ја дођох касно.
+  why: La „eu”, terminația este -х.
+examples:
+- target: Одох ја, касно је.
+  translation: Eu am plecat, e târziu.
+- target: Стигосмо!
+  translation: Am ajuns!
+- target: Он уђе, погледа нас и изађе.
+  translation: El intră, se uită la noi și ieși.
+- target: Паде мрак.
+  translation: Se lăsă întunericul.
+- target: Заборавих кључеве!
+  translation: Mi-am uitat cheile!

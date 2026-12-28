@@ -1,0 +1,49 @@
+id: R43
+title: Ce pui la început, ce pui la sfârșit
+level: C1
+order: 43
+prerequisites: [R26]
+review_status: a_relire
+glossary_terms: [enclitic, subiect]
+explanation: |
+  Cazurile arată cine ce face, deci ordinea cuvintelor este **liberă**. Dar nu este întâmplătoare: ea arată **ce este nou**.
+
+  - La **început** stă ce știm deja sau despre ce vorbim.
+  - La **sfârșit** stă de obicei informația nouă, cea mai importantă.
+  - Când insiști sau faci un contrast, elementul important poate sta la început, rostit cu accent: **Теби то кажем, а не њему.**
+
+  **Марија је купила књигу.** răspunde la „Ce a cumpărat Marija?”. **Књигу је купила Марија.** răspunde la „Cine a cumpărat cartea?”.
+
+  Formele scurte (**је**, **сам**, **га**, **ми**…) stau de regulă pe locul al doilea, adică după primul cuvânt sau după primul grup. După o virgulă, numărătoarea începe din nou: **Моја сестра Марија, која живи у Нишу, купила је књигу.**
+forms_table:
+  caption: Aceeași propoziție, altă întrebare
+  target_columns: [0, 1]
+  headers: [Propoziția, Răspunde la, În română]
+  rows:
+  - [Марија је купила књигу., 'Шта је купила Марија?', Marija a cumpărat o carte.]
+  - [Књигу је купила Марија., 'Ко је купио књигу?', Cartea a cumpărat-o Marija.]
+  - [Марија је књигу купила., 'Шта је Марија урадила с књигом?', Marija a cumpărat cartea (nu a împrumutat-o).]
+  - [Јуче је Марија купила књигу., 'Шта је било јуче?', Ieri Marija a cumpărat o carte.]
+exceptions:
+- 'Verbul poate deschide propoziția când anunți ceva nou: **Долази зима.** (Vine iarna.), **Звонио је телефон.** (A sunat telefonul.)'
+- 'Forma lungă a pronumelui arată un contrast: **Њега сам срела, а не тебе.**'
+- 'Adjectivul sau posesivul pus după substantiv sună poetic ori afectiv: **мајко моја** (mamă dragă), **ноћи дуге** (nopți lungi).'
+- 'Pentru a deschide o temă folosești **што се тиче** + genitiv: **Што се мене тиче, слажем се.** (Cât despre mine, sunt de acord.)'
+typical_errors:
+- wrong: Књигу купила је Марија.
+  right: Књигу је купила Марија.
+  why: După Књигу nu este nicio pauză, deci је vine imediat după el.
+- wrong: Њега сам срела, а не те.
+  right: Њега сам срела, а не тебе.
+  why: Pentru contrast ai nevoie de forma lungă.
+examples:
+- target: Тај филм сам већ гледала.
+  translation: Filmul acela l-am văzut deja.
+- target: Кафу не пијем, али чај пијем.
+  translation: Cafea nu beau, dar ceai beau.
+- target: Долази зима.
+  translation: Vine iarna.
+- target: Теби то кажем, а не њему.
+  translation: Ție îți spun asta, nu lui.
+- target: Што се мене тиче, слажем се.
+  translation: În ce mă privește, sunt de acord.

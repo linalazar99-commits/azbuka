@@ -1,0 +1,48 @@
+id: R08
+title: 'A fi: сам, си, је, și negația нисам'
+level: A1
+order: 8
+prerequisites: [R07]
+review_status: a_relire
+glossary_terms: [infinitiv, enclitic, persoana]
+explanation: |
+  Verbul **бити** (a fi) are forme **scurte**, fără accent. Ele nu pot sta niciodată primele în propoziție. De obicei vin pe locul al doilea: **Ја сам Ана.** sau **Уморна сам.**
+
+  Pronumele (**ја**, **ти**…) nu este obligatoriu, ca în română: **Уморна сам** = Sunt obosită.
+
+  **Nu sunt** se spune cu un singur cuvânt: **нисам**, **ниси**, **није**… Aceste forme pot sta și la început.
+
+  **Întrebarea** începe cu **да ли**: **Да ли си уморан?** Răspunsul scurt folosește forma lungă: **Јесам.** (Da, sunt.) sau **Нисам.** (Nu, nu sunt.)
+forms_table:
+  caption: Prezentul verbului бити
+  target_columns: [1, 2, 3]
+  headers: [Persoana, Afirmativ, Negativ, Forma lungă]
+  rows:
+  - [eu, ја сам, нисам, јесам]
+  - [tu, ти си, ниси, јеси]
+  - ['el, ea', 'он је, она је', није, јесте]
+  - [noi, ми смо, нисмо, јесмо]
+  - [voi / dumneavoastră, ви сте, нисте, јесте]
+  - ['ei, ele', 'они су, оне су', нису, јесу]
+exceptions:
+- 'Cu o persoană căreia îi vorbești politicos folosești **ви сте**, la plural: **Да ли сте уморни?** În scris, Ви se scrie adesea cu literă mare.'
+- 'Adjectivul ține cont de persoana despre care vorbești: un bărbat spune despre el **Уморан сам**, o femeie spune **Уморна сам**.'
+- 'Mai există o formă de întrebare, cu forma lungă și **ли**: **Јеси ли уморан?** Înseamnă același lucru. La „el, ea” se spune **Је ли**: **Је ли уморан?** Este singurul loc în care **је** stă primul.'
+typical_errors:
+- wrong: Сам уморан.
+  right: Уморан сам.
+  why: Forma scurtă nu poate sta prima în propoziție.
+- wrong: Ја не сам лекар.
+  right: Ја нисам лекар.
+  why: 'Negația lui „a fi” este un singur cuvânt: нисам.'
+examples:
+- target: Ја сам Румунка, а ти?
+  translation: Eu sunt româncă, dar tu?
+- target: Нисмо код куће.
+  translation: Nu suntem acasă.
+- target: Да ли сте Ви лекар?
+  translation: Sunteți medic?
+- target: Они су Румуни.
+  translation: Ei sunt români.
+- target: Уморна сам.
+  translation: Sunt obosită.

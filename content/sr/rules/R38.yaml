@@ -1,0 +1,56 @@
+id: R38
+title: 'Timpurile povestirii: био је отишао, дошао би, беше'
+level: C1
+order: 38
+prerequisites: [R14, R27, R37]
+review_status: a_relire
+glossary_terms: [mai_mult_ca_perfect, imperfect, aorist]
+explanation: |
+  Un povestitor sârb nu folosește un singur trecut. El schimbă timpul ca să schimbe **ritmul**.
+
+  - **Mai-mult-ca-perfectul** arată ce se întâmplase înainte: **Воз је већ био отишао.** (Trenul plecase deja.)
+  - **Condiționalul** poate arăta un **obicei din trecut**: **Сваке суботе би нас бака чекала.** (În fiecare sâmbătă, bunica ne aștepta.)
+  - **Prezentul** aduce scena în fața ochilor: **Седим ја јуче у кафићу, кад улази он.**
+  - **Aoristul** grăbește acțiunea: **Он уђе и седе.**
+  - **Imperfectul** este rar și sună vechi sau solemn: **Беше то давно.** (Era demult.)
+forms_table:
+  caption: Același eveniment, alt efect
+  target_columns: [1]
+  headers: [Timpul, Exemplu, Efectul]
+  rows:
+  - [trecut obișnuit, Дошао је и сео., neutru]
+  - [mai-mult-ca-perfect, Већ је био дошао., înaintea altui fapt din trecut]
+  - [condițional, Дошао би и сео., obicei din trecut]
+  - [prezent narativ, И онда долази он и седа., scena este vie]
+  - [aorist, Дође и седе., 'acțiuni rapide, una după alta']
+more_tables:
+- caption: Imperfectul, doar de recunoscut
+  target_columns: [0, 1]
+  headers: [Forma, Astăzi, Înseamnă]
+  rows:
+  - [беше / бејаше, био је, era]
+  - [бејах / бех, био сам, eram]
+  - [имађаше, имао је, avea]
+  - [говораше, говорио је, vorbea]
+exceptions:
+- 'Mai-mult-ca-perfectul are trei părți: forma scurtă, **био, била, било** (plural **били, биле, била**) și participiul: **Она је била отишла.** Fără subiect, propoziția începe cu **била**, iar forma scurtă rămâne pe locul al doilea: **Била је отишла.** În vorbire, trecutul obișnuit cu **већ** este de obicei suficient: **Воз је већ отишао.**'
+- Basmele încep cu **Био једном један цар…** (A fost odată un împărat…), fără **је**.
+- '**Беше** se mai aude în vorbire: **Како оно беше?** (Cum era?). În literatură formează și mai-mult-ca-perfectul: **беше отишао** = **био је отишао**.'
+typical_errors:
+- wrong: Воз је већ отишао био.
+  right: Воз је већ био отишао.
+  why: În limba standard de azi, био stă înaintea participiului.
+- wrong: Сваког лета би долазимо.
+  right: Сваког лета бисмо долазили.
+  why: 'Obiceiul din trecut cere condiționalul întreg: бисмо + participiu.'
+examples:
+- target: Кад смо стигли, воз је већ био отишао.
+  translation: Când am ajuns, trenul plecase deja.
+- target: Сваке суботе би нас бака чекала с колачима.
+  translation: În fiecare sâmbătă, bunica ne aștepta cu prăjituri.
+- target: Седим ја јуче у кафићу, кад улази он.
+  translation: Stau eu ieri în cafenea, când intră el.
+- target: Беше то давно.
+  translation: Era demult.
+- target: Био једном један цар.
+  translation: A fost odată un împărat.

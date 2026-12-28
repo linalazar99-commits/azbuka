@@ -25,3 +25,44 @@
   term: consoană moale
   simple: "O consoană rostită cu mijlocul limbii lipit de cerul gurii, ca și cum ai pune un „i” foarte scurt după ea."
   example: "„ni” scurt, ca în „lasagna”"
+# Grammaire (leçons R07 et suivantes)
+- {id: adjectiv, term: adjectiv, simple: "Cuvântul care descrie: mare, nou, frumos. În sârbă se schimbă după gen, număr și caz.", example: "нов сат, нова књига"}
+- {id: infinitiv, term: infinitiv, simple: "Forma de dicționar a verbului, ca „a citi”. În sârbă se termină în -ти sau -ћи.", example: "читати, ићи"}
+- {id: persoana, term: persoană, simple: "Cine face acțiunea: eu, tu, el sau ea, noi, voi, ei sau ele. Finalul verbului o arată."}
+- {id: enclitic, term: formă scurtă (enclitic), simple: "Un cuvânt mic, fără accent, care se sprijină pe cuvântul dinaintea lui. De aceea nu poate sta primul în propoziție.", example: "сам, ћу, га, ми, се"}
+- {id: caz, term: caz, simple: "Forma pe care o ia substantivul după rolul lui în propoziție: cine face, pe cine, cui, cu ce. Sârba are șapte cazuri.", example: "књига, књигу, књиге"}
+- {id: nominativ, term: nominativ, simple: "Cazul celui care face acțiunea și forma din dicționar. Răspunde la „cine?” sau „ce?”.", example: "Сестра чита."}
+- {id: acuzativ, term: acuzativ, simple: "Cazul pentru „pe cine?” sau „ce?”. Arată și direcția, după у și на.", example: "Читам књигу."}
+- {id: genitiv, term: genitiv, simple: "Cazul pentru „al cui?”, pentru cantități, pentru ce lipsește și după multe prepoziții.", example: "чаша воде"}
+- {id: dativ, term: dativ, simple: "Cazul pentru „cui?”.", example: "Помажем брату."}
+- {id: instrumental, term: instrumental, simple: "Cazul pentru „cu cine?” și „cu ce?”.", example: "с мамом, аутобусом"}
+- {id: locativ, term: locativ, simple: "Cazul pentru locul unde te afli (у, на) și pentru „despre” (о). Apare mereu după o prepoziție.", example: "у школи"}
+- {id: prepozitie, term: prepoziție, simple: "Un cuvânt scurt pus înaintea substantivului: în, pe, cu, fără. În sârbă, fiecare cere un anumit caz; unele, ca у și на, cer două, după sens.", example: "без шећера"}
+- {id: insufletit, term: ființă sau lucru, simple: "La masculin, sârba face diferența între ființe (oameni, animale) și lucruri. Ea se vede la acuzativ.", example: "Видим брата. Видим телефон."}
+- {id: plural, term: plural, simple: "Forma pentru mai multe persoane sau lucruri.", example: "град, градови"}
+- {id: participiu_activ, term: participiu activ, simple: "Forma verbului folosită la trecut, ca „lucrat” din „am lucrat”. În sârbă arată și dacă vorbești despre un bărbat, o femeie sau mai mulți.", example: "радио, радила, радили"}
+- {id: participiu_pasiv, term: participiu pasiv, simple: "Forma care arată că lucrul a primit acțiunea, ca „scris” din „este scris”.", example: "написан, купљен"}
+- {id: aspect, term: aspect, simple: "Felul în care privești acțiunea: în desfășurare sau dusă până la capăt. În sârbă, fiecare variantă are verbul ei.", example: "читати, прочитати"}
+- {id: imperfectiv, term: imperfectiv, simple: "Verbul pentru o acțiune care durează, se repetă sau este în curs.", example: "куповати"}
+- {id: perfectiv, term: perfectiv, simple: "Verbul pentru o acțiune dusă până la capăt, o dată.", example: "купити"}
+- {id: comparativ, term: comparativ și superlativ, simple: "Formele pentru „mai mare” și „cel mai mare”.", example: "већи, највећи"}
+- {id: imperativ, term: imperativ, simple: "Forma pentru o cerere sau un ordin.", example: "Дођи!"}
+- {id: conditional, term: condițional, simple: "Forma pentru ce s-ar putea întâmpla sau ce ai vrea, ca „aș vrea”.", example: "хтела бих"}
+- {id: relativa, term: propoziție relativă, simple: "O propoziție care dă detalii despre un substantiv și începe cu „care”.", example: "жена која ради"}
+- {id: reflexiv, term: reflexiv, simple: "Arată că acțiunea se întoarce la cel care o face. Multe verbe au însă се fără acest sens: сећам се.", example: "Облачим се."}
+- {id: subiect, term: subiect, simple: "Cel care face acțiunea. În sârbă stă la nominativ.", example: "Ана чита."}
+- {id: viitor_doi, term: viitorul II, simple: "Un viitor folosit numai după „dacă”, „când” și cuvinte asemănătoare.", example: "ако будем радио"}
+- {id: vorbire_indirecta, term: vorbire indirectă, simple: "Când redai cu vorbele tale ce a spus altcineva.", example: "Рекла је да долази."}
+- {id: gerunziu, term: gerunziu, simple: "Formă care nu se schimbă și arată o a doua acțiune a aceluiași subiect, ca „citind”.", example: "читајући"}
+- {id: substantiv_verbal, term: substantiv verbal, simple: "Un substantiv făcut dintr-un verb, ca „cititul”.", example: "читање"}
+- {id: colectiv, term: numeral colectiv, simple: "Un număr special pentru grupuri de persoane, mai ales copii sau grupuri mixte.", example: "двоје деце"}
+- {id: aorist, term: aorist, simple: "Un trecut scurt, dintr-un singur cuvânt, asemănător cu „plecai”.", example: "одох, дође"}
+- {id: imperfect, term: imperfect, simple: "Un trecut vechi, pentru acțiuni care durau. Astăzi apare aproape numai în literatură.", example: "беше"}
+- {id: mai_mult_ca_perfect, term: mai-mult-ca-perfect, simple: "Un trecut dinaintea altui trecut, ca „plecase”.", example: "био је отишао"}
+- {id: regim, term: cazul cerut de verb, simple: "Fiecare verb cere un anumit caz sau o anumită prepoziție după el.", example: "бавити се спортом"}
+- {id: partitiv, term: genitiv partitiv, simple: "Genitivul care arată doar o parte din ceva, ca „niște”.", example: "Донеси хлеба."}
+- {id: particula, term: particulă, simple: "Un cuvânt mic care arată atitudinea celui care vorbește: mirare, speranță, îndoială, accent.", example: "ваљда, зар, баш"}
+- {id: registru, term: registru, simple: "Felul de a vorbi potrivit situației: familiar, standard sau oficial.", example: "паре, новац"}
+- {id: conector, term: conector, simple: "Un cuvânt care leagă ideile între ele: însă, de aceea, deși.", example: "међутим, стога"}
+- {id: idiom, term: expresie idiomatică, simple: "Un grup fix de cuvinte cu un sens propriu, care de obicei nu se traduce cuvânt cu cuvânt.", example: "правити од комарца магарца"}
+- {id: vocativ, term: vocativ, simple: "Cazul cu care chemi pe cineva sau i te adresezi.", example: "господине, госпођо"}

@@ -1,0 +1,59 @@
+id: R25
+title: 'Cazurile la plural: са пријатељима, много људи'
+level: B1
+order: 25
+prerequisites: [R11, R21, R24]
+review_status: a_relire
+glossary_terms: [caz, plural, genitiv]
+explanation: |
+  La plural, trei cazuri au **aceeași formă**: dativ, instrumental și locativ.
+
+  - masculin și neutru → **-има**: **градовима**, **селима**;
+  - feminin în **-а** → **-ама**: **књигама**;
+  - feminin în consoană → **-има**: **стварима**.
+
+  **Acuzativul** plural are **-е** la masculin (**градове**, **студенте**). La feminin și neutru este identic cu nominativul.
+
+  **Genitivul** plural se termină de obicei în **-а** lung: **градова**, **књига**, **села**. Îl folosești după **много**, **мало**, **колико** și după numerele de la 5 în sus: **много књига**.
+
+  Când ar rămâne două consoane greu de rostit la sfârșit, apare un **а** între ele: **сестра** → **сестара**, **писмо** → **писама**.
+forms_table:
+  caption: Substantivul la plural
+  target_columns: [1, 2, 3, 4]
+  headers: [Cazul, masculin, feminin, neutru, feminin în consoană]
+  rows:
+  - [nominativ, градови, књиге, села, ствари]
+  - [genitiv, градова, књига, села, ствари]
+  - [acuzativ, градове, књиге, села, ствари]
+  - ['dativ, instrumental, locativ', градовима, књигама, селима, стварима]
+more_tables:
+- caption: Adjectivul la plural
+  target_columns: [1, 2, 3]
+  headers: [Cazul, masculin, feminin, neutru]
+  rows:
+  - [nominativ, нови, нове, нова]
+  - [genitiv, нових, нових, нових]
+  - [acuzativ, нове, нове, нова]
+  - ['dativ, instrumental, locativ', новим, новим, новим]
+exceptions:
+- 'Femininele în consoană au genitivul plural în **-и**: **ствари**, **ноћи**. La fel și câteva masculine: **људи** (oameni), **сати** (ore), **месеци** (luni).'
+- '**Деца** se declină ca un feminin la singular: **без деце**, **видим децу**, **дајем деци**, **са децом**.'
+- '**Очи** (ochi), **уши** (urechi) și **руке** (mâini) au genitivele **очију**, **ушију**, **руку**.'
+typical_errors:
+- wrong: Разговарам са пријатељи.
+  right: Разговарам са пријатељима.
+  why: 'După са vine instrumentalul: -има.'
+- wrong: Имам пет сестра.
+  right: Имам пет сестара.
+  why: La genitiv plural apare un а între т și р.
+examples:
+- target: Познајем много људи.
+  translation: Cunosc mulți oameni.
+- target: Разговарамо с новим колегама.
+  translation: Vorbim cu noii colegi.
+- target: У великим градовима живот је скуп.
+  translation: În orașele mari viața este scumpă.
+- target: Купио сам нове ципеле.
+  translation: Mi-am cumpărat pantofi noi.
+- target: Деца се играју са псима.
+  translation: Copiii se joacă cu câinii.

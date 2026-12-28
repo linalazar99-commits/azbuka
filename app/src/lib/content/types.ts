@@ -15,7 +15,7 @@ export interface Table {
 export interface Rule {
   id: RuleId;
   title: string;
-  level: 'A1' | 'A2' | 'B1';
+  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
   order: number;
   prerequisites: RuleId[];
   explanation: string;

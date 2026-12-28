@@ -1,0 +1,58 @@
+id: R28
+title: 'Care: жена која ради, филм који гледам'
+level: B1
+order: 28
+prerequisites: [R24]
+review_status: a_relire
+glossary_terms: [relativa, caz]
+explanation: |
+  **Који** (care) leagă două propoziții. Pentru forma lui, întreabă-te două lucruri:
+
+  1. **Despre cine vorbești?** De aici vin genul și numărul: **човек који**, **жена која**, **село које**.
+  2. **Ce rol are în a doua propoziție?** De aici vine cazul: **жена коју познајем** (femeia **pe care** o cunosc), **жена с којом радим** (femeia **cu care** lucrez).
+
+  Spre deosebire de română, nu reiei complementul: „femeia pe care **o** cunosc” este simplu **жена коју познајем**.
+
+  Prepoziția stă înaintea lui **који**: **град у којем живим** (orașul în care locuiesc).
+forms_table:
+  caption: Који la singular
+  target_columns: [1, 2, 3]
+  headers: [Cazul, masculin, feminin, neutru]
+  rows:
+  - [nominativ, који, која, које]
+  - [genitiv, којег, које, којег]
+  - [dativ și locativ, којем, којој, којем]
+  - ['acuzativ, lucru', који, коју, које]
+  - ['acuzativ, ființă', којег, коју, које]
+  - [instrumental, којим, којом, којим]
+more_tables:
+- caption: Alte cuvinte de legătură
+  target_columns: [0, 2]
+  headers: [Cuvântul, Înseamnă, Exemplu]
+  rows:
+  - [што, ce / ceea ce, све што знам]
+  - [где, unde, место где радим]
+  - [чији, al cărui, човек чији син учи]
+  - [онај ко, cel care, онај ко пита]
+exceptions:
+- 'La plural: **људи који раде**, **жене које раде**, **села која волим**. În celelalte cazuri: **људи које познајем** (oamenii pe care îi cunosc), **пријатељи с којима путујем** (prietenii cu care călătoresc).'
+- 'Există și forme mai scurte, foarte folosite: **ког** în loc de **којег** și **ком** în loc de **којем**. Pentru o persoană se spune des și **кога**: **човек кога познајем**.'
+- 'Se pune virgulă doar dacă informația este în plus: **Мој брат, који живи у Бечу, долази сутра.**'
+typical_errors:
+- wrong: жена који ради
+  right: жена која ради
+  why: 'Genul vine de la жена: feminin.'
+- wrong: човек који познајем
+  right: човек којег познајем
+  why: '„Pe care îl cunosc”: човек este ființă, la acuzativ.'
+examples:
+- target: То је жена која ме је звала.
+  translation: Aceea este femeia care m-a sunat.
+- target: Где је књига коју сам ти дала?
+  translation: Unde este cartea pe care ți-am dat-o?
+- target: Град у којем живим није велик.
+  translation: Orașul în care locuiesc nu este mare.
+- target: Познајеш ли човека с којим разговара?
+  translation: Îl cunoști pe omul cu care vorbește?
+- target: Филм који смо гледали био је одличан.
+  translation: Filmul pe care l-am văzut a fost excelent.

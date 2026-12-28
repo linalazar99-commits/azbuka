@@ -153,6 +153,38 @@ def check_content(content: dict) -> list[str]:
     return problems
 
 
+# Formes justes que le dictionnaire ne connaît pas, et fragments cités dans une explication.
+SHEET_WORDS_OK = {
+    "написасте": "aoriste de написати, « vous » : forme régulière et rare",
+    "пљ": "groupe de lettres cité dans l'explication du passif (п → пљ)",
+}
+_SHEET_WORD = re.compile(r"(?<![\w-])[\u0400-\u04ff]{2,}(?![\w-])")  # pas les terminaisons (« -ама »)
+
+
+def _sheet_strings(node, key: str | None = None):
+    """Textes d'une fiche, sauf les fautes citées exprès (typical_errors.wrong)."""
+    if key == "wrong":
+        return
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for k, value in node.items():
+            yield from _sheet_strings(value, k)
+    elif isinstance(node, list):
+        for value in node:
+            yield from _sheet_strings(value)
+
+
+def check_sheets(content: dict, lexicon) -> list[str]:
+    """Chaque mot serbe des fiches et du glossaire existe dans le dictionnaire (il ne juge pas le sens)."""
+    problems = []
+    for item in [*content.get("rules", []), *content.get("glossary", [])]:
+        words = {w for text in _sheet_strings(item) for w in _SHEET_WORD.findall(text.replace("*", ""))}
+        problems += [f"fiche {item.get('id')} : « {w} » absent du dictionnaire de référence"
+                     for w in sorted(words) if w not in SHEET_WORDS_OK and not lexicon.exists(w)]
+    return problems
+
+
 def check_exercise(ex: dict, vocab: Vocabulary, rep: ExerciseReport, order: int | None = None):
     texts = [ex["target"], *(ex.get("choices") or []), *(ex.get("tokens") or [])]
     if ex["type"] in TARGET_ANSWER_TYPES:

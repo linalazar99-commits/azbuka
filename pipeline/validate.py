@@ -413,6 +413,8 @@ def run_course(course_dir: Path, args) -> int:
             print(f"[{course_dir.name}] {line}", file=sys.stderr)
         return 1 if problems or errors else 0
 
+    if lexicon is not None:
+        problems += lang.check_sheets(content, lexicon)
     print(f"=== Cours « {course_dir.name} »")
     print(report_text(problems, reports, content))
     if args.write and not problems:

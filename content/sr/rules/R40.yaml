@@ -1,0 +1,56 @@
+id: R40
+title: 'Genitivul cu nuanțe: немам појма, жена плавих очију'
+level: C1
+order: 40
+prerequisites: [R25]
+review_status: a_relire
+glossary_terms: [genitiv, partitiv]
+explanation: |
+  Genitivul face mai mult decât „al cui”. Vorbitorii nativi îl folosesc pentru nuanțe fine:
+
+  - **o parte din ceva**: **Донеси хлеба.** (Adu niște pâine.) Compară cu **Донеси хлеб.** (Adu pâinea.);
+  - **negație puternică**: **Немам појма.** (Habar n-am.), **Није рекао ни речи.** (N-a spus niciun cuvânt.);
+  - **o calitate**: **жена плавих очију** (o femeie cu ochi albaștri);
+  - **timpul**, pe care îl știi deja: **једног дана** (într-o zi), **прошле године** (anul trecut), **сваке суботе** (în fiecare sâmbătă);
+  - **a arăta ceva**: **Ево кључева!** (Uite cheile!)
+forms_table:
+  caption: Același cuvânt, două sensuri
+  target_columns: [0, 2]
+  headers: [Cu acuzativ sau nominativ, Înseamnă, Cu genitiv, Înseamnă]
+  rows:
+  - [Донеси хлеб., Adu pâinea., Донеси хлеба., Adu niște pâine.]
+  - [Попио је воду., A băut apa (toată)., Попио је воде., A băut niște apă.]
+  - [један дан, o zi (o singură zi), једног дана, într-o zi]
+  - [Нисам рекао ту реч., N-am spus cuvântul acela., Нисам рекао ни речи., N-am scos niciun cuvânt.]
+more_tables:
+- caption: Descrieri cu genitivul
+  target_columns: [0]
+  headers: [Expresia, Înseamnă]
+  rows:
+  - [човек доброг срца, un om cu inimă bună]
+  - [лекар великог искуства, un medic cu multă experiență]
+  - [човек средњих година, un om de vârstă mijlocie]
+  - [људи добре воље, oameni de bunăvoință]
+  - [младић високог раста, un tânăr înalt de statură]
+exceptions:
+- 'Genitivul de calitate cere un cuvânt înaintea substantivului: de obicei un adjectiv (**доброг срца**), uneori un posesiv: **девојка мојих година** (o fată de vârsta mea).'
+- Pentru **ево**, **ето** și **ено**, norma recomandă genitivul; în vorbire se aude și nominativul.
+- 'În vorbirea obișnuită, descrierile se fac și cu **са**: **жена са плавим очима**.'
+typical_errors:
+- wrong: Један дан ћеш разумети.
+  right: Једног дана ћеш разумети.
+  why: „Într-o zi”, nehotărât, se spune cu genitivul.
+- wrong: Немам појам.
+  right: Немам појма.
+  why: 'Expresia este fixă: negația cere genitivul.'
+examples:
+- target: Немам појма где је.
+  translation: Habar n-am unde este.
+- target: Донеси, молим те, хлеба и соли.
+  translation: Adu, te rog, niște pâine și sare.
+- target: Он је лекар великог искуства.
+  translation: Este un medic cu multă experiență.
+- target: Једног дана ћу ти све испричати.
+  translation: Într-o zi îți voi povesti totul.
+- target: Ево твог аутобуса!
+  translation: Uite autobuzul tău!

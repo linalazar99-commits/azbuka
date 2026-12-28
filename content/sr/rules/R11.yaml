@@ -1,0 +1,69 @@
+id: R11
+title: 'Pluralul: књиге, градови, деца'
+level: A1
+order: 11
+prerequisites: [R10]
+review_status: a_relire
+glossary_terms: [plural, nominativ]
+explanation: |
+  Pluralul se formează după gen:
+
+  - feminin în **-а** → **-е**: **књига** → **књиге**;
+  - feminin în consoană → **-и**: **ствар** → **ствари**;
+  - neutru → **-а**: **село** → **села**;
+  - masculin → **-и**: **студент** → **студенти**.
+
+  Masculinele scurte, de **o silabă**, primesc de obicei **-ови**: **град** → **градови**. După **ч, ш, ж, ћ, ђ, џ, ј, љ, њ** primesc de obicei **-еви**: **кључ** → **кључеви**.
+
+  Înainte de **-и**, trei consoane se schimbă: **к → ц**, **г → з**, **х → с**: **ученик** → **ученици**.
+
+  Adjectivul se schimbă și el: **нови градови**, **нове књиге**, **нова села**.
+forms_table:
+  caption: Pluralul regulat
+  target_columns: [1, 2, 3]
+  headers: [Genul, Singular, Plural, Cu adjectiv]
+  rows:
+  - [masculin, студент, студенти, нови студенти]
+  - [masculin scurt, град, градови, нови градови]
+  - ['masculin scurt în -ч, -ш, -ж…', кључ, кључеви, нови кључеви]
+  - [masculin în -к, ученик, ученици, нови ученици]
+  - [feminin, књига, књиге, нове књиге]
+  - [feminin în consoană, ствар, ствари, нове ствари]
+  - [neutru, село, села, нова села]
+more_tables:
+- caption: Plurale neregulate, de învățat pe de rost
+  target_columns: [0, 1]
+  headers: [Singular, Plural, Înseamnă]
+  rows:
+  - [човек, људи, om / oameni]
+  - [дете, деца, copil / copii]
+  - [брат, браћа, frate / frați]
+  - [око, очи, ochi]
+  - [уво, уши, ureche / urechi]
+  - [пас, пси, câine / câini]
+  - [отац, очеви, tată / tați]
+  - [дан, дани, zi / zile]
+  - [коњ, коњи, cal / cai]
+exceptions:
+- '**Деца** și **браћа** cer verbul la plural, dar adjectivul lor se termină în **-а**: **Моја деца су мала.**'
+- 'Unele masculine scurte primesc doar **-и**: **дани** (zile), **зуби** (dinți), **коњи** (cai), **пси** (câini).'
+- '**Очи** și **уши** sunt feminine la plural: **лепе очи**.'
+- 'Unele cuvinte au doar plural: **врата** (ușă), **кола** (mașină), **панталоне** (pantaloni). Verbul este la plural: **Врата су отворена.**'
+typical_errors:
+- wrong: Ови гради су велики.
+  right: Ови градови су велики.
+  why: Град are o singură silabă, deci primește -ови.
+- wrong: Моје деца су ту.
+  right: Моја деца су ту.
+  why: Cu деца, posesivul se termină în -а.
+examples:
+- target: Ово су моји родитељи.
+  translation: Aceștia sunt părinții mei.
+- target: Где су кључеви?
+  translation: Unde sunt cheile?
+- target: Моја деца су велика.
+  translation: Copiii mei sunt mari.
+- target: Ови градови су велики.
+  translation: Orașele acestea sunt mari.
+- target: Твоје књиге су нове.
+  translation: Cărțile tale sunt noi.

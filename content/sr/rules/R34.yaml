@@ -1,0 +1,57 @@
+id: R34
+title: 'Gerunziile: гледајући, завршивши'
+level: B2
+order: 34
+prerequisites: [R20]
+review_status: a_relire
+glossary_terms: [gerunziu, aspect]
+explanation: |
+  Sârba are două forme care nu se schimbă niciodată.
+
+  **1. Acțiuni în același timp**, ca „citind”. Iei forma „ei” a prezentului și adaugi **-ћи**: **читају** → **читајући**, **раде** → **радећи**. Se face de la verbe imperfective.
+
+  **2. Acțiune terminată înainte**, ca „după ce a terminat”. Înlocuiești **-ти** cu **-вши**: **завршити** → **завршивши**. La verbele în **-ћи** pornești de la trecut: **дошао** → **дошавши**. Se face de la verbe perfective și apare mai ales în scris.
+
+  **Regula de aur**: subiectul trebuie să fie **același** în ambele părți. În vorbire, sârbii preferă **док** (în timp ce) și **кад** (când): **Док је кувала, слушала је музику.**
+forms_table:
+  caption: Cum se formează
+  target_columns: [0, 1, 2]
+  headers: [Infinitiv, 'ei, ele', Gerunziu, Înseamnă]
+  rows:
+  - [читати, читају, читајући, citind]
+  - [радити, раде, радећи, lucrând]
+  - [гледати, гледају, гледајући, privind]
+  - [писати, пишу, пишући, scriind]
+  - [ићи, иду, идући, mergând]
+  - [знати, знају, знајући, știind]
+more_tables:
+- caption: Acțiunea terminată înainte
+  target_columns: [0, 1]
+  headers: [Infinitiv, Forma, Înseamnă]
+  rows:
+  - [завршити, завршивши, după ce a terminat]
+  - [прочитати, прочитавши, după ce a citit]
+  - [вратити се, вративши се, după ce s-a întors]
+  - [доћи, дошавши, după ce a venit]
+  - [рећи, рекавши, după ce a spus]
+exceptions:
+- '**Будући да** înseamnă „deoarece”: **Будући да касни, почећемо без њега.**'
+- 'Câteva gerunzii au devenit adjective și se schimbă după gen: **следећи** (următor), **одговарајући** (potrivit), **изненађујући** (surprinzător).'
+typical_errors:
+- wrong: Идући кући, почела је киша.
+  right: Док сам ишао кући, почела је киша.
+  why: 'Nu ploaia mergea acasă: subiectele sunt diferite, deci folosești док.'
+- wrong: завршећи
+  right: завршивши
+  why: 'Завршити este perfectiv: forma lui este în -вши.'
+examples:
+- target: Кувајући ручак, слушала је музику.
+  translation: Gătind prânzul, asculta muzică.
+- target: Не знајући шта да каже, ћутао је.
+  translation: Neștiind ce să spună, tăcea.
+- target: Завршивши посао, отишли су кући.
+  translation: După ce au terminat treaba, au plecat acasă.
+- target: Научила је језик гледајући филмове.
+  translation: A învățat limba uitându-se la filme.
+- target: Будући да касни, почећемо без њега.
+  translation: Deoarece întârzie, vom începe fără el.

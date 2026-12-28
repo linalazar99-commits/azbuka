@@ -1,0 +1,64 @@
+id: R09
+title: 'Prezentul verbelor: читам, радим, пишем'
+level: A1
+order: 9
+prerequisites: [R08]
+review_status: a_relire
+glossary_terms: [infinitiv, persoana]
+explanation: |
+  La prezent, verbele se împart în trei grupe, după vocala dinaintea terminației: **-а-**, **-и-** sau **-е-**. Terminațiile sunt aceleași peste tot, în afară de „ei”: **-м, -ш, –, -мо, -те**.
+
+  Infinitivul se termină în **-ти** (**читати**) sau, mai rar, în **-ћи** (**ићи**, a merge). El nu îți spune întotdeauna grupa. De aceea, învață verbul împreună cu forma „eu”: **писати, пишем**.
+
+  Negația este **не**, scris separat: **не радим**. Întrebarea se face cu **да ли**: **Да ли радиш?**
+
+  Prezentul arată și ce faci acum, și ce faci de obicei.
+forms_table:
+  caption: Cele trei grupe
+  target_columns: [1, 2, 3]
+  headers: [Persoana, 'читати, a citi', 'радити, a lucra', 'писати, a scrie']
+  rows:
+  - [eu, читам, радим, пишем]
+  - [tu, читаш, радиш, пишеш]
+  - ['el, ea', чита, ради, пише]
+  - [noi, читамо, радимо, пишемо]
+  - [voi, читате, радите, пишете]
+  - ['ei, ele', читају, раде, пишу]
+more_tables:
+- caption: Verbe foarte folosite
+  target_columns: [0, 1, 2]
+  headers: [Infinitiv, eu, 'ei, ele', Înseamnă]
+  rows:
+  - [знати, знам, знају, a ști]
+  - [спавати, спавам, спавају, a dormi]
+  - [волети, волим, воле, a iubi / a-i plăcea]
+  - [живети, живим, живе, a trăi / a locui]
+  - [учити, учим, уче, a învăța]
+  - [говорити, говорим, говоре, a vorbi]
+  - [ићи, идем, иду, a merge]
+  - [пити, пијем, пију, a bea]
+  - [јести, једем, једу, a mânca]
+  - [разумети, разумем, разумеју, a înțelege]
+exceptions:
+- La „ei”, grupa în **-а-** are **-ају**, grupa în **-и-** are **-е**, iar grupa în **-е-** are **-у**.
+- 'Două verbe foarte folosite au **-у** la „eu”: **могу** (pot) și **хоћу** (vreau).'
+- '**Разумети** este puțin diferit la „ei”: **разумеју**.'
+- '**Не** se scrie separat: **не знам**. Fac excepție **нисам** (nu sunt), **немам** (nu am) și **нећу** (nu vreau).'
+typical_errors:
+- wrong: Они радију.
+  right: Они раде.
+  why: Grupa în -и- are -е la „ei”.
+- wrong: Незнам.
+  right: Не знам.
+  why: Не se scrie separat de verb.
+examples:
+- target: Она учи српски.
+  translation: Ea învață sârba.
+- target: Где живиш?
+  translation: Unde locuiești?
+- target: Не разумем.
+  translation: Nu înțeleg.
+- target: Ујутру пијем чај.
+  translation: Dimineața beau ceai.
+- target: Да ли говорите румунски?
+  translation: Vorbiți românește?

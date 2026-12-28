@@ -31,11 +31,30 @@ def test_chaque_mot_et_chaque_exercice_a_son_texte():
 
 def test_enregistrements_livres_complets():
     """S'il y a des enregistrements dans le dépôt, il n'en manque aucun et chaque fichier existe."""
-    files = json.loads((audio.OUT / "index.json").read_text(encoding="utf-8"))
-    if not files:
+    sounds = audio.read_packs(audio.OUT)
+    if not sounds:
         pytest.skip("pas encore d'enregistrements : la voix de l'appareil est utilisée")
-    assert set(files) == set(audio.texts(load_content(audio.COURSE)))
-    assert all((audio.OUT / f).stat().st_size > 1000 for f in files.values())
+    assert set(sounds) == set(audio.texts(load_content(audio.COURSE)))
+    assert all(len(s) > 1000 for s in sounds.values())
+
+
+def test_paquets_par_lecon(tmp_path):
+    lessons = {"R01": {"б": "б", "а": "а"}, "R02": {"в": "в"}}
+    sounds = {"а": b"111", "б": b"22", "в": b"3"}
+    audio.write_packs(tmp_path, lessons, sounds)
+    assert (tmp_path / "R01.mp3").read_bytes() == b"11122"
+    assert json.loads((tmp_path / "index.json").read_text(encoding="utf-8")) == {
+        "а": ["R01.mp3", 0, 3], "б": ["R01.mp3", 3, 2], "в": ["R02.mp3", 0, 1]}
+    assert audio.read_packs(tmp_path) == sounds
+    audio.write_packs(tmp_path, {"R01": {"а": "а"}}, sounds)  # leçon vidée : son paquet disparaît
+    assert audio.read_packs(tmp_path) == {"а": b"111"} and not (tmp_path / "R02.mp3").exists()
+
+
+def test_un_texte_partage_est_range_dans_sa_premiere_lecon():
+    lessons = audio.lesson_texts(load_content(audio.COURSE))
+    keys = [k for mine in lessons.values() for k in mine]
+    assert len(keys) == len(set(keys))
+    assert "мама" in lessons["R01"]
 
 
 @pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="ffmpeg absent")

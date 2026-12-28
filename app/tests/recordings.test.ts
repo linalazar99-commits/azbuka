@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import type { ContentBundle } from '../src/lib/content/types';
-import { soundKey } from '../src/lib/recordings.svelte';
+import { type Clip, soundKey } from '../src/lib/recordings.svelte';
 import { cleanForSpeech } from '../src/lib/speech.svelte';
 
 const file = (f: string) => new URL(`../public/${f}`, import.meta.url);
@@ -10,7 +10,7 @@ const read = (f: string) => JSON.parse(readFileSync(file(f), 'utf-8'));
 /** Les textes sont listés par pipeline/audio.py ; on vérifie ici, avec le code de l'appli, qu'elle les retrouve tous. */
 describe('enregistrements livrés', () => {
   const bundle = read('content/sr.json') as ContentBundle;
-  const files = read('audio/index.json') as Record<string, string>;
+  const files = read('audio/index.json') as Record<string, Clip>;
   const missing = (texts: string[]) =>
     texts.filter((t) => /[\u0400-\u04ff]/.test(cleanForSpeech(t)) && !files[soundKey(cleanForSpeech(t))]);
 
@@ -33,7 +33,18 @@ describe('enregistrements livrés', () => {
     expect(missing(texts)).toEqual([]);
   });
 
-  it('tous les fichiers existent', () => {
-    expect(Object.values(files).filter((f) => !existsSync(file(`audio/${f}`)))).toEqual([]);
+  it('chaque son est à sa place dans le paquet de sa leçon : les MP3 se suivent, sans trou', () => {
+    const byPack = new Map<string, Clip[]>();
+    for (const c of Object.values(files)) byPack.set(c[0], [...(byPack.get(c[0]) ?? []), c]);
+    for (const [name, clips] of byPack) {
+      const data = readFileSync(file(`audio/${name}`));
+      let end = 0;
+      for (const [, start, length] of clips.sort((a, b) => a[1] - b[1])) {
+        expect(start).toBe(end);
+        expect(data.subarray(start, start + 3).toString('latin1')).toBe('ID3'); // en-tête d'un fichier MP3
+        end = start + length;
+      }
+      expect(end).toBe(data.length);
+    }
   });
 });

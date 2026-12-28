@@ -3,9 +3,10 @@
   import { onMount } from 'svelte';
   import { course, courseNameLower } from '../lib/course.svelte';
   import type { Exercise, Word } from '../lib/content/types';
+  import { preloadSound } from '../lib/recordings.svelte';
   import { shuffle } from '../lib/session';
   import { settings } from '../lib/settings.svelte';
-  import { canHear, reportNoSound, retrySound, speak, speechSupported } from '../lib/speech.svelte';
+  import { canHear, cleanForSpeech, reportNoSound, retrySound, speak, speechSupported } from '../lib/speech.svelte';
   import { transliterate } from '../lib/translit';
   import Speak from './Speak.svelte';
   import TextAnswer from './TextAnswer.svelte';
@@ -52,6 +53,7 @@
   }
 
   onMount(() => {
+    preloadSound(cleanForSpeech(exercise.target));
     // sans voix, l'essai affiche une fois comment en installer une ; pas après un « Je n'entends rien »
     if (heard && settings.autoSpeak && !settings.readInstead) play(exercise.target, true);
   });

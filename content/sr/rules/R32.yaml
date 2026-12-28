@@ -1,0 +1,52 @@
+id: R32
+title: 'Pasivul: књига је преведена, овде се продаје'
+level: B2
+order: 32
+prerequisites: [R20]
+review_status: a_relire
+glossary_terms: [participiu_pasiv, aspect]
+explanation: |
+  Sârba are două feluri de pasiv.
+
+  **1. A fi + participiul pasiv.** Arată de obicei **rezultatul**: **Књига је преведена.** (Cartea este / a fost tradusă.) Participiul se comportă ca un adjectiv: **преведен**, **преведена**, **преведено**.
+
+  **2. Verbul cu се.** Arată acțiunea în general și este mai firesc în vorbire: **Овде се продаје хлеб.** (Aici se vinde pâine.)
+
+  Când știi cine a făcut acțiunea, folosește propoziția activă: **Ана је превела књигу.** Expresia **од стране** (de către) există, dar sună administrativ.
+forms_table:
+  caption: Participiul pasiv
+  target_columns: [0, 1, 2]
+  headers: [Infinitiv, Masculin, Feminin, Înseamnă]
+  rows:
+  - [написати, написан, написана, scris]
+  - [прочитати, прочитан, прочитана, citit]
+  - [урадити, урађен, урађена, făcut]
+  - [купити, купљен, купљена, cumpărat]
+  - [платити, плаћен, плаћена, plătit]
+  - [изградити, изграђен, изграђена, construit]
+  - [отворити, отворен, отворена, deschis]
+  - [затворити, затворен, затворена, închis]
+  - [превести, преведен, преведена, tradus]
+  - [узети, узет, узета, luat]
+exceptions:
+- 'Multe verbe în **-ити** schimbă consoana: **т → ћ** (**плаћен**), **д → ђ** (**урађен**), **п → пљ** (**купљен**), **с → ш** (**ношен**). Altele nu: **отворен**, **затворен**.'
+- '**Написан је** se traduce și prin „este scris”, și prin „a fost scris”. Pentru o stare din trecut, care nu mai este valabilă, folosești **био је** + participiu: **Јуче је ресторан био затворен.** (Ieri restaurantul era închis.)'
+- 'Cu **се**, verbul ține cont de subiect: **Карта се купује**, dar **Карте се купују**.'
+typical_errors:
+- wrong: Врата је отворена.
+  right: Врата су отворена.
+  why: Врата este mereu la plural.
+- wrong: Писмо је написано од мене.
+  right: Ја сам написао писмо.
+  why: „De mine” nu se traduce cu од după un pasiv. Când știi cine a făcut acțiunea, folosește propoziția activă.
+examples:
+- target: Роман је преведен на румунски.
+  translation: Romanul este tradus în română.
+- target: Сви рачуни су плаћени.
+  translation: Toate facturile sunt plătite.
+- target: Овај мост је изграђен прошле године.
+  translation: Podul acesta a fost construit anul trecut.
+- target: Како се то каже на српском?
+  translation: Cum se spune asta în sârbă?
+- target: Карте се купују на благајни.
+  translation: Biletele se cumpără de la casă.

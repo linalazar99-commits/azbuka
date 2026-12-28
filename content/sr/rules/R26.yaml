@@ -1,0 +1,52 @@
+id: R26
+title: 'Ordinea cuvintelor scurte: дао ми га је'
+level: B1
+order: 26
+prerequisites: [R16, R18]
+review_status: a_relire
+glossary_terms: [enclitic]
+explanation: |
+  Când ai mai multe forme scurte, ele stau **împreună, pe locul al doilea**, într-o ordine fixă:
+
+  1. **ли** (în întrebări);
+  2. **сам, си, смо, сте, су**, **ћу, ћеш…**, **бих, би…**;
+  3. dativul: **ми, ти, му, јој, нам, вам, им**;
+  4. acuzativul: **ме, те, га, је, нас, вас, их**;
+  5. **се**;
+  6. **је** (este), întotdeauna **ultimul**.
+
+  Așadar: **Ја сам му га дао.** (Eu i l-am dat.), dar **Он ми га је дао.** (El mi l-a dat.): **сам** vine înaintea pronumelor, iar **је** vine după ele.
+forms_table:
+  caption: Lanțul formelor scurte
+  target_columns: [0]
+  headers: [Propoziția, Ordinea, Înseamnă]
+  rows:
+  - [Дао сам му га., verb ajutător + cui + ce, I l-am dat.]
+  - [Он ми га је дао., cui + ce + је, El mi l-a dat.]
+  - ['Да ли си јој то рекао?', ли + verb ajutător + cui, 'I-ai spus asta?']
+  - [Показаћу ти их сутра., cui + ce, Ți le voi arăta mâine.]
+  - [Свиђа нам се., cui + се, Ne place.]
+exceptions:
+- '**И** (și) și **а** (iar) nu se numără. După ele trebuie încă un cuvânt: **А ја сам га видео.**'
+- 'După **да**, **кад**, **јер**, **ако** și **који**, formele scurte vin imediat: **Знам да си га видео.**'
+- '„Pe ea” devine **ју** înainte de **је** (este): **Он ју је видео.** (El a văzut-o.)'
+- '**Се** + **је** devine simplu **се**: **Вратио се.** (S-a întors.)'
+- 'Primul loc poate fi ocupat de un grup întreg: **Моја млађа сестра ми га је дала.**'
+typical_errors:
+- wrong: Он је ми га дао.
+  right: Он ми га је дао.
+  why: Је (este) vine ultimul în lanț.
+- wrong: А сам га видео.
+  right: А ја сам га видео.
+  why: А nu se numără ca prim cuvânt.
+examples:
+- target: Послала сам ти га јуче.
+  translation: Ți l-am trimis ieri.
+- target: Он ми је све рекао.
+  translation: El mi-a spus tot.
+- target: Да ли си му то објаснио?
+  translation: I-ai explicat asta?
+- target: Вратио се касно.
+  translation: S-a întors târziu.
+- target: Реци ми кад ћеш га видети.
+  translation: Spune-mi când îl vei vedea.

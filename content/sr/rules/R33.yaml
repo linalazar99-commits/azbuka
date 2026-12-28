@@ -1,0 +1,50 @@
+id: R33
+title: 'Vorbirea indirectă: рекла је да долази'
+level: B2
+order: 33
+prerequisites: [R19]
+review_status: a_relire
+glossary_terms: [vorbire_indirecta]
+explanation: |
+  Ca să redai ce a spus cineva:
+
+  - o **afirmație** → **да**: **Рекла је да долази.** (A spus că vine.);
+  - o **întrebare cu da sau nu** → **да ли**: **Питао је да ли долазим.** (A întrebat dacă vin.);
+  - o **întrebare cu un cuvânt anume** → păstrezi cuvântul: **Питао је кад долазим.** (A întrebat când vin.);
+  - o **cerere** → **да** + prezent: **Рекао ми је да дођем.** (Mi-a spus să vin.)
+
+  **Timpul nu se schimbă**: păstrezi timpul din vorbirea directă. Se schimbă doar persoana.
+
+  Capcana pentru români: „a întrebat **dacă**” este **да ли**, nu **ако**. **Ако** arată numai o condiție.
+forms_table:
+  caption: De la direct la indirect
+  target_columns: [0, 1]
+  headers: [Direct, Indirect, Înseamnă]
+  rows:
+  - [„Долазим.”, Рекла је да долази., A spus că vine.]
+  - [„Доћи ћу.”, Рекла је да ће доћи., A spus că va veni.]
+  - [„Закаснила сам.”, Рекла је да је закаснила., A spus că a întârziat.]
+  - ['„Долазиш ли?”', Питала је да ли долазим., A întrebat dacă vin.]
+  - ['„Где радиш?”', Питала је где радим., A întrebat unde lucrez.]
+  - [„Дођи!”, Рекла ми је да дођем., Mi-a spus să vin.]
+exceptions:
+- 'După un sentiment, „că” este **што**: **Драго ми је што си дошао.** (Mă bucur că ai venit.) **Жао ми је што касним.**'
+- 'Când nu ești sigur că este adevărat, poți spune **наводно** (cică, se pare): **Наводно ће падати снег.**'
+typical_errors:
+- wrong: Питао је ако долазим.
+  right: Питао је да ли долазим.
+  why: „Dacă” dintr-o întrebare este да ли.
+- wrong: Драго ми је да си дошао.
+  right: Драго ми је што си дошао.
+  why: Pentru cauza unui sentiment, norma recomandă што. În vorbire vei auzi și да.
+examples:
+- target: Рекла је да неће доћи.
+  translation: A spus că nu va veni.
+- target: Питали су ме да ли говорим српски.
+  translation: M-au întrebat dacă vorbesc sârba.
+- target: Не знам где је оставио кључеве.
+  translation: Nu știu unde a lăsat cheile.
+- target: Лекар ми је рекао да мање радим.
+  translation: Medicul mi-a spus să lucrez mai puțin.
+- target: Жао ми је што касним.
+  translation: Îmi pare rău că întârzii.

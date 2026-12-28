@@ -1,0 +1,62 @@
+id: R16
+title: 'Dativul: помажем мами, свиђа ми се'
+level: A2
+order: 16
+prerequisites: [R12]
+review_status: a_relire
+glossary_terms: [caz, dativ, enclitic]
+explanation: |
+  **Dativul** răspunde la **коме?** (cui?). La singular are aceleași forme ca locativul: **брат** → **брату**, **сестра** → **сестри**.
+
+  Pronumele au o formă scurtă, ca „îmi, îți, îi”: **ми, ти, му, јој, нам, вам, им**. Ea stă pe locul al doilea: **Мама ми помаже.**
+
+  Multe expresii seamănă mult cu româna:
+
+  - **Свиђа ми се.** = Îmi place.
+  - **Треба ми помоћ.** = Îmi trebuie ajutor.
+  - **Хладно ми је.** = Îmi este frig.
+  - **Драго ми је.** = Îmi pare bine.
+forms_table:
+  caption: Pronumele la dativ
+  target_columns: [1, 2, 3]
+  headers: ['Cui?', Forma scurtă, Forma lungă, Exemplu]
+  rows:
+  - [mie, ми, мени, Хладно ми је.]
+  - [ție, ти, теби, 'Шта ти треба?']
+  - [lui, му, њему, Помажем му.]
+  - [ei, јој, њој, Помажем јој.]
+  - [nouă, нам, нама, Свиђа нам се.]
+  - [vouă / dumneavoastră, вам, вама, Хвала вам.]
+  - [lor, им, њима, Помажем им.]
+more_tables:
+- caption: Verbe cu dativul
+  target_columns: [0, 2]
+  headers: [Verbul, Înseamnă, Exemplu]
+  rows:
+  - [помагати, a ajuta, Помажем брату.]
+  - [давати, a da, Дајем детету јабуку.]
+  - [писати, a scrie, Пишем сестри.]
+  - [веровати, a crede pe cineva, Верујем твом брату.]
+  - [свиђати се, a plăcea, Свиђа ми се град.]
+exceptions:
+- 'Ce îți place este subiectul, deci verbul ține cont de el: **Свиђа ми се књига**, dar **Свиђају ми се књиге**.'
+- 'Forma lungă se folosește pentru contrast sau după prepoziție: **Мени се свиђа, а њему не.**'
+- '**Дете** primește **-ет-** la genitiv, dativ, locativ și instrumental: **детета**, **детету**, **дететом**. La acuzativ rămâne **дете**: **Видим дете.**'
+typical_errors:
+- wrong: Помажем маму.
+  right: Помажем мами.
+  why: Помагати cere dativul, nu acuzativul ca în română.
+- wrong: Ја свиђам овај град.
+  right: Свиђа ми се овај град.
+  why: 'Ca în „îmi place orașul”: orașul este subiectul, iar persoana stă la dativ (ми).'
+examples:
+- target: Купила сам поклон сестри.
+  translation: I-am cumpărat un cadou surorii mele.
+- target: Свиђа ми се овај град.
+  translation: Îmi place orașul acesta.
+- target: Помажем мами.
+  translation: O ajut pe mama.
+- target: Хладно ми је.
+  translation: Îmi este frig.
+- target: Шта ти треба?
+  translation: De ce ai nevoie?

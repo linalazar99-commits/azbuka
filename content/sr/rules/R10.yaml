@@ -1,0 +1,69 @@
+id: R10
+title: 'Acuzativul: Имам сестру, читам књигу'
+level: A1
+order: 10
+prerequisites: [R09]
+review_status: a_relire
+glossary_terms: [caz, nominativ, acuzativ, insufletit]
+explanation: |
+  În sârbă, substantivul își schimbă finalul după rolul lui în propoziție. Fiecare rol are un **caz**. Până acum ai folosit **nominativul**: cine face acțiunea.
+
+  **Acuzativul** arată **pe cine** sau **ce** vezi, ai, cumperi, iubești. Regula este simplă:
+
+  - feminin în **-а** → **-у**: **књига** → **читам књигу**;
+  - masculin, **lucru** → nu se schimbă: **хлеб** → **купујем хлеб**;
+  - masculin, **ființă** → **-а**: **брат** → **имам брата**;
+  - neutru → nu se schimbă: **млеко** → **пијем млеко**.
+
+  Diferența dintre ființe și lucruri seamănă puțin cu **pe** din română: „văd autobuzul”, dar „îl văd **pe** fratele meu”.
+forms_table:
+  caption: Acuzativul singular
+  target_columns: [1, 2, 3]
+  headers: [Genul, Nominativ, Acuzativ, Exemplu]
+  rows:
+  - [feminin în -а, књига, књигу, Читам књигу.]
+  - ['masculin, lucru', хлеб, хлеб, Купујем хлеб.]
+  - ['masculin, ființă', брат, брата, Имам брата.]
+  - [neutru, млеко, млеко, Пијем млеко.]
+  - [feminin în consoană, ноћ, ноћ, Волим ноћ.]
+more_tables:
+- caption: Adjectivul la acuzativ
+  target_columns: [1, 2]
+  headers: [Genul, Nominativ, Acuzativ]
+  rows:
+  - [feminin, моја нова књига, моју нову књигу]
+  - ['masculin, lucru', мој нови сат, мој нови сат]
+  - ['masculin, ființă', мој добри друг, мог доброг друга]
+  - [neutru, моје ново село, моје ново село]
+- caption: Имати (a avea)
+  target_columns: [1, 2]
+  headers: [Persoana, Afirmativ, Negativ]
+  rows:
+  - [eu, имам, немам]
+  - [tu, имаш, немаш]
+  - ['el, ea', има, нема]
+  - [noi, имамо, немамо]
+  - [voi, имате, немате]
+  - ['ei, ele', имају, немају]
+exceptions:
+- 'Cuvintele masculine în **-а** se schimbă ca femininele: **тата** → **Волим тату.** Posesivul rămâne însă la masculin: **Видим твог тату.**'
+- 'După **за** (pentru) vine acuzativul: **за маму**, **за брата**.'
+- 'Animalele sunt ființe: **пас** → **Имам пса.** Aici vocala а dispare.'
+typical_errors:
+- wrong: Имам сестра.
+  right: Имам сестру.
+  why: 'După имати vine acuzativul: -а devine -у.'
+- wrong: Видим твој брат.
+  right: Видим твог брата.
+  why: Брат este ființă, deci primește -а, iar твој devine твог.
+examples:
+- target: Имам брата и сестру.
+  translation: Am un frate și o soră.
+- target: Купујем хлеб и млеко.
+  translation: Cumpăr pâine și lapte.
+- target: Да ли имаш ауто?
+  translation: Ai mașină?
+- target: Чекам твоју сестру.
+  translation: O aștept pe sora ta.
+- target: Ово је за маму.
+  translation: Asta este pentru mama.

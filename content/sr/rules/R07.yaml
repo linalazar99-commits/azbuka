@@ -1,0 +1,62 @@
+id: R07
+title: 'Genul și adjectivul: нов сат, нова књига, ново село'
+level: A1
+order: 7
+prerequisites: [R06]
+review_status: a_relire
+glossary_terms: [gen, adjectiv, neutru]
+explanation: |
+  În sârbă, fiecare substantiv este **masculin**, **feminin** sau **neutru**. De obicei, genul se vede după ultima literă:
+
+  - consoană → masculin: **сат** (ceas), **град** (oraș);
+  - **-а** → feminin: **књига** (carte), **соба** (cameră);
+  - **-о** sau **-е** → neutru: **село** (sat), **море** (mare).
+
+  Adjectivul stă de obicei **înaintea** substantivului și își schimbă finalul după gen: **нов сат**, **нова књига**, **ново село**. La fel fac și cuvintele ca „acesta” sau „al meu”.
+
+  Nu există articol: **нова књига** poate fi „o carte nouă” sau „cartea nouă”.
+forms_table:
+  caption: Cele trei genuri
+  target_columns: [1, 2, 3, 4]
+  headers: [Genul, acesta / aceasta, al meu / a mea, nou / nouă, Exemplu]
+  rows:
+  - [masculin, овај, мој, нов, нов сат]
+  - [feminin, ова, моја, нова, нова књига]
+  - [neutru, ово, моје, ново, ново село]
+more_tables:
+- caption: Alte posesive și adjective
+  target_columns: [1, 2, 3]
+  headers: [Înseamnă, masculin, feminin, neutru]
+  rows:
+  - [al tău, твој, твоја, твоје]
+  - [al nostru, наш, наша, наше]
+  - [al vostru / al dumneavoastră, ваш, ваша, ваше]
+  - [bun, добар, добра, добро]
+  - [tânăr, млад, млада, младо]
+  - [rău, лош, лоша, лоше]
+exceptions:
+- 'Unele cuvinte în **-а** numesc bărbați și sunt masculine: **мој тата**, **добар колега**.'
+- 'Unele cuvinte în consoană sunt feminine: **ноћ** (noapte), **љубав** (dragoste), **ствар** (lucru). Se învață cu adjectivul lor: **лепа ноћ**.'
+- 'Câteva cuvinte în -о sunt masculine: **ауто** (mașină), **посао** (serviciu), **сто** (masă), **радио**: **нов ауто**, **нов сто**.'
+- 'După **ш, ж, ч, ћ, ђ, џ, ј, љ, њ**, neutrul se termină în **-е**: **наше**, **лоше**.'
+- 'După **овај** sau **мој**, adjectivul masculin primește **-и**: **мој нови сат**, **овај добри човек**. Fără aceste cuvinte, **нови сат** înseamnă „ceasul cel nou”, pe care îl știm deja.'
+- '**Мали** (mic) are mereu -и: **мали град** poate fi „un oraș mic” sau „orașul mic”. La fel se folosește de obicei **велики** (mare).'
+typical_errors:
+- wrong: Моја тата је ту.
+  right: Мој тата је ту.
+  why: Тата este masculin, chiar dacă se termină în -а.
+- wrong: нова ауто
+  right: нов ауто
+  why: Ауто este masculin.
+examples:
+- target: Ово је наш град.
+  translation: Acesta este orașul nostru.
+  note: 'Când prezinți ceva, **ово** rămâne la neutru, oricare ar fi genul: **ово је**.'
+- target: Твоја сестра је млада.
+  translation: Sora ta este tânără.
+- target: То је добар филм.
+  translation: Acela este un film bun.
+- target: Ова соба је мала.
+  translation: Camera aceasta este mică.
+- target: Моје село је лепо.
+  translation: Satul meu este frumos.

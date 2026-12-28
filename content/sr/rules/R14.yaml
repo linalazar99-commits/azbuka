@@ -1,0 +1,60 @@
+id: R14
+title: 'Trecutul: радио сам, радила сам'
+level: A1
+order: 14
+prerequisites: [R08, R09]
+review_status: a_relire
+glossary_terms: [participiu_activ, enclitic]
+explanation: |
+  Trecutul se face ca „**am** lucrat”: cu forma scurtă a lui „a fi” (**сам, си, је…**) și un **participiu**.
+
+  Participiul se face de la infinitiv, fără **-ти**: **радити** → **радио** (el), **радила** (ea), **радило** (neutru). El arată cine a făcut acțiunea: un bărbat spune **радио сам**, o femeie spune **радила сам**.
+
+  **Сам, си, је** rămân pe locul al doilea: **Радила сам.** Dar **Јуче сам радила.** și **Ја сам радила.**
+
+  Negația folosește **нисам**: **Нисам радила.** Întrebarea folosește **да ли**: **Да ли си радила?**
+forms_table:
+  caption: Радити la trecut
+  target_columns: [1, 2]
+  headers: [Persoana, Masculin, Feminin]
+  rows:
+  - [eu, радио сам, радила сам]
+  - [tu, радио си, радила си]
+  - [el / ea, радио је, радила је]
+  - [noi, радили смо, радиле смо]
+  - [voi, радили сте, радиле сте]
+  - [ei / ele, радили су, радиле су]
+more_tables:
+- caption: Participii neregulate
+  target_columns: [0, 1, 2]
+  headers: [Infinitiv, Masculin, Feminin, Înseamnă]
+  rows:
+  - [бити, био, била, a fi]
+  - [ићи, ишао, ишла, a merge]
+  - [доћи, дошао, дошла, a veni]
+  - [моћи, могао, могла, a putea]
+  - [рећи, рекао, рекла, a spune]
+  - [јести, јео, јела, a mânca]
+exceptions:
+- 'Un grup de bărbați și femei cere masculinul: **радили смо**.'
+- 'Politicos, cu o singură persoană, folosești pluralul masculin, chiar și pentru o femeie: **Где сте радили?**'
+- 'Cu **се**, forma **је** cade: **Он се вратио.** (El s-a întors.)'
+- '**Деца** cer participiul în **-ла**: **Деца су јела.**'
+typical_errors:
+- wrong: Сам радио јуче.
+  right: Радио сам јуче.
+  why: Сам nu poate sta primul în propoziție.
+- wrong: Она је био код куће.
+  right: Она је била код куће.
+  why: 'Participiul ține cont de gen: она cere -ла.'
+examples:
+- target: Јуче сам била код лекара.
+  translation: Ieri am fost la medic.
+- target: Шта си радио синоћ?
+  translation: Ce ai făcut aseară?
+- target: Нисмо гледали тај филм.
+  translation: Nu am văzut filmul acela.
+- target: Деца су јела сладолед.
+  translation: Copiii au mâncat înghețată.
+- target: Где сте живели?
+  translation: Unde ați locuit?

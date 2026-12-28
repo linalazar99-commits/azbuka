@@ -16,7 +16,7 @@ app/src/           écrans (components/) et logique (lib/)
 ## Vie d'un exercice
 
 1. Un brouillon compact est développé par `add_exercises.py` : id suivant du registre, mots utilisés, choix, réponses acceptées. Statut `a_relire`.
-2. `validate.py` vérifie : schéma, ids, doublons, vocabulaire, lettres déjà vues, écriture (pas de lettre latine dans un mot cyrillique), accord en genre, commande avec « молим », sons trop proches, existence des mots dans le dictionnaire.
+2. `validate.py` vérifie (et, pour les fiches, que chaque mot serbe est dans le dictionnaire) : schéma, ids, doublons, vocabulaire, lettres déjà vues, écriture (pas de lettre latine dans un mot cyrillique), accord en genre, commande avec « молим », sons trop proches, existence des mots dans le dictionnaire.
 3. Le sous-agent `relecteur-serbe` relit avec un contexte vierge. Sans doute de sa part, `review.reviewer` passe à `ok`.
 4. `validate.py --write` rend `valide` ce qui passe tout. Seuls les exercices `valide` sont publiés.
 5. Une personne qui parle serbe et roumain peut remplir la page `app/public/relecture/sr/`. Ses retours sont relus par `apply_review.py`.
@@ -25,8 +25,10 @@ Lexique de référence (`lexicon.py --fetch`, non commité, vérifié par emprei
 
 ## Appli
 
-- **Types sonores** : `ecoute_choix` (entendre, choisir le mot écrit), `lecture_son` (lire, choisir le son), `dictee` (entendre, écrire avec le clavier cyrillique, limité aux lettres déjà vues). Le son vient d'abord d'un enregistrement livré avec l'appli (`app/public/audio/`, fabriqué par `pipeline/audio.py`), sinon de la voix de l'appareil (Web Speech API, `sr-RS`). Si rien ne sort en 3 secondes, ou après « Je n'entends rien », la lecture en lettres latines remplace le son.
+- **Types sonores** : `ecoute_choix` (entendre, choisir le mot écrit), `lecture_son` (lire, choisir le son), `dictee` (entendre, écrire avec le clavier cyrillique, limité aux lettres déjà vues). Le son vient d'abord d'un enregistrement livré avec l'appli (`app/public/audio/`, fabriqué par `pipeline/audio.py` : un paquet MP3 par leçon, et `index.json` qui dit où commence chaque son), sinon de la voix de l'appareil (Web Speech API, `sr-RS`). Si rien ne sort en 3 secondes, ou après « Je n'entends rien », la lecture en lettres latines remplace le son.
 - **Voix des enregistrements** : voix de synthèse « Dragana » de [RHVoice](https://github.com/RHVoice/RHVoice) (équipe serbe : Darko Milosevic, Zvonimir Stanecic), domaine public ([CC0](https://github.com/RHVoice/dragana-srp)). Pas de voix humaine, et aucune personne parlant serbe n'a encore écouté le résultat. Le moteur n'est pas dans ce dépôt. Pour refaire les sons : cloner RHVoice avec ses sous-modules `external/libs/boost/libs/*`, `external/libs/sonic`, `src/third-party/cldr`, `data/languages/Serbian`, `data/voices/dragana`, puis `scons languages=serbian audio_libs=` ; le programme est `build/linux/test/RHVoice-test` (variables `RHVOICE_DATA_PATH` et `LD_LIBRARY_PATH`).
+- **Fiches sur téléphone** : un tableau trop large se resserre (on touche le mot au lieu de l'icône), puis devient une carte par ligne (`lib/fitTable.ts`). La traduction reste toujours visible.
+- **Niveaux** : l'accueil montre d'abord les leçons du niveau en cours (A1 au départ) ; les boutons A1 à C1 changent ce choix.
 - **Correction** : casse et ponctuation ignorées, diacritiques roumains oubliés tolérés avec un avertissement, variantes dans `accepted_answers`.
 - **Progression** : base IndexedDB `azbuka-progress`, séparée du contenu ; réglages dans `localStorage` (`azbuka-…`). Accès par l'interface `ProgressStore` seulement. Export et import en JSON.
 - **Révisions** : FSRS, par un autre exercice de la même leçon.

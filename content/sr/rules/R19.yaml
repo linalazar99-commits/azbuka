@@ -1,0 +1,63 @@
+id: R19
+title: 'Vreau, pot, trebuie: хоћу да, могу да, треба да'
+level: A2
+order: 19
+prerequisites: [R09]
+review_status: a_relire
+glossary_terms: [persoana, infinitiv]
+explanation: |
+  Vestea bună: sârba spune **хоћу да идем** exact ca româna, „vreau **să** merg”. După **да**, verbul stă la prezent, la persoana potrivită: **Хоћу да идем.** (Vreau să merg.) **Хоћу да идеш.** (Vreau să mergi.)
+
+  Verbele de bază:
+
+  - **хоћу** (vreau), politicos **желим** (doresc);
+  - **могу** (pot);
+  - **морам** (trebuie, sunt obligat);
+  - **смем** (am voie, îndrăznesc);
+  - **треба да** (trebuie, ar fi bine).
+
+  Vei întâlni și infinitivul: **Могу доћи.** Înseamnă același lucru.
+forms_table:
+  caption: Хтети și моћи la prezent
+  target_columns: [1, 2, 3]
+  headers: [Persoana, vreau, nu vreau, pot]
+  rows:
+  - [eu, хоћу, нећу, могу]
+  - [tu, хоћеш, нећеш, можеш]
+  - ['el, ea', хоће, неће, може]
+  - [noi, хоћемо, нећемо, можемо]
+  - [voi, хоћете, нећете, можете]
+  - ['ei, ele', хоће, неће, могу]
+more_tables:
+- caption: Nuanțe utile
+  target_columns: [0]
+  headers: [Sârbă, Înseamnă]
+  rows:
+  - [Морам да идем., Trebuie să plec (nu am de ales).]
+  - [Треба да идем., Ar trebui să plec.]
+  - [Не морам да идем., Nu sunt obligat să plec.]
+  - [Не смем да идем., Nu am voie să plec / nu îndrăznesc.]
+  - [Може!, Se poate! / Bine!]
+exceptions:
+- 'În **треба да**, verbul **треба** nu se schimbă după persoană: **треба да идем**, **треба да идеш**. La trecut: **требало је да идем**.'
+- 'Dar când ai nevoie de un lucru, **треба** ține cont de acel lucru: **Треба ми кључ**, dar **Требају ми кључеви**.'
+- '**Могу** înseamnă și „eu pot”, și „ei pot”.'
+- '**Не морам** nu înseamnă „nu am voie”: pentru interdicție folosești **не смем**.'
+typical_errors:
+- wrong: Требам да идем.
+  right: Треба да идем.
+  why: În треба да, verbul треба rămâne la fel pentru toate persoanele.
+- wrong: Ја могу да иде.
+  right: Ја могу да идем.
+  why: După да, verbul ține cont de persoană.
+examples:
+- target: Морам да идем.
+  translation: Trebuie să plec.
+- target: Можеш ли да ми помогнеш?
+  translation: Poți să mă ajuți?
+- target: Не смеш да пушиш овде.
+  translation: Nu ai voie să fumezi aici.
+- target: Желим да научим српски.
+  translation: Vreau să învăț sârba.
+- target: Треба да купимо хлеб.
+  translation: Ar trebui să cumpărăm pâine.

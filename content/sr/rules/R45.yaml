@@ -1,0 +1,57 @@
+id: R45
+title: 'Expresii idiomatice: бацити поглед, имати пуне руке посла'
+level: C1
+order: 45
+prerequisites: [R39]
+review_status: a_relire
+glossary_terms: [idiom, registru]
+explanation: |
+  O **expresie idiomatică** nu se înțelege din cuvintele ei. Unele sunt la fel ca în română, altele te vor surprinde.
+
+  - **La fel**: **бацити поглед** (a arunca o privire), **мртав уморан** (mort de oboseală), **држати језик за зубима** (a-și ține limba după dinți).
+  - **Altă imagine, același sens**: unde românul spune „la paștele cailor”, sârbul spune **кад на врби роди грожђе**: „când va face salcia struguri”. Când are mult de lucru, el spune **имати пуне руке посла**: „a avea mâinile pline de treabă”.
+
+  Sfat: folosește mai întâi expresiile pe care le-ai auzit de mai multe ori. O expresie folosită la momentul nepotrivit sună mai rău decât o propoziție simplă.
+forms_table:
+  caption: Expresii de știut
+  target_columns: [0]
+  headers: [Expresia, Cuvânt cu cuvânt, Înseamnă]
+  rows:
+  - [бацити поглед, a arunca o privire, a se uita repede]
+  - [имати пуне руке посла, a avea mâinile pline de treabă, a fi foarte ocupat]
+  - [кад на врби роди грожђе, când va face salcia struguri, 'niciodată, la paștele cailor']
+  - [немати длаке на језику, a nu avea păr pe limbă, a vorbi pe față]
+  - [пао с Марса, căzut de pe Marte, 'parcă a căzut din lună, nu știe ce știe toată lumea']
+  - [бити на коњу, a fi pe cal, 'a fi călare pe situație, a fi reușit']
+  - [правити од комарца магарца, a face din țânțar măgar, a face din țânțar armăsar]
+  - [ни у сну, nici în vis, sub nicio formă]
+  - [држати језик за зубима, a-și ține limba după dinți, a nu spune secretul]
+more_tables:
+- caption: Două proverbe
+  target_columns: [0]
+  headers: [Proverbul, Înseamnă]
+  rows:
+  - ['Ко рано рани, две среће граби.', Cine se scoală de dimineață departe ajunge.]
+  - [Без муке нема науке., Fără muncă nu înveți nimic.]
+exceptions:
+- 'Verbul din expresie se schimbă normal: **бацила сам поглед**, **баци поглед**.'
+- 'Celelalte cuvinte rămân fixe: nu înlocui **врба** cu alt copac.'
+- Majoritatea sunt familiare sau neutre. Evită-le într-o scrisoare oficială.
+typical_errors:
+- wrong: правити од комарца коња
+  right: правити од комарца магарца
+  why: În sârbă, țânțarul devine măgar, nu armăsar.
+- wrong: Он нема длаку на језику.
+  right: Он нема длаке на језику.
+  why: În această expresie, după нема vine genitivul; ea este fixă.
+examples:
+- target: Бацила сам поглед на твој текст.
+  translation: Am aruncat o privire pe textul tău.
+- target: Не могу данас, имам пуне руке посла.
+  translation: Nu pot azi, am o grămadă de treabă.
+- target: То ће бити кад на врби роди грожђе.
+  translation: Asta va fi la paștele cailor.
+- target: Дошла сам кући мртва уморна.
+  translation: Am ajuns acasă moartă de oboseală.
+- target: Она нема длаке на језику.
+  translation: Ea spune lucrurilor pe nume.

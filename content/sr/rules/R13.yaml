@@ -1,0 +1,68 @@
+id: R13
+title: 'Genitivul: кућа мог брата, без шећера, нема воде'
+level: A1
+order: 13
+prerequisites: [R12]
+review_status: a_relire
+glossary_terms: [caz, genitiv, prepozitie]
+explanation: |
+  **Genitivul** este cazul cel mai folosit după prepoziții. Formele la singular:
+
+  - masculin și neutru → **-а**: **брат** → **брата**, **село** → **села**;
+  - feminin în **-а** → **-е**: **сестра** → **сестре**;
+  - feminin în consoană → **-и**: **ноћ** → **ноћи**.
+
+  Îl folosești când:
+
+  - spui **al cui** este ceva: **ауто мог брата** (mașina fratelui meu);
+  - măsori o **cantitate**: **чаша воде** (un pahar de apă), **мало хлеба** (puțină pâine);
+  - ceva **lipsește**: **Нема воде.** (Nu este apă.);
+  - ai o prepoziție precum **из**, **од**, **до**, **без**, **код**.
+forms_table:
+  caption: Genitivul singular
+  target_columns: [1, 2, 3]
+  headers: [Genul, Nominativ, Genitiv, Cu adjectiv]
+  rows:
+  - [masculin, брат, брата, мог доброг брата]
+  - [neutru, село, села, мог малог села]
+  - [feminin, сестра, сестре, моје добре сестре]
+  - [feminin în consoană, ноћ, ноћи, целе ноћи]
+more_tables:
+- caption: Prepoziții cu genitivul
+  target_columns: [0, 2]
+  headers: [Prepoziția, Înseamnă, Exemplu]
+  rows:
+  - [из, din, из Београда]
+  - [од, 'de la, de', од мајке]
+  - [до, până la, до школе]
+  - [без, fără, без шећера]
+  - [код, la cineva, код лекара]
+  - [после, după, после посла]
+  - [пре, înainte de, пре ручка]
+  - [поред, lângă, поред куће]
+  - [испред, în fața, испред школе]
+  - [због, din cauza, због кише]
+exceptions:
+- 'La unele masculine, vocala **а** din ultima silabă dispare: **отац** → **оца**, **пас** → **пса**, **ручак** → **ручка**. La fel **посао** → **посла**.'
+- '**Код** + persoană înseamnă „la cineva”: **код лекара**, **код баке**. Pentru un loc folosești **у** sau **на**; excepție: **код куће** (acasă).'
+- 'Cu un singur nume de persoană, sârba preferă un adjectiv: **Анина кућа** (casa Anei), **Марков ауто** (mașina lui Marko).'
+- 'Cu **нема**, lucrul care lipsește stă la genitiv: **Нема млека.** Cu **има**, o cantitate nehotărâtă stă tot la genitiv: **Има млека.**'
+- 'Când **нема** înseamnă „el sau ea nu are”, o persoană sau un lucru care se numără rămâne de obicei la acuzativ: **Он нема сестру.** O cantitate stă la genitiv: **Он нема времена.**'
+typical_errors:
+- wrong: То је кућа моја сестра.
+  right: То је кућа моје сестре.
+  why: '„A cui?” cere genitivul: -а devine -е.'
+- wrong: Нема вода.
+  right: Нема воде.
+  why: Când нема înseamnă „nu este”, urmează genitivul.
+examples:
+- target: Ово је ауто мог брата.
+  translation: Aceasta este mașina fratelui meu.
+- target: Пијем кафу без шећера.
+  translation: Beau cafea fără zahăr.
+- target: Идемо код лекара.
+  translation: Mergem la medic.
+- target: Она је из Београда.
+  translation: Ea este din Belgrad.
+- target: Нема млека у фрижидеру.
+  translation: Nu este lapte în frigider.

@@ -1,0 +1,62 @@
+id: R44
+title: 'Registrele: паре, новац, новчана средства'
+level: C1
+order: 44
+prerequisites: [R32, R35]
+review_status: a_relire
+glossary_terms: [registru, vocativ]
+explanation: |
+  Același lucru se spune altfel unui prieten, unui necunoscut și într-o cerere oficială. La nivelul C1, a alege registrul potrivit contează la fel de mult ca gramatica.
+
+  - **Familiar**: propoziții scurte, cuvinte ca **паре** (bani), **клопа** (mâncare), **клинац** (puști).
+  - **Standard**: **новац**, **храна**, **дете**. Merge peste tot.
+  - **Administrativ**: multe substantive și pasive: **новчана средства**, **извршити уплату**.
+
+  Limbajul administrativ trebuie **recunoscut**, nu imitat: chiar și sârbii îl consideră greoi.
+forms_table:
+  caption: Sens apropiat, trei registre
+  target_columns: [0, 1, 2]
+  headers: [În vorbire, Standard, Administrativ, Înseamnă]
+  rows:
+  - [паре, новац, новчана средства, bani]
+  - [клопа, храна, прехрамбени производи, 'mâncare, produse alimentare']
+  - [кола, кола / аутомобил, моторно возило, mașină]
+  - [платити, платити, извршити уплату, 'a plăti, a efectua o plată']
+  - [не могу, не могу, нисам у могућности, nu pot]
+  - [због, због, услед, din cauza]
+more_tables:
+- caption: Formule pentru un e-mail sau o scrisoare
+  target_columns: [1]
+  headers: [Momentul, Formula, Înseamnă]
+  rows:
+  - [început, 'Поштовани,', 'Stimate domn / Stimați domni,']
+  - [început, 'Поштована госпођо Јовић,', 'Stimată doamnă Jović,']
+  - [scop, Обраћам Вам се поводом огласа., Vă scriu în legătură cu anunțul.]
+  - [cerere, Молим Вас да ми пошаљете понуду., Vă rog să îmi trimiteți oferta.]
+  - [final, Унапред хвала., Vă mulțumesc anticipat.]
+  - [final, С поштовањем, 'Cu stimă,']
+exceptions:
+- 'Nu tot ce este în prima coloană este familiar: **кола**, **платити**, **не могу**, **због** sunt neutre și merg peste tot.'
+- '**Ви** politicos se scrie cu literă mare în scrisori când te adresezi **unei singure persoane**: **Вас**, **Вам**, **Ваш**. Pentru mai multe persoane: **вас**, **вам**, **ваш**.'
+- 'Când te adresezi cuiva, multe cuvinte au o formă specială, **vocativul**: **господине**, **госпођо**, **докторе**, **Иване**. Unele prenume rămân ca la nominativ: **Марко**, **Ана**.'
+- În Serbia vei vedea ambele alfabete. Documentele oficiale folosesc chirilica; reclamele și mesajele, adesea alfabetul latin.
+typical_errors:
+- wrong: Ћао, господине директоре!
+  right: Добар дан, господине директоре!
+  why: Ћао este familiar și nu se potrivește cu господине.
+- wrong: Поштовани, када ћете ми вратити паре?
+  right: Поштовани, када ћете ми вратити новац?
+  why: Паре este familiar; într-un mesaj oficial scrii новац.
+examples:
+- target: Поштовани, обраћам Вам се поводом огласа.
+  translation: Stimate domn, vă scriu în legătură cu anunțul.
+- target: Немам пара до петка.
+  translation: N-am bani până vineri.
+  note: Familiar.
+- target: Молимо Вас да попуните образац.
+  translation: Vă rugăm să completați formularul.
+- target: Нисмо у могућности да прихватимо Вашу понуду.
+  translation: Nu avem posibilitatea să acceptăm oferta dumneavoastră.
+  note: Administrativ.
+- target: Унапред хвала на одговору.
+  translation: Vă mulțumesc anticipat pentru răspuns.

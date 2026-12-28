@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enregistrements livrés avec l'appli : un fichier MP3 par texte serbe que l'appli peut faire entendre.
+"""Enregistrements livrés avec l'appli : un MP3 par texte serbe que l'appli peut faire entendre, un paquet par leçon.
 
   python3 pipeline/audio.py --list                          textes à enregistrer, et ce qui manque
   python3 pipeline/audio.py --generate --engine <RHVoice-test>   crée les fichiers manquants
@@ -17,6 +17,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -34,7 +35,7 @@ def clean(text: str) -> str:
     """Comme cleanForSpeech dans app/src/lib/speech.svelte.ts : ce qui est vraiment dit."""
     text = re.sub(r"\*\*?", "", text)
     text = re.sub(r"\([^)]*\)", " ", text)
-    text = re.sub(r"[«»“”\"]", " ", text)
+    text = re.sub(r"[«»„“”\"]", " ", text)
     text = re.sub(r"\s*[→;:]\s*", ", ", text)
     text = re.sub(r"\s*/\s*", ", ", text)
     return re.sub(r"\s+", " ", text).strip(" ,")
@@ -46,24 +47,68 @@ def sound_key(text: str) -> str:
     return re.sub(r"[\s.!…]+$", "", text).strip()
 
 
-def texts(content: dict) -> dict[str, str]:
-    """Clé → texte à dire, pour tout ce que l'appli peut faire entendre."""
-    found: list[str] = [w["lemma"] for w in content["words"]]
+def lesson_texts(content: dict) -> dict[str, dict[str, str]]:
+    """Leçon → {clé : texte à dire}. Un texte partagé est rangé dans la première leçon qui l'emploie."""
+    rules = sorted(content["rules"], key=lambda r: r["order"])
+    found: dict[str, list[str]] = {r["id"]: [] for r in rules}
+    for word in content["words"]:
+        found[word["available_from_rule"]].append(word["lemma"])
     for ex in content["exercises"]:
         if ex["status"] == "valide":
-            found += [ex["target"], *(ex.get("choices") or [] if ex["type"] == "lecture_son" else [])]
-    for rule in content["rules"]:
+            found[ex["rule_id"]] += [ex["target"], *(ex.get("choices") or [] if ex["type"] == "lecture_son" else [])]
+    for rule in rules:
+        mine = found[rule["id"]]
         for table in [rule.get("forms_table") or {}, *(rule.get("more_tables") or [])]:
             columns = table.get("target_columns") or []
-            found += [str(row[i]) for row in table.get("rows") or [] for i in columns if i < len(row)]
-        found += [e["target"] for e in rule.get("examples") or []]
-        found += [e["right"] for e in rule.get("typical_errors") or []]
-        found += [p["example"] for p in rule.get("pronunciation") or [] if p.get("example")]
-    out: dict[str, str] = {}
-    for text in map(clean, found):
-        if CYRILLIC.search(text):
-            out.setdefault(sound_key(text), text)
-    return dict(sorted(out.items()))
+            mine += [str(row[i]) for row in table.get("rows") or [] for i in columns if i < len(row)]
+        mine += [e["target"] for e in rule.get("examples") or []]
+        mine += [e["right"] for e in rule.get("typical_errors") or []]
+        mine += [p["example"] for p in rule.get("pronunciation") or [] if p.get("example")]
+    seen: set[str] = set()
+    out: dict[str, dict[str, str]] = {}
+    for rid, items in found.items():
+        for text in map(clean, items):
+            key = sound_key(text)
+            if CYRILLIC.search(text) and key not in seen:
+                seen.add(key)
+                out.setdefault(rid, {})[key] = text
+    return out
+
+
+def texts(content: dict) -> dict[str, str]:
+    """Clé → texte à dire, pour tout ce que l'appli peut faire entendre."""
+    return {k: t for mine in lesson_texts(content).values() for k, t in mine.items()}
+
+
+def read_packs(folder: Path) -> dict[str, bytes]:
+    """Sons déjà fabriqués : clé → MP3, relus dans les paquets d'après index.json."""
+    index = folder / "index.json"
+    if not index.is_file():
+        return {}
+    packs: dict[str, bytes] = {}
+    out = {}
+    for key, (name, start, length) in json.loads(index.read_text(encoding="utf-8")).items():
+        if name not in packs:
+            packs[name] = (folder / name).read_bytes()
+        out[key] = packs[name][start:start + length]
+    return out
+
+
+def write_packs(folder: Path, lessons: dict[str, dict[str, str]], sounds: dict[str, bytes]) -> None:
+    """Un paquet par leçon (les MP3 à la suite), et index.json : clé → [paquet, début, longueur]."""
+    folder.mkdir(parents=True, exist_ok=True)
+    index: dict[str, list] = {}
+    for rid, mine in lessons.items():
+        data = b""
+        for key in sorted(mine):
+            index[key] = [f"{rid}.mp3", len(data), len(sounds[key])]
+            data += sounds[key]
+        (folder / f"{rid}.mp3").write_bytes(data)
+    for old in folder.glob("*.mp3"):
+        if old.stem not in lessons:
+            old.unlink()
+    lines = ",\n".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}" for k, v in index.items())
+    (folder / "index.json").write_text("{\n" + lines + "\n}\n", encoding="utf-8")
 
 
 def file_name(key: str) -> str:
@@ -101,26 +146,30 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Enregistrements de l'appli")
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--generate", action="store_true")
+    parser.add_argument("--all", action="store_true", help="refaire aussi les sons déjà fabriqués")
     parser.add_argument("--engine", help="chemin de RHVoice-test")
     parser.add_argument("--voice", default="Dragana")
     parser.add_argument("--content", type=Path, default=COURSE)
     parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args()
-    wanted = texts(load_content(args.content))
-    missing = {k: t for k, t in wanted.items() if not (args.out / file_name(k)).is_file()}
+    lessons = lesson_texts(load_content(args.content))
+    wanted = {k: t for mine in lessons.values() for k, t in mine.items()}
+    sounds = {} if args.all else read_packs(args.out)
+    missing = {k: t for k, t in wanted.items() if k not in sounds}
     if args.generate:
         if not args.engine:
             print("Préciser --engine (chemin de RHVoice-test).", file=sys.stderr)
             return 1
-        args.out.mkdir(parents=True, exist_ok=True)
-        with ThreadPoolExecutor(4) as pool:
-            list(pool.map(lambda kt: record(kt[1], args.out / file_name(kt[0]), args.engine, args.voice), missing.items()))
+
+        def make(item: tuple[str, str]) -> tuple[str, bytes]:
+            dest = Path(tmp) / file_name(item[0])
+            record(item[1], dest, args.engine, args.voice)
+            return item[0], dest.read_bytes()
+
+        with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(4) as pool:
+            sounds.update(pool.map(make, missing.items()))
+        write_packs(args.out, lessons, sounds)
         missing = {}
-        index = {k: file_name(k) for k in wanted}
-        for old in args.out.glob("*.mp3"):
-            if old.name not in index.values():
-                old.unlink()
-        (args.out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     if args.list:
         print("\n".join(missing.values()))
     print(f"{len(wanted)} texte(s) à faire entendre, {len(missing)} sans enregistrement.")

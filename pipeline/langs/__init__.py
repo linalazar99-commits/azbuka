@@ -17,6 +17,8 @@ Ce qu'un module de langue peut fournir (tout est facultatif, generic.py donne le
 - check_content(content) -> list[str]
                              problèmes de structure propres à la langue, sur tout le cours (serbe : lettres
                              pas encore vues dans une fiche, mélange de lettres latines et cyrilliques) ;
+- check_sheets(content, lexicon) -> list[str]
+                             mots des fiches et du glossaire absents du lexique de référence ;
 - check_exercise(ex, vocab, rep, order)
                              contrôles sur l'exercice entier (choix, réponses…) ; ajoute des remarques à rep ;
 - load_lexicon() -> objet | None

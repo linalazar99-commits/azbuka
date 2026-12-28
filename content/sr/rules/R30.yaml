@@ -1,0 +1,63 @@
+id: R30
+title: 'Al său, pe sine: свој, себе, се'
+level: B1
+order: 30
+prerequisites: [R24]
+review_status: a_relire
+glossary_terms: [reflexiv, subiect]
+explanation: |
+  **Свој** înseamnă „al meu, al tău, al său…”, dar numai când lucrul aparține **subiectului** propoziției. El evită confuzia:
+
+  - **Он воли свог сина.** = Își iubește fiul (propriul fiu).
+  - **Он воли његовог сина.** = Iubește fiul altcuiva.
+
+  Se folosește pentru toate persoanele: **Узела сам своју торбу.** (Mi-am luat geanta.)
+
+  **Себе** înseamnă „pe mine însumi, pe tine însuți…”, tot pentru toate persoanele. Forma scurtă este **се**, pe care o cunoști din **вратити се** sau **играти се**.
+forms_table:
+  caption: Свој la singular
+  target_columns: [1, 2, 3]
+  headers: [Cazul, masculin, feminin, neutru]
+  rows:
+  - [genitiv, свог, своје, свог]
+  - [dativ și locativ, свом, својој, свом]
+  - ['acuzativ, lucru', свој, своју, своје]
+  - ['acuzativ, ființă', свог, своју, своје]
+  - [instrumental, својим, својом, својим]
+more_tables:
+- caption: Себе
+  target_columns: [1, 2]
+  headers: [Cazul, Forma, Exemplu]
+  rows:
+  - [genitiv și acuzativ, себе, Мислиш само на себе.]
+  - [dativ și locativ, себи, Причај ми о себи.]
+  - [instrumental, собом, Понели смо воду са собом.]
+- caption: Ce poate însemna се
+  target_columns: [0]
+  headers: [Exemplu, Înseamnă]
+  rows:
+  - [Облачим се., Mă îmbrac.]
+  - [Они се воле., Ei se iubesc (unul pe altul).]
+  - [Овде се не пуши., Aici nu se fumează.]
+exceptions:
+- '**Свој** nu poate însoți subiectul: **Његов брат је дошао**, nu „свој брат”.'
+- '**Сам / сама / само** înseamnă și „singur, eu însumi”: **Урадила сам то сама.** Atenție: **само** înseamnă și „numai”.'
+- 'La „eu” și „tu” vei auzi și **мој**, **твој**: **Узела сам моју торбу.** În scris, alege **своју**.'
+typical_errors:
+- wrong: Ана је узела њену торбу (geanta ei).
+  right: Ана је узела своју торбу.
+  why: 'Geanta aparține subiectului: своју. Cu њену, geanta este a altei femei.'
+- wrong: Свој брат је дошао.
+  right: Његов брат је дошао.
+  why: Свој nu poate sta lângă subiect.
+examples:
+- target: Сваки човек воли своју кућу.
+  translation: Fiecare om își iubește casa.
+- target: Причај ми о себи.
+  translation: Povestește-mi despre tine.
+- target: Понела је своје ствари.
+  translation: Și-a luat lucrurile cu ea.
+- target: Дете се облачи само.
+  translation: Copilul se îmbracă singur.
+- target: Овде се лепо једе.
+  translation: Aici se mănâncă bine.

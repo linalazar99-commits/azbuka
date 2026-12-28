@@ -1,0 +1,59 @@
+id: R22
+title: 'Comparația: старији, лепши, најбољи'
+level: A2
+order: 22
+prerequisites: [R07, R13]
+review_status: a_relire
+glossary_terms: [adjectiv, comparativ]
+explanation: |
+  Româna spune „mai nou”. Sârba schimbă **finalul** adjectivului: **нов** → **новији**.
+
+  Sunt trei modele:
+
+  - **-ији**, cel mai des: **нов** → **новији**, **стар** → **старији**;
+  - **-и**, cu schimbarea consoanei: **млад** → **млађи**, **јак** → **јачи**, **скуп** → **скупљи**;
+  - **-ши**, doar la câteva: **леп** → **лепши**, **лак** → **лакши**, **мек** → **мекши**.
+
+  „Cel mai” este prefixul **нај-**, scris lipit: **најновији**, **најлепши**.
+
+  „Decât” se spune **од** + genitiv înaintea unui substantiv sau pronume: **старији од мене**. Înaintea altor cuvinte (adverb, verb, prepoziție) se spune **него**: **боље данас него сутра**.
+forms_table:
+  caption: Comparativul și superlativul
+  target_columns: [0, 1, 2]
+  headers: [Adjectiv, Mai…, Cel mai…, Înseamnă]
+  rows:
+  - [нов, новији, најновији, nou]
+  - [стар, старији, најстарији, bătrân / vechi]
+  - [млад, млађи, најмлађи, tânăr]
+  - [скуп, скупљи, најскупљи, scump]
+  - [висок, виши, највиши, înalt]
+  - [брз, бржи, најбржи, rapid]
+  - [леп, лепши, најлепши, frumos]
+  - [лак, лакши, најлакши, ușor]
+  - [добар, бољи, најбољи, bun]
+  - [лош, гори, најгори, rău]
+  - [велики, већи, највећи, mare]
+  - [мали, мањи, најмањи, mic]
+exceptions:
+- 'Comparativul se schimbă după gen: **бољи филм**, **боља књига**, **боље вино**.'
+- Pentru **лош** vei auzi și **лошији**, **најлошији**.
+- 'Adverbele au forma de neutru: **боље** (mai bine), **брже** (mai repede), **више** (mai mult), **мање** (mai puțin).'
+- '**Више** înseamnă „mai mult”, dar **не… више** înseamnă „nu… mai”: **Не ради више овде.** (Nu mai lucrează aici.)'
+typical_errors:
+- wrong: Овај филм је више добар.
+  right: Овај филм је бољи.
+  why: 'Sârba nu folosește „mai” + adjectiv: schimbă cuvântul.'
+- wrong: нај лепши град
+  right: најлепши град
+  why: Нај- se scrie lipit.
+examples:
+- target: Мој брат је старији од мене.
+  translation: Fratele meu este mai mare decât mine.
+- target: Ово је најлепши град у Србији.
+  translation: Acesta este cel mai frumos oraș din Serbia.
+- target: Воз је бржи од аутобуса.
+  translation: Trenul este mai rapid decât autobuzul.
+- target: Данас ми је боље.
+  translation: Astăzi mă simt mai bine.
+- target: Лакше је читати него писати.
+  translation: Este mai ușor să citești decât să scrii.

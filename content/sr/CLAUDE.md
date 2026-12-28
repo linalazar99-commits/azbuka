@@ -22,7 +22,7 @@ Complète le `CLAUDE.md` de la racine, qui reste la référence pour tout ce qui
 - Types à privilégier : `ecoute_choix` (entendre, choisir le mot écrit), `lecture_son` (lire, choisir le son), `dictee` (entendre, écrire), puis `traduction_cible_source` (lire, comprendre).
 - Les mauvais choix sont de vrais mots du cours, déjà vus, et ils obligent à lire la lettre visée (*сат / сок / стар*). Jamais deux choix qui ne diffèrent que par ч/ћ ou џ/ђ.
 - Traductions vers le roumain : accepter la forme avec et sans article (*mamă*, *mama*, *o mamă*), « este », « e » et « -i », le pronom sujet omis (*Este aici*), et les synonymes.
-- Nominatif seulement, et « је » : pas d'accusatif avant sa règle. *Хлеб, молим* convient (forme identique), *вода, молим* est faux (*воду*). Le contrôle le refuse.
+- Dans les leçons d'alphabet : nominatif seulement, et « је ». Pas d'accusatif avant sa règle (R10). *Хлеб, молим* convient (forme identique), *вода, молим* est faux (*воду*). Le contrôle le refuse.
 - Chaque mot est entendu au moins une fois, et travaillé au moins une fois pour son sens (traduction, phrase à compléter). Un test le vérifie : si on retire un exercice, regarder quels mots il portait.
 - La correction ignore toute la ponctuation : pas de phrase dont le sens repose sur une virgule (« Nu, e aici » serait lu comme « Nu e aici »).
 
@@ -31,6 +31,7 @@ Complète le `CLAUDE.md` de la racine, qui reste la référence pour tout ce qui
 - Lettres vues, écriture, translittération, accord en genre (adjectif et nom, attribut après « је »), commande avec « молим » à l'accusatif, sons trop proches.
 - Lexique de référence : dictionnaire orthographique serbe (la forme existe) et table de lemmes de spaCy, peu fiable pour les mots courts. Commande : `python3 pipeline/lexicon.py --fetch --lang sr`. Les écarts justifiés sont dans `lexique_homographes.yaml`.
 - Limite : le lexique dit qu'un mot existe, pas que sa traduction roumaine est juste. Cela repose sur le relecteur et la relecture humaine.
+- Fiches et glossaire : chaque mot serbe existe dans le dictionnaire (`check_sheets`), sauf les fautes citées exprès (`wrong`) et les exceptions justifiées de `SHEET_WORDS_OK`.
 - Une nouvelle règle doit avoir son détecteur (`detect_rule`), sinon ses exercices restent « à relire ».
 
 ## Relecture
@@ -38,8 +39,21 @@ Complète le `CLAUDE.md` de la racine, qui reste la référence pour tout ce qui
 - Sous-agent : `relecteur-serbe` (`.claude/agents/relecteur-serbe.md`).
 - Page de relecture humaine : `app/public/relecture/sr/` (générée), pour une personne qui parle serbe et roumain.
 
-## Suite proposée, à valider avec la personne qui suit le cours
+## Programme, de A1 à C1
 
-Après l'alphabet : genre du nom et adjectif (R07) ; *бити*, être, et la négation (R08) ; présent des verbes courants (R09) ; *имати*, avoir, et l'accusatif (R10) ; pluriel du nominatif (R11) ; locatif avec *у* et *на* (R12).
+Demandé par la personne qui suit le cours : des exercices de tous les niveaux, jusqu'à C1. 45 leçons :
+
+- **A1** : R01 à R06 alphabet ; R07 genre et adjectif ; R08 *бити* ; R09 présent ; R10 accusatif et *имати* ; R11 pluriel ; R12 locatif et direction ; R13 génitif ; R14 passé.
+- **A2** : R15 futur ; R16 datif ; R17 instrumental ; R18 pronoms courts ; R19 *хоћу да, могу да, треба да* ; R20 aspect ; R21 nombres ; R22 comparaison ; R23 impératif.
+- **B1** : R24 adjectif dans tous les cas ; R25 cas au pluriel ; R26 ordre des enclitiques ; R27 conditionnel ; R28 *који* ; R29 verbes de mouvement ; R30 *свој, себе, се*.
+- **B2** : R31 trois conditions ; R32 passif ; R33 discours indirect ; R34 gérondifs ; R35 noms verbaux ; R36 numéraux collectifs ; R37 aoriste.
+- **C1** : R38 temps du récit ; R39 régime des verbes ; R40 nuances du génitif ; R41 particules ; R42 argumenter ; R43 ordre des mots ; R44 registres ; R45 expressions.
+
+Les fiches R07 à R45 sont `a_relire` tant que la personne qui suit le cours ne les a pas trouvées claires. Pas d'exercice pour une leçon avant cela. Un niveau dans l'appli veut dire « grammaire de ce niveau », pas un niveau certifié.
+
+Avant d'écrire les exercices d'une leçon de grammaire :
+
+- ajouter les mots et toutes leurs formes utiles à `words.yaml` (cas, personnes, participes), chaque forme vérifiée dans le dictionnaire ;
+- écrire le détecteur de la leçon (`detect_rule`) et les contrôles qui vont avec (cas demandé par une préposition, accord dans tous les cas).
 
 La leçon R01 donne « је » comme un mot à part (W0008) ; il deviendra « бити » avec R08, en gardant son id.

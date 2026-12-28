@@ -1,0 +1,69 @@
+id: R20
+title: 'Aspectul verbului: читати sau прочитати?'
+level: A2
+order: 20
+prerequisites: [R14, R15]
+review_status: a_relire
+glossary_terms: [aspect, perfectiv, imperfectiv]
+explanation: |
+  Aproape fiecare verb sârbesc are o **pereche**:
+
+  - **imperfectiv**: acțiunea este în curs, durează sau se repetă: **читати**;
+  - **perfectiv**: acțiunea este dusă până la capăt, o singură dată: **прочитати**.
+
+  Compară:
+
+  - **Читао сам књигу.** = Citeam cartea / am citit din ea. Nu știm dacă am terminat-o.
+  - **Прочитао сам књигу.** = Am citit cartea până la capăt.
+
+  Perfectivul se face adesea cu un prefix (**на-**, **про-**, **по-**, **у-**), alteori se schimbă mijlocul cuvântului: **куповати / купити**.
+
+  Un verb perfectiv **nu poate arăta ce faci acum**. Prezentul lui apare mai ales după **да**, **кад**, **ако**: **Хоћу да прочитам ову књигу.**
+forms_table:
+  caption: Perechi de verbe
+  target_columns: [0, 1]
+  headers: [Imperfectiv (durează), Perfectiv (gata), Înseamnă]
+  rows:
+  - [писати, написати, a scrie]
+  - [читати, прочитати, a citi]
+  - [радити, урадити, a face]
+  - [пити, попити, a bea]
+  - [јести, појести, a mânca]
+  - [куповати, купити, a cumpăra]
+  - [долазити, доћи, a veni]
+  - [узимати, узети, a lua]
+  - [давати, дати, a da]
+  - [враћати се, вратити се, a se întoarce]
+  - [почињати, почети, a începe]
+  - [завршавати, завршити, a termina]
+more_tables:
+- caption: Cum alegi
+  target_columns: [1]
+  headers: [Situația, Exemplu]
+  rows:
+  - [acum, Сада купујем хлеб.]
+  - [obicei, Сваког дана купујем хлеб.]
+  - ['o dată, gata', Јуче сам купио хлеб.]
+  - ['în viitor, durată', Сутра ћу читати.]
+  - ['în viitor, rezultat', Сутра ћу прочитати књигу.]
+exceptions:
+- 'După **почети** (a începe), **престати** (a înceta) și **наставити** (a continua) vine imperfectivul: **Почео је да чита.**'
+- 'Unele verbe au o singură formă pentru ambele: **видети** (a vedea), **ручати** (a lua prânzul), **чути** (a auzi).'
+typical_errors:
+- wrong: Сада купим хлеб.
+  right: Сада купујем хлеб.
+  why: Pentru ce faci acum ai nevoie de imperfectiv.
+- wrong: Почео је да прочита.
+  right: Почео је да чита.
+  why: După почети vine imperfectivul.
+examples:
+- target: Читао сам цело вече.
+  translation: Am citit toată seara.
+- target: Прочитао сам књигу за један дан.
+  translation: Am citit cartea într-o zi.
+- target: Сваког дана купујем хлеб.
+  translation: Cumpăr pâine în fiecare zi.
+- target: Јуче сам купила хаљину.
+  translation: Ieri am cumpărat o rochie.
+- target: Морам да завршим посао.
+  translation: Trebuie să termin treaba.

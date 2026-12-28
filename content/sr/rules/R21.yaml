@@ -1,0 +1,75 @@
+id: R21
+title: 'Numeralele: два брата, пет књига'
+level: A2
+order: 21
+prerequisites: [R13]
+review_status: a_relire
+glossary_terms: [genitiv, plural]
+explanation: |
+  Numărul hotărăște forma substantivului:
+
+  - **1** se comportă ca un adjectiv: **један брат**, **једна књига**, **једно село**;
+  - **2, 3, 4** cer o formă specială, identică la cele mai multe cuvinte cu **genitivul singular**: **два брата**, **три књиге**;
+  - **de la 5 în sus** urmează **genitivul plural**, care se termină de obicei în **-а**: **пет градова**, **шест књига**.
+
+  „Doi” este **два** la masculin și neutru, dar **две** la feminin: **два сата**, **две књиге**.
+
+  La numerele compuse contează ultimul cuvânt: **двадесет један дан**, **двадесет два дана**, **двадесет пет дана**.
+forms_table:
+  caption: Ce formă urmează?
+  target_columns: [1, 2, 3]
+  headers: [Numărul, Masculin, Feminin, Neutru]
+  rows:
+  - ['1', један град, једна књига, једно село]
+  - ['2', два града, две књиге, два села]
+  - ['3', три града, три књиге, три села]
+  - ['4', четири града, четири књиге, четири села]
+  - ['5', пет градова, пет књига, пет села]
+  - ['10', десет градова, десет књига, десет села]
+more_tables:
+- caption: Numerele de la 1 la 20
+  target_columns: [1, 3]
+  headers: [Cifra, Sârbă, Cifra, Sârbă]
+  rows:
+  - ['1', један, '11', једанаест]
+  - ['2', два, '12', дванаест]
+  - ['3', три, '13', тринаест]
+  - ['4', четири, '14', четрнаест]
+  - ['5', пет, '15', петнаест]
+  - ['6', шест, '16', шеснаест]
+  - ['7', седам, '17', седамнаест]
+  - ['8', осам, '18', осамнаест]
+  - ['9', девет, '19', деветнаест]
+  - ['10', десет, '20', двадесет]
+- caption: Numerele mari
+  target_columns: [1, 3]
+  headers: [Cifra, Sârbă, Cifra, Sârbă]
+  rows:
+  - ['30', тридесет, '80', осамдесет]
+  - ['40', четрдесет, '90', деведесет]
+  - ['50', педесет, '100', сто]
+  - ['60', шездесет, '200', двеста]
+  - ['70', седамдесет, '1000', хиљада]
+exceptions:
+- 'Ora: **један сат**, **два сата**, **пет сати**.'
+- 'Anii: **једна година**, **две године**, **пет година**.'
+- 'De la 5 în sus, verbul stă de obicei la singular, la neutru: **Дошло је пет људи.**'
+- 'Pentru copii se folosesc alte cuvinte: **двоје деце**, **троје деце** (doi copii, trei copii).'
+typical_errors:
+- wrong: два књиге
+  right: две књиге
+  why: 'Књига este feminin: „două” se spune две.'
+- wrong: пет књиге
+  right: пет књига
+  why: De la 5 în sus vine genitivul plural.
+examples:
+- target: Имам два брата и једну сестру.
+  translation: Am doi frați și o soră.
+- target: Сада је пет сати.
+  translation: Acum este ora cinci.
+- target: Кафа кошта сто педесет динара.
+  translation: Cafeaua costă o sută cincizeci de dinari.
+- target: Чекамо већ двадесет минута.
+  translation: Așteptăm deja de douăzeci de minute.
+- target: Она има тридесет три године.
+  translation: Ea are treizeci și trei de ani.

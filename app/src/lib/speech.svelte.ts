@@ -4,7 +4,7 @@
  * La langue lue est celle du cours ouvert (course.speech_lang, ex. ro-RO).
  */
 import { course, courseNameLower } from './course.svelte';
-import { forgetRecording, loadRecordings, recordingFor, recordings } from './recordings.svelte';
+import { type Clip, forgetRecording, loadRecordings, recordingFor, recordings, soundUrl } from './recordings.svelte';
 import { saveSettings, settings } from './settings.svelte';
 
 export type SpeakResult = 'ok' | 'pas_de_voix' | 'non_disponible';
@@ -25,7 +25,7 @@ export function cleanForSpeech(text: string): string {
   return text
     .replace(/\*\*?/g, '')
     .replace(/\([^)]*\)/g, ' ')
-    .replace(/[«»“”"]/g, ' ')
+    .replace(/[«»„“”"]/g, ' ')
     .replace(/\s*[→;:]\s*/g, ', ')
     .replace(/\s*\/\s*/g, ', ')
     .replace(/\s+/g, ' ')
@@ -76,6 +76,8 @@ function warn(auto: boolean) {
 }
 
 let player: HTMLAudioElement | undefined;
+/** Numéro de la dernière lecture demandée : une seule à la fois. */
+let request = 0;
 
 /**
  * Fait entendre `text` : l'enregistrement livré avec l'appli s'il existe, sinon la voix de l'appareil.
@@ -86,23 +88,33 @@ export function speak(
   synth: SpeechSynthesis | undefined = globalThis.speechSynthesis,
   { auto = false }: { auto?: boolean } = {},
 ): SpeakResult {
-  const url = recordingFor(cleanForSpeech(text));
-  if (url && typeof Audio !== 'undefined') {
+  const clip = recordingFor(cleanForSpeech(text));
+  request += 1;
+  if (clip && typeof Audio !== 'undefined') {
     synth?.cancel();
-    player ??= new Audio();
-    player.pause();
-    player.src = url;
-    player.play().catch((e: unknown) => {
-      // NotAllowedError : lecture automatique refusée ; AbortError : un autre son a pris la place. Le bouton marche.
-      const name = (e as { name?: string })?.name;
-      if (name === 'NotAllowedError' || name === 'AbortError') return;
-      // Fichier illisible ou pas encore téléchargé : la voix de l'appareil, sinon la lecture en lettres latines.
-      forgetRecording(cleanForSpeech(text));
-      if (speakWithDevice(text, synth, auto) === 'non_disponible') speechNotice.text = noSoundHelp();
-    });
+    void playClip(clip, text, synth, auto, request);
     return 'ok';
   }
+  player?.pause();
   return speakWithDevice(text, synth, auto);
+}
+
+async function playClip(clip: Clip, text: string, synth: SpeechSynthesis | undefined, auto: boolean, mine: number) {
+  player ??= new Audio();
+  player.pause();
+  try {
+    const url = await soundUrl(clip);
+    if (mine !== request) return; // un autre son a été demandé pendant le chargement
+    player.src = url;
+    await player.play();
+  } catch (e) {
+    // NotAllowedError : lecture automatique refusée ; AbortError : un autre son a pris la place. Le bouton marche.
+    const name = (e as { name?: string })?.name;
+    if (name === 'NotAllowedError' || name === 'AbortError' || mine !== request) return;
+    // Son illisible ou pas encore téléchargé : la voix de l'appareil, sinon la lecture en lettres latines.
+    forgetRecording(cleanForSpeech(text));
+    if (speakWithDevice(text, synth, auto) === 'non_disponible') speechNotice.text = noSoundHelp();
+  }
 }
 
 function speakWithDevice(text: string, synth: SpeechSynthesis | undefined, auto: boolean): SpeakResult {

@@ -107,3 +107,23 @@ table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--bord); }
 th { color: var(--discret); font-weight: 600; }
 .tableau { overflow-x: auto; }
+/* téléphone : tout le tableau doit tenir dans l'écran, traduction comprise */
+@media (max-width: 520px) {
+  .tableau table { font-size: 0.875rem; line-height: 1.35; }
+  .tableau th, .tableau td { padding: 6px 4px; }
+  .tableau th:first-child, .tableau td:first-child { padding-left: 0; }
+}
+.toucher { display: none; margin: 8px 0 0; }
+/* tableau trop large, 1er temps (lib/fitTable.ts) : l'icône disparaît, on touche le mot lui-même */
+.serre .toucher { display: block; }
+.serre .ecoutable { position: relative; text-decoration: underline dotted var(--bleu); text-underline-offset: 4px; }
+.serre .ecoutable .ecouter { position: absolute; inset: 0; width: 100%; opacity: 0; }
+.serre .ecoutable .ecouter:focus-visible { opacity: 0.35; }
+/* 2e temps : chaque ligne devient une petite carte, avec le nom de la colonne devant chaque valeur */
+.empile thead { display: none; }
+.empile table, .empile tbody, .empile tr { display: block; }
+.empile tr { padding: 8px 0; border-bottom: 1px solid var(--bord); }
+.empile tr:last-child { border-bottom: none; }
+.empile table td { display: block; position: relative; border: none; padding: 2px 0 2px 38%; font-size: 0.95rem; }
+.empile table td:first-child { padding-left: 0; font-weight: 600; }
+.empile table td:not(:first-child)::before { content: attr(data-titre); position: absolute; left: 0; width: 36%; color: var(--discret); font-size: 0.8rem; line-height: 1.25; top: 6px; white-space: normal; }

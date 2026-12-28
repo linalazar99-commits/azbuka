@@ -6,7 +6,7 @@ Le fonctionnement est décrit dans `docs/architecture.md`. **Lire `content/sr/CL
 
 ## Public et usage
 
-- Les apprenants sont des **adultes**, de niveau visé A1 à A2. On enseigne la langue standard, en registre courant, avec quelques phrases d'autres registres signalées comme telles (`register`).
+- Les apprenants sont des **adultes**, de A1 à C1 (programme dans `content/sr/CLAUDE.md`). On enseigne la langue standard, en registre courant, avec quelques phrases d'autres registres signalées comme telles (`register`).
 - Usage surtout sur un **téléphone Android**, parfois sur PC. Chacun a son appareil ; pas de synchronisation.
 - **Séances courtes** de 5 à 10 minutes, qu'on peut enchaîner.
 - Si le dépôt est **public** : n'y committer aucune donnée personnelle.

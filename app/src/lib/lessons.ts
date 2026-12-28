@@ -18,12 +18,13 @@ export function filterLessons(rules: readonly Rule[], levels: ReadonlySet<string
 
 const LEVELS_KEY = 'azbuka-niveaux';
 
-export function loadLevelFilter(): Set<string> {
+/** null : la personne n'a encore rien choisi (l'accueil montre alors le niveau de sa leçon en cours). */
+export function loadLevelFilter(): Set<string> | null {
   try {
-    const raw = JSON.parse(localStorage.getItem(LEVELS_KEY) ?? '[]');
-    return new Set(Array.isArray(raw) ? raw.filter((x) => typeof x === 'string') : []);
+    const raw = JSON.parse(localStorage.getItem(LEVELS_KEY) ?? 'null');
+    return Array.isArray(raw) ? new Set(raw.filter((x) => typeof x === 'string')) : null;
   } catch {
-    return new Set();
+    return null;
   }
 }
 

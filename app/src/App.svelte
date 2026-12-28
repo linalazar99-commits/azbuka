@@ -289,13 +289,13 @@
 {:else if view.name === 'fiche' && currentRule}
   <button type="button" class="discret" onclick={() => go({ name: 'accueil' })}>← Accueil</button>
   <RuleSheet rule={currentRule} glossary={content.glossary} />
-  <div class="bas">
-    {#if (exerciseCounts.get(currentRule.id) ?? 0) > 0}
+  {#if (exerciseCounts.get(currentRule.id) ?? 0) > 0}
+    <div class="bas">
       <button type="button" class="principal" onclick={() => go({ name: 'seance', ruleId: currentRule.id })}>Passer aux exercices</button>
-    {:else}
-      <p class="muted">Les exercices de cette leçon arrivent bientôt.</p>
-    {/if}
-  </div>
+    </div>
+  {:else}
+    <p class="muted">Les exercices de cette leçon arrivent bientôt.</p>
+  {/if}
   <button type="button" class="secondaire accueil" onclick={() => go({ name: 'accueil' })}>Retour à l'accueil</button>
 {:else if (view.name === 'seance' && currentRule) || view.name === 'revisions' || view.name === 'jour'}
   {#key `${view.name}:${currentRule?.id ?? ''}:${profile.id}`}

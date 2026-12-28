@@ -1,0 +1,63 @@
+id: R29
+title: 'Verbele de mișcare: доћи, отићи, ући, изаћи'
+level: B1
+order: 29
+prerequisites: [R20]
+review_status: a_relire
+glossary_terms: [aspect, perfectiv, imperfectiv]
+explanation: |
+  Din **ићи** (a merge) se fac multe verbe, cu un prefix care arată **direcția**. Toate sunt perfective și au o pereche imperfectivă în **-лазити**:
+
+  - **доћи / долазити**: a veni;
+  - **отићи / одлазити**: a pleca;
+  - **ући / улазити**: a intra;
+  - **изаћи / излазити**: a ieși;
+  - **прећи / прелазити**: a traversa;
+  - **проћи / пролазити**: a trece.
+
+  Prezentul perfectiv este în **-ђем**: **дођем**, **уђем**, **изађем**. Excepție: **отићи** → **одем**. Trecutul este în **-шао / -шла**: **дошао**, **дошла**.
+forms_table:
+  caption: Familia lui ићи
+  target_columns: [0, 1, 2, 3]
+  headers: [Perfectiv, eu (după да), Trecut (el / ea), Imperfectiv, Înseamnă]
+  rows:
+  - [доћи, дођем, дошао / дошла, долазити, a veni]
+  - [отићи, одем, отишао / отишла, одлазити, a pleca]
+  - [ући, уђем, ушао / ушла, улазити, a intra]
+  - [изаћи, изађем, изашао / изашла, излазити, a ieși]
+  - [прећи, пређем, прешао / прешла, прелазити, a traversa]
+  - [проћи, прођем, прошао / прошла, пролазити, a trece]
+  - [наћи, нађем, нашао / нашла, налазити, a găsi]
+more_tables:
+- caption: Ce prepoziție urmează?
+  target_columns: [0]
+  headers: [Exemplu, Înseamnă, Cazul]
+  rows:
+  - [ући у собу, a intra în cameră, у + acuzativ]
+  - [изаћи из куће, a ieși din casă, из + genitiv]
+  - [доћи до моста, a ajunge până la pod, до + genitiv]
+  - [доћи код мене, a veni la mine, код + genitiv]
+  - [прећи преко улице, a traversa strada, преко + genitiv]
+  - [проћи поред школе, a trece pe lângă școală, поред + genitiv]
+exceptions:
+- '**Наћи** înseamnă „a găsi”, dar **налазити се** înseamnă „a se afla”: **Где се налази пошта?**'
+- '**Прошли** (trecut) vine din **проћи**: **прошле године** (anul trecut). **Идући** (viitor) vine din **ићи**: **идуће године** (anul viitor). La fel de des se spune **следеће године**.'
+- 'Aceleași verbe merg și cu un vehicul: **Идем аутобусом.** **Дошли смо колима.** Există și verbe speciale: **возити** (a conduce), **путовати** (a călători), **летети** (a zbura).'
+typical_errors:
+- wrong: Изашла је од продавнице.
+  right: Изашла је из продавнице.
+  why: „Din interior” se spune из.
+- wrong: Сада дођем кући.
+  right: Сада долазим кући.
+  why: Pentru ce se întâmplă acum ai nevoie de imperfectiv.
+examples:
+- target: Изашла је из куће у осам.
+  translation: A ieșit din casă la opt.
+- target: Кад долазиш?
+  translation: Când vii?
+- target: Прешли смо преко моста.
+  translation: Am trecut podul.
+- target: Отишао је без речи.
+  translation: A plecat fără un cuvânt.
+- target: Аутобус пролази поред школе.
+  translation: Autobuzul trece pe lângă școală.

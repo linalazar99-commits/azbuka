@@ -33,4 +33,7 @@
     background: none;
     font-size: 0.85rem;
   }
+  @media (max-width: 520px) {
+    .compact { min-width: 22px; margin-left: 0; font-size: 0.75rem; }
+  }
 </style>

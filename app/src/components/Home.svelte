@@ -51,7 +51,8 @@
 
   const known = $derived(new Set(rules.map((r) => r.id)));
   const levels = $derived(lessonLevels(rules));
-  let chosen = $state(loadLevelFilter());
+  // svelte-ignore state_referenced_locally
+  let chosen = $state(loadLevelFilter() ?? new Set(rhythm?.lesson ? [rhythm.lesson.level] : []));
   const shown = $derived(filterLessons(rules, new Set([...chosen].filter((l) => levels.includes(l)))));
 
   function toggle(level: string) {

@@ -184,44 +184,67 @@ describe('enregistrements livrés avec l’appli', () => {
     expect(soundKey('Ко је то?')).toBe('ко је то?');
   });
 
-  it('lit l’enregistrement, même sur un appareil sans aucune voix', async () => {
-    await loadRecordings((async () => ({ ok: true, json: async () => ({ мама: 'a.mp3' }) })) as unknown as typeof fetch);
+  /** Le paquet de la leçon : trois octets pour « мама », deux pour « тата ». */
+  const FILES = { мама: ['R01.mp3', 0, 3], тата: ['R01.mp3', 3, 2] };
+  const pack = vi.fn(async () => ({ ok: true, arrayBuffer: async () => new Uint8Array([1, 2, 3, 4, 5]).buffer }));
+  /** Module neuf (paquets et lecteur vides), avec un lecteur audio qui échoue au besoin. */
+  async function fresh(fail: string | null, getPack: unknown = pack) {
+    vi.resetModules();
+    FakeAudio.fail = fail;
+    const blobs: Blob[] = [];
     vi.stubGlobal('Audio', FakeAudio);
-    expect(canHear('Мама!')).toBe(true);
-    expect(speak('Мама!', undefined)).toBe('ok');
-    expect(FakeAudio.last.src).toContain('audio/a.mp3');
-    expect(recordingFor('тата')).toBeNull();
-    recordings.files = { мама: 'data:audio/mpeg;base64,AAAA' };
-    expect(recordingFor('мама')).toBe('data:audio/mpeg;base64,AAAA');
+    vi.stubGlobal('fetch', getPack);
+    vi.spyOn(URL, 'createObjectURL').mockImplementation((b) => `blob:${blobs.push(b as Blob)}`);
+    const speech = await import('../src/lib/speech.svelte');
+    const rec = await import('../src/lib/recordings.svelte');
+    await rec.loadRecordings((async () => ({ ok: true, json: async () => FILES })) as unknown as typeof fetch);
+    return { ...speech, ...rec, blobs };
+  }
+
+  it('lit l’enregistrement, même sur un appareil sans aucune voix', async () => {
+    const m = await fresh(null);
+    expect(m.canHear('Мама!')).toBe(true);
+    expect(m.speak('Мама!', undefined)).toBe('ok');
+    await vi.waitFor(() => expect(FakeAudio.last.play).toHaveBeenCalled());
+    expect(FakeAudio.last.src).toBe('blob:1');
+    expect([...new Uint8Array(await m.blobs[0].arrayBuffer())]).toEqual([1, 2, 3]);
+    m.speak('тата', undefined);
+    await vi.waitFor(() => expect(m.blobs).toHaveLength(2));
+    expect([...new Uint8Array(await m.blobs[1].arrayBuffer())]).toEqual([4, 5]);
+    expect(pack).toHaveBeenCalledTimes(1); // le paquet n'est chargé qu'une fois
+    expect(m.recordingFor('сестра')).toBeNull();
   });
 
-  it('si le fichier ne se lit pas, la voix de l’appareil prend le relais', async () => {
-    recordings.files = { мама: 'a.mp3' };
-    vi.stubGlobal('Audio', FakeAudio);
-    FakeAudio.last.play.mockImplementation(() => Promise.reject({ name: 'NotSupportedError' }));
+  it('deux sons demandés de suite : seul le dernier est joué', async () => {
+    const m = await fresh(null);
+    m.speak('мама', undefined);
+    m.speak('тата', undefined);
+    await vi.waitFor(() => expect(FakeAudio.last.play).toHaveBeenCalled());
+    await vi.advanceTimersByTimeAsync(10);
+    expect(FakeAudio.last.play).toHaveBeenCalledTimes(1);
+    expect([...new Uint8Array(await m.blobs.at(-1)!.arrayBuffer())]).toEqual([4, 5]);
+  });
+
+  it('si le son ne se lit pas, la voix de l’appareil prend le relais', async () => {
+    const m = await fresh('NotSupportedError');
     const s = synth([voice('ro-RO')]);
-    speak('мама', s);
+    m.speak('мама', s);
     await vi.waitFor(() => expect(s.speak).toHaveBeenCalled());
   });
 
-  it('fichier illisible et aucune voix : le dit, et l’exercice montre la lecture', async () => {
-    recordings.files = { мама: 'a.mp3', тата: 'b.mp3' };
-    vi.stubGlobal('Audio', FakeAudio);
-    FakeAudio.last.play.mockImplementation(() => Promise.reject({ name: 'NotSupportedError' }));
-    speak('мама', undefined);
-    await vi.waitFor(() => expect(speechNotice.text).not.toBe(''));
-    expect(canHear('мама')).toBe(false);
-    expect(canHear('тата')).toBe(true);
+  it('paquet introuvable et aucune voix : le dit, et l’exercice montre la lecture', async () => {
+    const m = await fresh(null, async () => ({ ok: false, status: 404 }));
+    m.speak('мама', undefined);
+    await vi.waitFor(() => expect(m.speechNotice.text).not.toBe(''));
+    expect(m.canHear('мама')).toBe(false);
   });
 
   it('lecture automatique refusée par le navigateur : pas une panne, le bouton marche', async () => {
-    recordings.files = { мама: 'a.mp3' };
-    vi.stubGlobal('Audio', FakeAudio);
-    FakeAudio.last.play.mockImplementation(() => Promise.reject({ name: 'NotAllowedError' }));
-    speak('мама', undefined, { auto: true });
+    const m = await fresh('NotAllowedError');
+    m.speak('мама', undefined, { auto: true });
     await vi.advanceTimersByTimeAsync(START_TIMEOUT_MS);
-    expect(speechNotice.text).toBe('');
-    expect(canHear('мама')).toBe(true);
+    expect(m.speechNotice.text).toBe('');
+    expect(m.canHear('мама')).toBe(true);
   });
 
   it('sans fichier d’enregistrements, rien ne change', async () => {

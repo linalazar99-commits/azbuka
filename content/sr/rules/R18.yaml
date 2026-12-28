@@ -1,0 +1,55 @@
+id: R18
+title: 'Pronumele scurte: видим га, волим те'
+level: A2
+order: 18
+prerequisites: [R10]
+review_status: a_relire
+glossary_terms: [enclitic, acuzativ]
+explanation: |
+  „Mă, te, îl, o, ne, vă, îi, le” se spun **ме, те, га, је, нас, вас, их**. Aceste forme scurte nu au accent, deci nu pot sta primele.
+
+  **Locul lor este al doilea**, imediat după primul cuvânt sau grup de cuvinte:
+
+  - **Видим га.** (Îl văd.)
+  - **Ја га видим.** (Eu îl văd.)
+  - **Моја сестра га види.** (Sora mea îl vede.)
+
+  Dacă propoziția are și **сам, си, смо, сте, су** sau **ћу, ћеш**…, pronumele vine după ele: **Јуче сам га видела.** Numai **је** (este) vine după pronume: **Он га је видео.**
+
+  Atenție: sârba nu dublează complementul. „**Îl** văd pe Marko” se spune simplu **Видим Марка.**
+
+  După o prepoziție sau pentru contrast folosești forma lungă: **за мене**, **без тебе**, **Њега волим.**
+forms_table:
+  caption: Pronumele la acuzativ
+  target_columns: [1, 2, 3]
+  headers: ['Pe cine?', Forma scurtă, Forma lungă, Exemplu]
+  rows:
+  - [pe mine, ме, мене, Чека ме.]
+  - [pe tine, те, тебе, Волим те.]
+  - [pe el, га, њега, Видим га.]
+  - [pe ea, је, њу, Познајем је.]
+  - [pe noi, нас, нас, Зову нас.]
+  - [pe voi / pe dumneavoastră, вас, вас, Чекамо вас.]
+  - [pe ei / pe ele, их, њих, Видим их.]
+exceptions:
+- '„Pe ea” devine **ју** lângă **је** (este): **Он ју је видео.** (El a văzut-o.)'
+- '**Га** se folosește și pentru neutru: **Ово вино је добро. Купујем га.**'
+- 'La genitiv, formele sunt aproape aceleași: **Нема га.** (El nu este aici.) **Сећам се тебе.** (Îmi amintesc de tine.)'
+typical_errors:
+- wrong: Га видим.
+  right: Видим га.
+  why: Forma scurtă nu poate sta prima.
+- wrong: Ја видим га.
+  right: Ја га видим.
+  why: 'Pronumele scurt vine pe locul al doilea: aici, imediat după Ја.'
+examples:
+- target: Волим те.
+  translation: Te iubesc.
+- target: Јуче сам га видела.
+  translation: L-am văzut ieri.
+- target: Не разумем вас.
+  translation: Nu vă înțeleg.
+- target: Да ли је познајеш?
+  translation: O cunoști?
+- target: Чекамо их испред школе.
+  translation: Îi așteptăm în fața școlii.

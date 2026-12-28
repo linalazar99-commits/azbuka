@@ -1,0 +1,51 @@
+id: R15
+title: 'Viitorul: радићу, сутра ћу радити'
+level: A2
+order: 15
+prerequisites: [R14]
+review_status: a_relire
+glossary_terms: [infinitiv, enclitic]
+explanation: |
+  Viitorul se face cu formele scurte **ћу, ћеш, ће, ћемо, ћете, ће** și infinitivul. Seamănă cu „**voi** lucra”.
+
+  Contează ce este la începutul propoziției:
+
+  - verbul este primul → se lipește: **радити** + **ћу** → **радићу** (cade **-ти**);
+  - alt cuvânt este primul → rămân separate: **Сутра ћу радити.**
+
+  În locul infinitivului poți folosi **да** + prezent, ca „o **să** lucrez”: **Сутра ћу да радим.** Este foarte obișnuit în vorbire.
+
+  Negația: **нећу радити**. Întrebarea: **Да ли ћеш радити?** sau **Хоћеш ли радити?**
+forms_table:
+  caption: Радити la viitor
+  target_columns: [1, 2, 3]
+  headers: [Persoana, Verbul primul, Alt cuvânt primul, Negativ]
+  rows:
+  - [eu, радићу, ја ћу радити, нећу радити]
+  - [tu, радићеш, ти ћеш радити, нећеш радити]
+  - ['el, ea', радиће, он ће радити, неће радити]
+  - [noi, радићемо, ми ћемо радити, нећемо радити]
+  - [voi, радићете, ви ћете радити, нећете радити]
+  - ['ei, ele', радиће, они ће радити, неће радити]
+exceptions:
+- 'Verbele în **-ћи** nu se lipesc: **Доћи ћу сутра.** **Ићи ћемо заједно.**'
+- 'La verbele în **-сти**, с devine ш: **јести** → **јешћу**.'
+- '„Va fi” se spune **биће**: **Биће добро.**'
+typical_errors:
+- wrong: Радити ћу сутра.
+  right: Радићу сутра.
+  why: Când verbul este primul, -ти cade, iar ћу se lipește de el.
+- wrong: Не ћу доћи.
+  right: Нећу доћи.
+  why: 'Negația viitorului este un singur cuvânt: нећу.'
+examples:
+- target: Сутра ћу учити српски.
+  translation: Mâine voi învăța sârba.
+- target: Зваћу те вечерас.
+  translation: Te voi suna diseară.
+- target: Нећемо закаснити.
+  translation: Nu vom întârzia.
+- target: Хоћеш ли доћи?
+  translation: Vei veni?
+- target: Биће лепо време.
+  translation: Va fi vreme frumoasă.

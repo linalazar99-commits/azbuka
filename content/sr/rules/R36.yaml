@@ -1,0 +1,60 @@
+id: R36
+title: 'Doi, amândoi, vreo zece: двоје, двојица, обоје'
+level: B2
+order: 36
+prerequisites: [R21, R25]
+review_status: a_relire
+glossary_terms: [colectiv, genitiv]
+explanation: |
+  Pentru persoane, sârba are numerale speciale.
+
+  - **двоје, троје, четворо, петоро**: un grup **mixt** (bărbați și femei) sau **copii**: **двоје деце**, **њих троје**;
+  - **двојица, тројица, четворица**: numai **bărbați**: **двојица колега**;
+  - pentru femei folosești numeralul obișnuit: **две жене**.
+
+  După **двоје, троје…** și **двојица, тројица…**, substantivul stă la **genitiv**: **двоје деце**, **двојица колега**.
+
+  Cuvintele **врата** (ușă), **кола** (mașină) și **панталоне** (pantaloni) există în sârbă doar la plural și cer și ele o formă specială: **двоја врата** (două uși), **двоја кола** (două mașini), **двоје панталоне** (două perechi de pantaloni).
+forms_table:
+  caption: Cine face parte din grup?
+  target_columns: [1, 2, 3]
+  headers: [Numărul, 'copii, grup mixt', numai bărbați, numai femei]
+  rows:
+  - ['2', двоје деце, двојица мушкараца, две жене]
+  - ['3', троје деце, тројица мушкараца, три жене]
+  - ['4', четворо деце, четворица мушкараца, четири жене]
+  - ['5', петоро деце, петорица мушкараца, пет жена]
+  - [amândoi, обоје, обојица, обе]
+more_tables:
+- caption: Aproximativ
+  target_columns: [0, 2]
+  headers: [Cuvântul, Înseamnă, Exemplu]
+  rows:
+  - [десетак, vreo zece, десетак људи]
+  - [двадесетак, vreo douăzeci, двадесетак минута]
+  - [стотинак, vreo sută, стотинак страна]
+  - [неколико, 'câțiva, câteva', неколико дана]
+  - [пар, 'câțiva, câteva (familiar)', пар дана]
+exceptions:
+- 'Cu pronume, la genitiv: **нас двоје** (noi doi), **њих тројица** (ei trei, bărbați).'
+- '**Обоје** este pentru un bărbat și o femeie, **обојица** pentru doi bărbați, **обе** pentru două femei.'
+- '**Два врата** există, dar înseamnă „două gâturi”: **врат** (gât) nu este același cuvânt ca **врата** (ușă).'
+typical_errors:
+- wrong: Имам две деце.
+  right: Имам двоје деце.
+  why: Copiii se numără cu двоје, троје, четворо.
+- wrong: двоје мушкараца
+  right: двојица мушкараца
+  why: Pentru bărbați folosești двојица.
+examples:
+- target: Они имају троје деце.
+  translation: Ei au trei copii.
+- target: Нас двоје идемо пешке.
+  translation: Noi doi mergem pe jos.
+- target: Тројица мушкараца чекају испред врата.
+  translation: Trei bărbați așteaptă în fața ușii.
+- target: Купила сам двоје панталоне.
+  translation: Am cumpărat două perechi de pantaloni.
+- target: Обоје су лекари.
+  translation: Amândoi sunt medici.
+  note: Un bărbat și o femeie.

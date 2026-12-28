@@ -1,0 +1,61 @@
+id: R42
+title: 'Cum construiești un argument: међутим, стога, упркос'
+level: C1
+order: 42
+prerequisites: [R33, R35]
+review_status: a_relire
+glossary_terms: [conector, registru]
+explanation: |
+  Un text bun arată legăturile dintre idei. Conectorii de mai jos sunt potriviți într-un eseu, un e-mail serios sau o prezentare.
+
+  Unii leagă **două propoziții**: **иако**, **јер**, **с обзиром на то да**. Alții stau **înaintea unui substantiv** și cer un caz: **упркос** + dativ, **због** + genitiv, **захваљујући** + dativ.
+
+  **Међутим** (însă) deschide de obicei o propoziție nouă și este urmat de virgulă: **Стан је леп. Међутим, кирија је превисока.** (Apartamentul este frumos. Însă chiria este prea mare.) Poate sta și în interior, între virgule: **Он, међутим, није дошао.**
+forms_table:
+  caption: Conectori după rol
+  target_columns: [1]
+  headers: [Rolul, Conectorul, Înseamnă]
+  rows:
+  - [adaugi, поред тога, pe lângă asta]
+  - [adaugi ceva mai tare, штавише, ba mai mult]
+  - [opui, међутим, însă]
+  - [opui, с друге стране, pe de altă parte]
+  - [accepți o obiecție, иако, deși]
+  - [explici cauza, с обзиром на то да, având în vedere că]
+  - [arăți urmarea, стога, 'de aceea, prin urmare']
+  - [precizezi, односно, 'adică, respectiv']
+  - [dai un exemplu, на пример, de exemplu]
+  - [închei, све у свему, una peste alta]
+more_tables:
+- caption: Prepoziții care cer un caz
+  target_columns: [0, 2]
+  headers: [Prepoziția, Cazul, Exemplu, Înseamnă]
+  rows:
+  - [упркос, dativ, упркос умору, în ciuda oboselii]
+  - [захваљујући, dativ, захваљујући твојој помоћи, datorită ajutorului tău]
+  - [због, genitiv, због кише, din cauza ploii]
+  - [услед, genitiv, услед квара, ca urmare a unei defecțiuni]
+  - [уместо, genitiv, уместо кафе, în loc de cafea]
+  - [у вези са, instrumental, у вези са послом, în legătură cu munca]
+exceptions:
+- '**Захваљујући** se folosește pentru o cauză bună, **због** pentru una neutră sau rea.'
+- Norma cere **с обзиром на то да**. Forma scurtă **с обзиром да** este frecventă în vorbire, dar evit-o în scris.
+- '**Стога** și **штавише** sunt de registru formal. Într-o discuție obișnuită spui **зато** (de aceea) și **чак и** (chiar și) sau **и још** (și în plus): **Посао је тежак, и још је слабо плаћен.**'
+typical_errors:
+- wrong: упркос кише
+  right: упркос киши
+  why: Упркос cere dativul.
+- wrong: Обзиром да је касно, идемо.
+  right: С обзиром на то да је касно, идемо.
+  why: Expresia întreagă este с обзиром на то да.
+examples:
+- target: Стан је леп. Међутим, кирија је превисока.
+  translation: Apartamentul este frumos. Însă chiria este prea mare.
+- target: С обзиром на то да је касно, наставићемо сутра.
+  translation: Având în vedere că e târziu, vom continua mâine.
+- target: Упркос умору, завршила је посао.
+  translation: În ciuda oboselii, a terminat treaba.
+- target: Није одбила; штавише, одмах је пристала.
+  translation: N-a refuzat; ba mai mult, a acceptat pe loc.
+- target: Иако није студирао, много зна.
+  translation: Deși nu a făcut facultatea, știe multe.

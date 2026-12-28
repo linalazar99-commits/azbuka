@@ -1,0 +1,51 @@
+id: R35
+title: 'Substantivele din verbe: читање, учење, решење'
+level: B2
+order: 35
+prerequisites: [R20, R13]
+review_status: a_relire
+glossary_terms: [substantiv_verbal, genitiv]
+explanation: |
+  Dintr-un verb poți face un substantiv neutru, ca „a citi” → „citire, cititul”: **читати** → **читање**.
+
+  - Verbele imperfective dau numele **acțiunii**: **читање** (cititul), **учење** (învățarea), **путовање** (călătoria).
+  - Câteva verbe perfective dau numele **rezultatului**: **решење** (soluția), **обавештење** (anunțul).
+
+  Complementul direct (cel de la acuzativ) trece la **genitiv**: **учити језик** → **учење језика**. Celelalte rămân de obicei la fel: **путовати возом** → **путовање возом**.
+
+  Aceste cuvinte sunt practice după o prepoziție: **пре спавања** (înainte de culcare), **за читање** (de citit). Prea multe la un loc fac însă textul greoi, ca în română.
+forms_table:
+  caption: De la verb la substantiv
+  target_columns: [0, 1, 3]
+  headers: [Verb, Substantiv, Înseamnă, Expresie]
+  rows:
+  - [читати, читање, cititul, читање књига]
+  - [учити, учење, învățarea, учење језика]
+  - [писати, писање, scrisul, писање писма]
+  - [путовати, путовање, călătoria, путовање возом]
+  - [пушити, пушење, fumatul, забрањено пушење]
+  - [спавати, спавање, dormitul, пре спавања]
+  - [питати, питање, întrebarea, тешко питање]
+  - [решити, решење, soluția, добро решење]
+  - [разумевати, разумевање, înțelegerea, хвала на разумевању]
+exceptions:
+- 'Unele verbe în **-ити** schimbă consoana, ca la pasiv: **кашњење** (întârziere, din **каснити**), **грађење** (din **градити**), **ношење** (din **носити**).'
+- 'În vorbire, o propoziție sună mai firesc: **јер каснимо** în loc de **због кашњења**.'
+typical_errors:
+- wrong: Пијем чај пре спавати.
+  right: Пијем чај пре спавања.
+  why: După o prepoziție ai nevoie de substantiv, nu de infinitiv.
+- wrong: учење језик
+  right: учење језика
+  why: Complementul direct trece la genitiv.
+examples:
+- target: Пушење је забрањено.
+  translation: Fumatul este interzis.
+- target: Читање ми помаже да се опустим.
+  translation: Cititul mă ajută să mă relaxez.
+- target: Хвала на разумевању.
+  translation: Mulțumim pentru înțelegere.
+- target: Учење језика тражи време.
+  translation: Învățarea unei limbi cere timp.
+- target: Пијем чај пре спавања.
+  translation: Beau ceai înainte de culcare.

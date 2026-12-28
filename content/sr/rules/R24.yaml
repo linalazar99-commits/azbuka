@@ -1,0 +1,57 @@
+id: R24
+title: 'Adjectivul în toate cazurile: у новом стану'
+level: B1
+order: 24
+prerequisites: [R13, R16, R17]
+review_status: a_relire
+glossary_terms: [adjectiv, caz]
+explanation: |
+  Adjectivul are **același gen, număr și caz** ca substantivul lui. Vestea bună: terminațiile sunt puține și se repetă.
+
+  - masculin și neutru: **-ог** la genitiv, **-ом** la dativ și locativ, **-им** la instrumental;
+  - feminin: **-е** la genitiv, **-ој** la dativ și locativ, **-у** la acuzativ, **-ом** la instrumental.
+
+  La masculin și neutru, după **ж, ч, ш, ђ, ћ, љ, њ, ј**, terminațiile **-ог** și **-ом** devin **-ег** și **-ем**: **наш** → **нашег**, **нашем**; **лош** → **лошег**, **лошем**. Femininul nu se schimbă: **нашом кућом**.
+
+  La fel se schimbă **овај** (**овог**, **овом**, **овим**) și posesivele. **Мој** și **твој** au forme scurte: **мог**, **мом**.
+forms_table:
+  caption: 'Adjectivul la singular: нов'
+  target_columns: [1, 2]
+  headers: [Cazul, masculin / neutru, feminin]
+  rows:
+  - [nominativ, нови стан / ново село, нова кућа]
+  - [genitiv, новог стана, нове куће]
+  - [dativ, новом стану, новој кући]
+  - ['acuzativ, lucru', нови стан / ново село, нову кућу]
+  - ['acuzativ, ființă', новог друга, нову другарицу]
+  - [instrumental, новим станом, новом кућом]
+  - [locativ, у новом стану, у новој кући]
+more_tables:
+- caption: Posesivele și „acesta”
+  target_columns: [1, 2, 3, 4]
+  headers: [Cazul, мој (m.), моја (f.), овај (m.), ова (f.)]
+  rows:
+  - [genitiv, мог, моје, овог, ове]
+  - [dativ și locativ, мом, мојој, овом, овој]
+  - [instrumental, мојим, мојом, овим, овом]
+exceptions:
+- 'Vei întâlni și forme mai lungi, cu o vocală în plus: **новога**, **новоме**, **мојега**. Înseamnă același lucru.'
+- 'La acuzativ masculin contează dacă este ființă: **Видим новог суседа**, dar **Видим нови ауто**.'
+typical_errors:
+- wrong: у новом кући
+  right: у новој кући
+  why: 'Кућа este feminin: la locativ, adjectivul are -ој.'
+- wrong: са мој брат
+  right: са мојим братом
+  why: 'Și posesivul trece la instrumental: мојим.'
+examples:
+- target: Живимо у новом стану.
+  translation: Locuim într-un apartament nou.
+- target: Путујем са старим пријатељем.
+  translation: Călătoresc cu un vechi prieten.
+- target: Сећам се тог дана.
+  translation: Îmi amintesc de ziua aceea.
+- target: Шта мислиш о овој књизи?
+  translation: Ce părere ai despre cartea aceasta?
+- target: Били смо код моје баке.
+  translation: Am fost la bunica mea.

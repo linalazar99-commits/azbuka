@@ -1,0 +1,64 @@
+id: R41
+title: 'Cuvintele mici care schimbă tonul: ваљда, зар, баш, тек'
+level: C1
+order: 41
+prerequisites: [R26]
+review_status: a_relire
+glossary_terms: [particula, registru]
+explanation: |
+  Majoritatea acestor cuvinte nu schimbă faptele, ci **atitudinea** ta. Fără ele, vorbirea este corectă, dar rece. **Тек** și **једва** spun și când sau cum se întâmplă ceva.
+
+  Compară:
+
+  - **Доћи ће.** = Va veni.
+  - **Ваљда ће доћи.** = Cred că vine, sper.
+  - **Зар ће доћи?** = Chiar vine? (mă miră)
+  - **Ипак ће доћи.** = Totuși va veni.
+
+  O capcană: „abia” este **тек** când vorbești despre timp (**тек јуче**, abia ieri), dar **једва** când ceva se face cu greu (**једва ходам**, abia merg).
+forms_table:
+  caption: Particule și nuanțe
+  target_columns: [0, 2]
+  headers: [Cuvântul, Nuanța, Exemplu, Înseamnă]
+  rows:
+  - [ваљда, 'presupunere, speranță', Ваљда ће бити боље., Sper că va fi mai bine.]
+  - [зар, mirare, 'Зар не знаш?', 'Chiar nu știi?']
+  - [баш, 'accent, „chiar”', Баш је лепо!, Chiar e frumos!]
+  - [бар, minimul dorit, Сачекај бар мало., Așteaptă măcar puțin.]
+  - [чак, neașteptat, Чак је и он дошао., Până și el a venit.]
+  - [ипак, contrar așteptării, Ипак сам дошла., Totuși am venit.]
+  - [тек, mai târziu decât credeai, Дошао је тек јуче., A venit abia ieri.]
+  - [једва, cu greutate, Једва те чујем., Abia te aud.]
+  - [таман, exact cât trebuie, Таман на време., Exact la timp.]
+more_tables:
+- caption: Din vorbirea de zi cu zi
+  target_columns: [0]
+  headers: [Cuvântul, Când îl auzi]
+  rows:
+  - [ма, 'respinge sau liniștește: **Ма пусти!** (Las-o baltă!)']
+  - [па, 'leagă ideile, ca „păi”: **Па добро.** (Păi bine.)']
+  - [бре, 'ca „bre” sau „măi”: **Дођи, бре!** Foarte familiar.']
+  - [е, '„ei”: **Е, то је друго.** (Ei, asta e altceva.)']
+exceptions:
+- '**Зар не?** la sfârșitul propoziției înseamnă „nu-i așa?”: **Лепо је, зар не?**'
+- '**Таман** este același cuvânt ca „taman” din româna populară.'
+- '**Бре** vine din același spațiu balcanic ca „bre” din română. Folosește-l doar cu prietenii.'
+- '**Једва чекам!** înseamnă „Abia aștept!”, ca în română.'
+typical_errors:
+- wrong: Дошао је једва јуче.
+  right: Дошао је тек јуче.
+  why: Pentru timp, „abia” este тек.
+- wrong: Тек ходам од умора.
+  right: Једва ходам од умора.
+  why: Pentru ceva făcut cu greu, „abia” este једва.
+examples:
+- target: Ваљда ће све бити у реду.
+  translation: Sper că totul va fi în regulă.
+- target: Зар ниси знао?
+  translation: Chiar nu știai?
+- target: Баш ми је драго!
+  translation: Mă bucur tare mult!
+- target: Јави се бар једном недељно.
+  translation: Dă un semn măcar o dată pe săptămână.
+- target: Ма пусти, није важно.
+  translation: Las-o baltă, nu e important.

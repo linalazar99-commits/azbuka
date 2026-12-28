@@ -1,0 +1,59 @@
+id: R17
+title: 'Instrumentalul: с мамом, аутобусом'
+level: A2
+order: 17
+prerequisites: [R13]
+review_status: a_relire
+glossary_terms: [caz, instrumental, prepozitie]
+explanation: |
+  **Instrumentalul** traduce de obicei „cu”. Dar sârba face o diferență pe care româna nu o face:
+
+  - **cu cine** sau împreună cu ce → **с** ori **са** + instrumental: **с мамом** (cu mama), **кафа с млеком** (cafea cu lapte);
+  - **cu ce unealtă**, cu ce mijloc de transport → **fără prepoziție**: **пишем оловком** (scriu cu creionul), **идем аутобусом** (merg cu autobuzul).
+
+  Terminația este aproape mereu **-ом**: **брат** → **братом**, **сестра** → **сестром**, **село** → **селом**. Masculinele care se termină în **ч, ш, ж, ћ, ђ, џ, ј, љ, њ** și neutrele în **-е** au **-ем**: **пријатељ** → **пријатељем**, **море** → **морем**. La fel **отац** → **оцем**.
+forms_table:
+  caption: Instrumentalul singular
+  target_columns: [1, 2, 3]
+  headers: [Genul, Nominativ, Instrumental, Cu adjectiv]
+  rows:
+  - [masculin, брат, братом, мојим братом]
+  - ['masculin în -љ, -ч, -ш…', пријатељ, пријатељем, добрим пријатељем]
+  - [feminin, сестра, сестром, мојом сестром]
+  - [neutru în -о, млеко, млеком, топлим млеком]
+  - [neutru în -е, море, морем, топлим морем]
+more_tables:
+- caption: Pronumele la instrumental
+  target_columns: [1]
+  headers: ['Cu cine?', Forma]
+  rows:
+  - [cu mine, са мном]
+  - [cu tine, с тобом]
+  - [cu el, с њим]
+  - [cu ea, с њом]
+  - [cu noi, с нама]
+  - [cu voi / cu dumneavoastră, с вама]
+  - [cu ei / cu ele, с њима]
+exceptions:
+- '**Са** se folosește înainte de **с, з, ш, ж** și în **са мном**: **са сестром**. În rest, poți spune și **с**, și **са**.'
+- '**Пред** (în fața), **над** (deasupra), **под** (sub) și **међу** (printre) cer și ele instrumentalul când arată unde se află ceva: **под столом**. „Între” două lucruri se spune **између** + genitiv.'
+- 'Zilele la instrumental arată un obicei: **суботом** (sâmbăta), **викендом** (în weekenduri).'
+- 'Femininele în consoană au **-у** sau **-и**: **љубављу**, **ноћу** (noaptea).'
+typical_errors:
+- wrong: Идем с аутобусом.
+  right: Идем аутобусом.
+  why: Mijlocul de transport stă fără prepoziție.
+- wrong: Идем мамом у град.
+  right: Идем с мамом у град.
+  why: Pentru „împreună cu cineva” ai nevoie de с.
+examples:
+- target: Идем на посао аутобусом.
+  translation: Merg la serviciu cu autobuzul.
+- target: Пијем кафу с млеком.
+  translation: Beau cafea cu lapte.
+- target: Разговарала сам са сестром.
+  translation: Am vorbit cu sora mea.
+- target: Дете пише оловком.
+  translation: Copilul scrie cu creionul.
+- target: Он живи с мајком.
+  translation: El locuiește cu mama lui.
