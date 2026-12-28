@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://freelingo.local/schemas/exercise.schema.json",
+  "title": "Exercice (format source, dans content/)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "rule_id",
+    "word_ids",
+    "type",
+    "instruction",
+    "target",
+    "translation",
+    "accepted_answers",
+    "explanation",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/exercise_id"
+    },
+    "rule_id": {
+      "$ref": "common.schema.json#/$defs/rule_id"
+    },
+    "word_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/word_id"
+      }
+    },
+    "type": {
+      "enum": [
+        "choix_multiple",
+        "phrase_a_trou",
+        "remise_en_ordre",
+        "transformation",
+        "traduction_cible_source",
+        "traduction_source_cible",
+        "ecoute_choix",
+        "dictee",
+        "lecture_son"
+      ],
+      "description": "Types sonores (target est lu par la synthèse vocale) : ecoute_choix = entendre et choisir le mot écrit ; dictee = entendre et écrire ; lecture_son = lire et choisir le bon son (les choix sont lus, pas affichés)."
+    },
+    "instruction": {
+      "$ref": "common.schema.json#/$defs/nonempty_text",
+      "description": "Consigne affichée, dans la langue source du cours (le français pour le roumain)."
+    },
+    "target": {
+      "$ref": "common.schema.json#/$defs/nonempty_text",
+      "description": "Phrase complète et correcte dans la langue apprise (écrite en premier)."
+    },
+    "translation": {
+      "$ref": "common.schema.json#/$defs/nonempty_text",
+      "description": "Traduction naturelle dans la langue source du cours."
+    },
+    "prompt": {
+      "$ref": "common.schema.json#/$defs/nonempty_text",
+      "description": "Texte présenté à l'élève quand il diffère de target/translation : phrase à trou (avec ___), forme à transformer."
+    },
+    "choices": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/nonempty_text"
+      }
+    },
+    "tokens": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "common.schema.json#/$defs/nonempty_text"
+      },
+      "description": "Mots à remettre dans l'ordre (l'appli les mélange)."
+    },
+    "accepted_answers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/nonempty_text"
+      },
+      "description": "Toutes les réponses justes ; la première est la réponse de référence."
+    },
+    "diacritics_strict": {
+      "type": "boolean",
+      "default": false,
+      "description": "Vrai si les diacritiques distinguent deux formes visées par l'exercice (casă / casa) : une réponse sans diacritiques est alors fausse."
+    },
+    "explanation": {
+      "$ref": "common.schema.json#/$defs/nonempty_text",
+      "description": "Explication montrée après une erreur, qui renvoie à la règle."
+    },
+    "status": {
+      "enum": [
+        "valide",
+        "a_relire",
+        "rejete"
+      ]
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Résultats des contrôles (source uniquement, retirés du bundle).",
+      "properties": {
+        "lexicon": {
+          "enum": [
+            "ok",
+            "echec",
+            "non_fait"
+          ]
+        },
+        "back_translation": {
+          "enum": [
+            "ok",
+            "ecart",
+            "non_fait"
+          ]
+        },
+        "reviewer": {
+          "enum": [
+            "ok",
+            "doute",
+            "non_fait"
+          ]
+        },
+        "human": {
+          "enum": [
+            "ok",
+            "a_corriger",
+            "non_fait"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "register": {
+      "enum": [
+        "courant",
+        "familier",
+        "soutenu"
+      ],
+      "default": "courant",
+      "description": "Registre de langue de la phrase."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "choix_multiple"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "choices",
+          "prompt"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "phrase_a_trou"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "prompt"
+        ],
+        "properties": {
+          "prompt": {
+            "pattern": "___"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "remise_en_ordre"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "tokens"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "transformation"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "prompt"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "enum": [
+              "ecoute_choix",
+              "lecture_son"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "choices"
+        ]
+      }
+    }
+  ]
+}

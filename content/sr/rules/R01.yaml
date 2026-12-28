@@ -1,0 +1,91 @@
+id: R01
+title: "Alfabetul 1: А Е Ј К М О Т, litere pe care le știi deja"
+level: A1
+order: 1
+prerequisites: []
+review_status: valide
+letters: [А, Е, Ј, К, М, О, Т]
+glossary_terms: [alfabet_chirilic, alfabet_latin, articol, gen, neutru]
+explanation: |
+  Sârba se citește exact cum se scrie: **o literă = un sunet**. Nu există litere mute. Alfabetul chirilic sârbesc are 30 de litere, iar pe primele șapte le citești chiar acum.
+
+  **Șase litere sunt ca în română:** А, Е, К, М, О, Т. Deci **мама** se citește „mama”, iar **комета** se citește „cometa”.
+
+  **O literă are alt sunet:** **Ј** se citește ca „i” scurt din „iar”, niciodată ca „j” din „joc”. Așadar **ја** (eu) se citește „ia”, iar **мој** (al meu) se citește „moi”.
+
+  **Cum înveți:** apasă pe 🔊, ascultă cuvântul, apoi citește-l tu cu voce tare. Lângă fiecare cuvânt ai și scrierea lui latină: în Serbia vei vedea ambele alfabete. Atenție: și în scrierea latină, **j** se citește „i” scurt, deci „moj” se citește „moi”.
+
+  **Primele propoziții:** **је** înseamnă „este”. Cu **то** (asta) spui ce vezi: **То је мама.** Sârba nu are articole: **мама** poate fi „mamă”, „o mamă” sau „mama”.
+forms_table:
+  caption: Literele noi
+  target_columns: [2]
+  headers: [Litera, Se citește, Cuvânt, Înseamnă]
+  rows:
+    - [А а, a, мама, mamă]
+    - [Е е, e, тетка, mătușă]
+    - [Ј ј, "i scurt, ca în „iar”", ја, eu]
+    - [К к, "c, ca în „cap”", како, cum]
+    - [М м, m, мак, mac]
+    - [О о, o, око, ochi]
+    - [Т т, t, тата, tată]
+more_tables:
+  - caption: Cuvinte noi
+    target_columns: [0]
+    headers: [Cuvântul, Alfabetul latin, Înseamnă]
+    rows:
+      - [мама, mama, mamă]
+      - [мајка, majka, mamă (mai formal)]
+      - [тата, tata, tată]
+      - [тетка, tetka, mătușă]
+      - [ја, ja, eu]
+      - [ко, ko, cine]
+      - [то, to, "asta, acesta, aceasta"]
+      - [је, je, este]
+      - [како, kako, cum]
+      - [тамо, tamo, acolo]
+      - [ако, ako, dacă]
+      - [јаје, jaje, ou]
+      - [око, oko, ochi]
+      - [мак, mak, mac (floarea)]
+      - [јак, jak, puternic]
+      - [комета, kometa, cometă]
+      - [кајак, kajak, caiac]
+  - caption: „Al meu” se schimbă după gen
+    target_columns: [1]
+    headers: [Gen, Exemplu, Înseamnă]
+    rows:
+      - [masculin, м**ој** тата, tatăl meu]
+      - [feminin, мој**а** мама, mama mea]
+      - [neutru, мој**е** јаје, oul meu]
+exceptions:
+  - "**К, М, О, Т** mici arată ca cele mari, doar mai mici: к, м, о, т. Iar **а**, **е** și **ј** mici arată ca în alfabetul latin."
+  - "**К** este mereu „c” tare: **ке** s-ar citi „che”, nu „ce”."
+  - "Accentul nu se scrie. În sârba standard, el nu cade pe ultima silabă a cuvintelor cu mai multe silabe. Cel mai simplu este să asculți 🔊 și să repeți."
+typical_errors:
+  - wrong: То е мама.
+    right: То је мама.
+    why: "Verbul „este” se scrie cu două litere: ј + е. În română scriem „este” și rostim „ieste”; în sârbă, sunetul „i” se scrie."
+  - wrong: моја тата
+    right: мој тата
+    why: "Тата se termină în -а, dar este masculin, ca „tata” în română: мој тата."
+examples:
+  - target: Ко је то?
+    translation: Cine este acesta?
+    note: "**То** este același pentru toți: bărbat, femeie sau lucru."
+  - target: То је мама.
+    translation: Aceasta este mama.
+  - target: То је мој тата.
+    translation: Acesta este tatăl meu.
+  - target: Мама је тамо.
+    translation: Mama este acolo.
+  - target: Тата је јак.
+    translation: Tata este puternic.
+pronunciation:
+  - grapheme: Ј ј
+    simple: "ca „i” din „iar” sau din „cui”"
+    ipa: j
+    example: јаје
+  - grapheme: Е е
+    simple: "mereu „e” curat, ca în „mere”; niciodată „ie”, ca în „el”"
+    ipa: e
+    example: тетка

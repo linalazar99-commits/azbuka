@@ -1,0 +1,23 @@
+# Écarts connus de la table de lemmes serbe (spaCy, tirée de srLex) : forme → mot qu'elle donne à la place du bon.
+# « table: null » : la forme n'est pas dans la table. Dans tous les cas, la forme existe dans le dictionnaire
+# orthographique, et l'écart est justifié. Il ne vaut que si la table donne exactement le mot noté.
+#
+# Adjectifs : la table donne souvent l'adverbe en -о (добро : bien) ou répète la forme au lieu du masculin.
+# Ces féminins en -а et neutres en -о sont les formes régulières du nominatif singulier.
+- {forme: јако, mot: јак, table: јако, raison: "Neutre de јак ; aussi l'adverbe « tare, foarte »."}
+- {forme: нова, mot: нов, table: нова, raison: "Féminin régulier de нов."}
+- {forme: ново, mot: нов, table: ново, raison: "Neutre régulier de нов."}
+- {forme: стара, mot: стар, table: старати, raison: "Féminin régulier de стар ; la table y voit le verbe старати (се), prendre soin."}
+- {forme: старо, mot: стар, table: старо, raison: "Neutre régulier de стар."}
+- {forme: добра, mot: добар, table: добро, raison: "Féminin de добар (le а mobile tombe) ; la table y voit le nom добро, le bien."}
+- {forme: добро, mot: добар, table: добро, raison: "Neutre de добар ; aussi l'adverbe « bine »."}
+- {forme: лепа, mot: леп, table: null, raison: "Féminin régulier de леп, absent de la table."}
+- {forme: лепо, mot: леп, table: лепо, raison: "Neutre de леп ; aussi l'adverbe « frumos »."}
+- {forme: мала, mot: мали, table: мала, raison: "Féminin de мали."}
+- {forme: мало, mot: мали, table: мало, raison: "Neutre de мали ; aussi l'adverbe « puțin »."}
+- {forme: велика, mot: велики, table: велик, raison: "Féminin de велики ; la table choisit la forme courte велик du même adjectif."}
+- {forme: велико, mot: велики, table: велико, raison: "Neutre de велики."}
+- {forme: жута, mot: жут, table: null, raison: "Féminin régulier de жут, absent de la table."}
+- {forme: жуто, mot: жут, table: null, raison: "Neutre régulier de жут, absent de la table."}
+- {forme: ради, mot: радити, table: ради, raison: "3e personne du singulier de радити ; la table y voit la préposition ради (pour)."}
+- {forme: чита, mot: читати, table: null, raison: "3e personne du singulier de читати, absente de la table."}

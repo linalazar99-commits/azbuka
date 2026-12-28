@@ -1,0 +1,756 @@
+# Exercices de la règle R06.
+- id: E00234
+  rule_id: R06
+  word_ids: [W0107]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: кућа
+  translation: casă
+  choices: [кафа, кућа, кухиња]
+  accepted_answers: [кућа]
+  explanation: 'Ћ = „ci” foarte moale: кућа (casă).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00235
+  rule_id: R06
+  word_ids: [W0113]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: љубав
+  translation: dragoste
+  choices: [љубав, шума, недеља]
+  accepted_answers: [љубав]
+  explanation: 'Љ = „li” foarte scurt: љубав (dragoste).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00236
+  rule_id: R06
+  word_ids: [W0117]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: књига
+  translation: carte
+  choices: [књига, кухиња, коњ]
+  accepted_answers: [књига]
+  explanation: 'Њ = „ni” foarte scurt, imediat după К: књига (carte).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00237
+  rule_id: R06
+  word_ids: [W0121]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: џем
+  translation: gem
+  choices: [џеп, ђак, џем]
+  accepted_answers: [џем]
+  explanation: 'Џ = „ge” din „gem”: џем înseamnă chiar „gem”. Џеп (buzunar) se termină în П.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00238
+  rule_id: R06
+  word_ids: [W0104]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: ћао
+  translation: salut, pa
+  choices: [ћао, чај, ђак]
+  accepted_answers: [ћао]
+  explanation: 'Ћао sună aproape ca „ciao”: salut sau pa.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00239
+  rule_id: R06
+  word_ids: [W0108]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: ноћ
+  translation: noapte
+  choices: [нов, нос, ноћ]
+  accepted_answers: [ноћ]
+  explanation: 'Ћ la sfârșit = „ci” foarte moale: ноћ (noapte). Нос se termină în С = s.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00240
+  rule_id: R06
+  word_ids: [W0114]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: пријатељ
+  translation: prieten
+  choices: [пријатељ, пиџама, његов]
+  accepted_answers: [пријатељ]
+  explanation: 'Љ la sfârșit = „li” foarte scurt: пријатељ (prieten).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00241
+  rule_id: R06
+  word_ids: [W0112]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: рођендан
+  translation: zi de naștere
+  choices: [Београд, рођендан, добар дан]
+  accepted_answers: [рођендан]
+  explanation: 'Ђ = „gi” foarte moale: рођендан (zi de naștere).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00242
+  rule_id: R06
+  word_ids: [W0109]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: шећер
+  translation: zahăr
+  choices: [центар, шећер, воће]
+  accepted_answers: [шећер]
+  explanation: 'Ш = ș, Ћ = „ci” foarte moale: шећер (zahăr).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00243
+  rule_id: R06
+  word_ids: [W0106, W0108]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Лаку ноћ!
+  translation: Noapte bună!
+  choices: [Добар дан!, Довиђења!, Лаку ноћ!]
+  accepted_answers: [Лаку ноћ!]
+  explanation: Лаку ноћ = noapte bună. Ноћ înseamnă „noapte”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00244
+  rule_id: R06
+  word_ids: [W0065, W0008, W0009, W0117]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Где је моја књига?
+  translation: Unde este cartea mea?
+  choices: ['Где је моја пиџама?', 'Где је кухиња?', 'Где је моја књига?']
+  accepted_answers: ['Где је моја књига?']
+  explanation: Књига = carte. Пиџама = pijama.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00245
+  rule_id: R06
+  word_ids: [W0031, W0008, W0115]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Сутра је недеља.
+  translation: Mâine este duminică.
+  choices: [Сутра је мој рођендан., Земља је велика., Сутра је недеља.]
+  accepted_answers: [Сутра је недеља.]
+  explanation: Недеља = duminică. Рођендан = zi de naștere.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00246
+  rule_id: R06
+  word_ids: [W0118]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: коњ
+  translation: cal
+  choices: [коњ, ноћ, његов]
+  accepted_answers: [коњ]
+  explanation: 'Њ la sfârșit = „ni” foarte scurt: коњ (cal).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00247
+  rule_id: R06
+  word_ids: [W0111]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: ђак
+  translation: elev
+  choices: [ђак, јак, џем]
+  accepted_answers: [ђак]
+  explanation: 'Ђ = „gi” foarte moale: ђак (elev). Јак începe cu „i” scurt.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00248
+  rule_id: R06
+  word_ids: [W0116]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: земља
+  translation: pământ, țară
+  choices: [недеља, зима, земља]
+  accepted_answers: [земља]
+  explanation: 'Љ = „li” foarte scurt: земља (pământ, țară).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00249
+  rule_id: R06
+  word_ids: [W0110]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: воће
+  translation: fructe
+  choices: [воће, вода, ноћ]
+  accepted_answers: [воће]
+  explanation: 'Ћ = „ci” foarte moale: воће (fructe).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00250
+  rule_id: R06
+  word_ids: [W0105]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: довиђења
+  translation: la revedere
+  choices: [рођендан, довиђења, добар дан]
+  accepted_answers: [довиђења]
+  explanation: 'Ђ și Њ în același cuvânt: довиђења (la revedere).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00251
+  rule_id: R06
+  word_ids: [W0123]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: пиџама
+  translation: pijama
+  choices: [пријатељ, пиџама, џем]
+  accepted_answers: [пиџама]
+  explanation: 'Џ = „ge” din „geam”: пиџама (pijama) se citește „pigeama”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00252
+  rule_id: R06
+  word_ids: [W0120]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: његов
+  translation: al lui
+  choices: [књига, његов, нога]
+  accepted_answers: [његов]
+  explanation: 'Њ la început: „ni” foarte scurt + „egov”. Înseamnă „al lui”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00253
+  rule_id: R06
+  word_ids: [W0119, W0008, W0060]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Кухиња је мала.
+  translation: Bucătăria este mică.
+  choices: [Џеп је мали., Кућа је велика., Кухиња је мала.]
+  accepted_answers: [Кухиња је мала.]
+  explanation: 'Кухиња = bucătărie: Х = h, Њ = „ni” foarte scurt.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00254
+  rule_id: R06
+  word_ids: [W0107]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: кућа
+  translation: casă
+  accepted_answers: [кућа]
+  explanation: '„Ci” foarte moale se scrie Ћ: кућа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00255
+  rule_id: R06
+  word_ids: [W0118]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: коњ
+  translation: cal
+  accepted_answers: [коњ]
+  explanation: '„Ni” foarte scurt se scrie cu o singură literă, Њ: коњ.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00256
+  rule_id: R06
+  word_ids: [W0113]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: љубав
+  translation: dragoste
+  accepted_answers: [љубав]
+  explanation: '„Li” foarte scurt se scrie cu o singură literă, Љ: љубав.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00257
+  rule_id: R06
+  word_ids: [W0122]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: џеп
+  translation: buzunar
+  accepted_answers: [џеп]
+  explanation: '„Ge” din „gem” se scrie Џ: џеп.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00258
+  rule_id: R06
+  word_ids: [W0111]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: ђак
+  translation: elev
+  accepted_answers: [ђак]
+  explanation: '„Gi” foarte moale se scrie Ђ: ђак.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00259
+  rule_id: R06
+  word_ids: [W0110]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: воће
+  translation: fructe
+  accepted_answers: [воће]
+  explanation: '„Ci” foarte moale se scrie Ћ: воће.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00260
+  rule_id: R06
+  word_ids: [W0117]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: књига
+  translation: carte
+  accepted_answers: [књига]
+  explanation: '„Ni” foarte scurt se scrie Њ, nu Н + И: књига.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00261
+  rule_id: R06
+  word_ids: [W0106, W0108]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Лаку ноћ!
+  translation: Noapte bună!
+  accepted_answers: [Лаку ноћ!]
+  explanation: 'Două cuvinte: лаку și ноћ. La sfârșit, Ћ.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00262
+  rule_id: R06
+  word_ids: [W0115]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: недеља
+  translation: duminică
+  accepted_answers: [duminică, duminica, o duminică, săptămână, săptămâna, o săptămână]
+  explanation: Недеља înseamnă „duminică”, dar și „săptămână”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00263
+  rule_id: R06
+  word_ids: [W0109]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: шећер
+  translation: zahăr
+  accepted_answers: [zahăr, zahărul, un zahăr]
+  explanation: Шећер = zahăr.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00264
+  rule_id: R06
+  word_ids: [W0007, W0008, W0009, W0114]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је мој пријатељ.
+  translation: Acesta este prietenul meu.
+  accepted_answers: [Acesta este prietenul meu., Acesta e prietenul meu., Acesta-i prietenul meu., Asta este prietenul meu., Asta e prietenul meu., Asta-i prietenul meu., Ăsta este prietenul meu., Ăsta
+      e prietenul meu., Ăsta-i prietenul meu., Acela este prietenul meu., Acela e prietenul meu., Acela-i prietenul meu., Este prietenul meu., E prietenul meu., Acesta este amicul meu., Acesta e amicul
+      meu., Acesta-i amicul meu., Asta este amicul meu., Asta e amicul meu., Asta-i amicul meu., Ăsta este amicul meu., Ăsta e amicul meu., Ăsta-i amicul meu., Acela este amicul meu., Acela e amicul meu.,
+    Acela-i amicul meu., Este amicul meu., E amicul meu.]
+  explanation: Пријатељ = prieten, мој пријатељ = prietenul meu.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00265
+  rule_id: R06
+  word_ids: [W0007, W0008, W0120, W0107]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је његова кућа.
+  translation: Aceasta este casa lui.
+  accepted_answers: [Aceasta este casa lui., Aceasta e casa lui., Aceasta-i casa lui., Asta este casa lui., Asta e casa lui., Asta-i casa lui., Aceea este casa lui., Aceea e casa lui., Aceea-i casa lui.,
+    Este casa lui., E casa lui., Aceasta este casa sa., Aceasta e casa sa., Aceasta-i casa sa., Asta este casa sa., Asta e casa sa., Asta-i casa sa., Aceea este casa sa., Aceea e casa sa., Aceea-i casa
+      sa., Este casa sa., E casa sa.]
+  explanation: 'Његова = a lui: кућа este feminin, deci његова.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00266
+  rule_id: R06
+  word_ids: [W0110, W0008, W0042, W0043]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Воће је добро.
+  translation: Fructele sunt bune.
+  accepted_answers: [Fructele sunt bune., Fructele-s bune.]
+  explanation: Воће este la singular în sârbă, dar în română spunem „fructele”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00267
+  rule_id: R06
+  word_ids: [W0031, W0008, W0009, W0112]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Сутра је мој рођендан.
+  translation: Mâine este ziua mea de naștere.
+  accepted_answers: [Mâine este ziua mea de naștere., Mâine e ziua mea de naștere., Mâine-i ziua mea de naștere., Mâine este ziua mea., Mâine e ziua mea., Mâine-i ziua mea., Mâine este aniversarea mea.,
+    Mâine e aniversarea mea.]
+  explanation: Сутра = mâine, рођендан = zi de naștere.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00268
+  rule_id: R06
+  word_ids: [W0046, W0041, W0105]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Хвала и довиђења!
+  translation: Mulțumesc și la revedere!
+  accepted_answers: [Mulțumesc și la revedere!, Mersi și la revedere!, 'Mulțumesc, la revedere!', 'Mersi, la revedere!']
+  explanation: Хвала = mulțumesc, довиђења = la revedere.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00269
+  rule_id: R06
+  word_ids: [W0111, W0100]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ђак чита.
+  translation: Elevul citește.
+  accepted_answers: [Elevul citește., Școlarul citește., Un elev citește., Un școlar citește.]
+  explanation: Ђак = elev, чита = citește.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00270
+  rule_id: R06
+  word_ids: [W0065, W0008, W0009, W0123]
+  type: phrase_a_trou
+  instruction: Completează cu litere chirilice.
+  target: Где је моја пиџама?
+  translation: Unde este pijamaua mea?
+  prompt: Где је моја ___?
+  accepted_answers: [пиџама]
+  explanation: 'Pijama = пиџама: „ge” din „geam” se scrie Џ.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00271
+  rule_id: R06
+  word_ids: [W0120, W0117, W0008, W0034]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Његова књига је нова.
+  translation: Cartea lui este nouă.
+  prompt: ___ књига је нова.
+  choices: [Његово, Његова, Његов]
+  accepted_answers: [Његова]
+  explanation: Књига este feminin, deci његова књига.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00272
+  rule_id: R06
+  word_ids: [W0113, W0008, W0059]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Љубав је лепа.
+  translation: Dragostea este frumoasă.
+  prompt: Љубав је ___.
+  choices: [леп, лепа, лепо]
+  accepted_answers: [лепа]
+  explanation: 'Љубав este feminin, chiar dacă se termină în consoană: лепа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00273
+  rule_id: R06
+  word_ids: [W0120, W0056, W0062]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Copilul lui doarme”.
+  target: Његово дете спава.
+  translation: Copilul lui doarme.
+  tokens: [Његово, дете, спава]
+  accepted_answers: [Његово дете спава., Спава његово дете.]
+  explanation: 'De obicei, његово stă înaintea substantivului: његово дете (copilul lui). Apoi vine verbul.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00274
+  rule_id: R06
+  word_ids: [W0107]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: кућа
+  translation: casă
+  accepted_answers: [кућа]
+  explanation: Casă = кућа, cu Ћ, sunetul moale.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00275
+  rule_id: R06
+  word_ids: [W0106, W0108]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Лаку ноћ!
+  translation: Noapte bună!
+  accepted_answers: [Лаку ноћ!]
+  explanation: Noapte bună = лаку ноћ. Învață cele două cuvinte împreună.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00276
+  rule_id: R06
+  word_ids: [W0104, W0001]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ћао, мама!
+  translation: Salut, mamă!
+  accepted_answers: ['Salut, mamă!', 'Salut, mama!', 'Salut, mami!', 'Pa, mamă!', 'Pa, mama!', 'Pa, mami!', 'Ciao, mamă!', 'Ciao, mama!', 'Ciao, mami!', 'Ceau, mamă!', 'Ceau, mama!', 'Ceau, mami!', 'Bună,
+      mamă!', 'Bună, mama!', 'Bună, mami!']
+  explanation: 'Ћао se spune și la întâlnire, și la despărțire: salut sau pa.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00277
+  rule_id: R06
+  word_ids: [W0119, W0008, W0060]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Кухиња је мала.
+  translation: Bucătăria este mică.
+  accepted_answers: [Bucătăria este mică., Bucătăria e mică., Bucătăria-i mică.]
+  explanation: Кухиња = bucătărie. Este feminin, deci мала.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00278
+  rule_id: R06
+  word_ids: [W0121, W0008, W0042]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Џем је добар.
+  translation: Gemul este bun.
+  accepted_answers: [Gemul este bun., Gemul e bun., Dulceața este bună., Dulceața e bună., Dulceața-i bună.]
+  explanation: Џем = gem. Este masculin, deci добар.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00279
+  rule_id: R06
+  word_ids: [W0116, W0008, W0061]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Земља је велика.
+  translation: Pământul este mare.
+  accepted_answers: [Pământul este mare., Pământul e mare., Țara este mare., Țara e mare., Țara-i mare.]
+  explanation: Земља = pământ sau țară.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00280
+  rule_id: R06
+  word_ids: [W0007, W0008, W0120, W0118]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је његов коњ.
+  translation: Acesta este calul lui.
+  accepted_answers: [Acesta este calul lui., Acesta e calul lui., Acesta-i calul lui., Asta este calul lui., Asta e calul lui., Asta-i calul lui., Ăsta este calul lui., Ăsta e calul lui., Ăsta-i calul lui.,
+    Acela este calul lui., Acela e calul lui., Acela-i calul lui., Este calul lui., E calul lui., Acesta este calul său., Acesta e calul său., Acesta-i calul său., Asta este calul său., Asta e calul său.,
+    Asta-i calul său., Ăsta este calul său., Ăsta e calul său., Ăsta-i calul său., Acela este calul său., Acela e calul său., Acela-i calul său., Este calul său., E calul său.]
+  explanation: Његов = al lui, коњ = cal.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00281
+  rule_id: R06
+  word_ids: [W0122, W0008, W0060]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Џеп је мали.
+  translation: Buzunarul este mic.
+  accepted_answers: [Џеп је мали.]
+  explanation: Buzunar = џеп, mic = мали.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

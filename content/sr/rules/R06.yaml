@@ -1,0 +1,140 @@
+id: R06
+title: "Alfabetul 6: Ђ Ћ Љ Њ Џ, literele moi și Џ"
+level: A1
+order: 6
+prerequisites: [R05]
+review_status: valide
+letters: [Ђ, Ћ, Љ, Њ, Џ]
+glossary_terms: [consoana_moale, alfabet_chirilic, gen]
+explanation: |
+  Ultimele cinci litere! Nu le vei găsi în alfabetul rusesc. Dacă vezi **Ђ** sau **Ћ**, este aproape sigur un text sârbesc.
+
+  **Două litere lipite.** Uită-te atent la formă:
+
+  - **Љ** este **Л** lipit de un semn mic: „li” foarte scurt, ca „gl” din „tagliatelle”: **љубав** = dragoste;
+  - **Њ** este **Н** lipit de același semn: „ni” foarte scurt, ca „gn” din „lasagna”: **коњ** = cal.
+
+  **Trei sunete din familia „ci / gi”:**
+
+  - **Ћ** = „ci” foarte moale: **кућа** = casă;
+  - **Ђ** = „gi” foarte moale: **ђак** = elev;
+  - **Џ** = „ge / gi” obișnuit, ca în „gem”: **џем** = gem!
+
+  **Ч sau Ћ? Џ sau Ђ?** Diferența este mică, iar mulți începători nu o aud la început. Pentru **Ч** și **Џ**, vârful limbii stă sus, puțin în spatele dinților de sus. Pentru **Ћ** și **Ђ**, vârful limbii stă jos, lângă dinții de jos, iar mijlocul limbii atinge cerul gurii; buzele sunt întinse, ca într-un zâmbet. Vei fi înțeles oricum.
+forms_table:
+  caption: Literele noi
+  target_columns: [2]
+  headers: [Litera, Se citește, Cuvânt, Înseamnă]
+  rows:
+    - [Ђ ђ, "„gi” foarte moale", ђак, elev]
+    - [Ћ ћ, "„ci” foarte moale", кућа, casă]
+    - [Љ љ, "„li” scurt, ca în „tagliatelle”", љубав, dragoste]
+    - [Њ њ, "„ni” scurt, ca în „lasagna”", коњ, cal]
+    - [Џ џ, "ge / gi, ca în „gem”", џем, gem]
+more_tables:
+  - caption: Cuvinte noi
+    target_columns: [0]
+    headers: [Cuvântul, Alfabetul latin, Înseamnă]
+    rows:
+      - [ћао, ćao, "salut, pa"]
+      - [довиђења, doviđenja, la revedere]
+      - [лаку ноћ, laku noć, noapte bună]
+      - [ноћ, noć, noapte]
+      - [кућа, kuća, casă]
+      - [кухиња, kuhinja, bucătărie]
+      - [земља, zemlja, "pământ, țară"]
+      - [недеља, nedelja, "duminică, săptămână"]
+      - [рођендан, rođendan, zi de naștere]
+      - [пријатељ, prijatelj, prieten]
+      - [љубав, ljubav, dragoste]
+      - [његов, njegov, "lui, al lui"]
+      - [ђак, đak, elev]
+      - [књига, knjiga, carte]
+      - [коњ, konj, cal]
+      - [шећер, šećer, zahăr]
+      - [воће, voće, fructe]
+      - [џем, džem, gem]
+      - [џеп, džep, buzunar]
+      - [пиџама, pidžama, pijama]
+  - caption: Tot alfabetul, în ordinea sârbească
+    headers: [Chirilic, Latin, Se citește ca în română]
+    rows:
+      - [А а, a, a]
+      - [Б б, b, b]
+      - [В в, v, v]
+      - [Г г, g, "g (gară)"]
+      - [Д д, d, d]
+      - [Ђ ђ, đ, "gi foarte moale"]
+      - [Е е, e, e]
+      - [Ж ж, ž, "j (joc)"]
+      - [З з, z, z]
+      - [И и, i, i]
+      - [Ј ј, j, "i scurt (iar)"]
+      - [К к, k, "c (cap)"]
+      - [Л л, l, l]
+      - [Љ љ, lj, "li scurt"]
+      - [М м, m, m]
+      - [Н н, n, n]
+      - [Њ њ, nj, "ni scurt"]
+      - [О о, o, o]
+      - [П п, p, p]
+      - [Р р, r, r]
+      - [С с, s, s]
+      - [Т т, t, t]
+      - [Ћ ћ, ć, "ci foarte moale"]
+      - [У у, u, u]
+      - [Ф ф, f, f]
+      - [Х х, h, h]
+      - [Ц ц, c, "ț (țară)"]
+      - [Ч ч, č, "ci / ce (ceai)"]
+      - [Џ џ, dž, "ge / gi (gem)"]
+      - [Ш ш, š, "ș (școală)"]
+exceptions:
+  - "**Љ**, **Њ** și **Џ** sunt câte o singură literă, chiar dacă în alfabetul latin se scriu cu două: lj, nj, dž."
+  - "**Недеља** înseamnă și „duminică”, și „săptămână”. Contextul îți spune care."
+  - "**Пријатељ** și **друг** înseamnă amândouă „prieten”. **Друг** este mai familiar, ca „amic”."
+  - "**Љубав** și **ноћ** se termină în consoană, dar sunt feminine: **Љубав је лепа.**"
+  - "**Воће** (fructe) este la singular în sârbă, deși vorbești despre mai multe: **Воће је добро.**"
+  - "În scrisul de mână și în textele înclinate, literele **г**, **д**, **и**, **п** și **т** au alte forme. Nu te speria dacă nu le recunoști: aici folosim doar litere drepte."
+typical_errors:
+  - wrong: куча
+    right: кућа
+    why: "Casa se scrie cu ћ, sunetul moale."
+  - wrong: нјегов
+    right: његов
+    why: "Њ este o singură literă, nu н + ј."
+  - wrong: Љубав је леп.
+    right: Љубав је лепа.
+    why: "Љубав este feminin, chiar dacă se termină în consoană."
+examples:
+  - target: Хвала и довиђења!
+    translation: Mulțumesc și la revedere!
+  - target: Лаку ноћ!
+    translation: Noapte bună!
+  - target: То је мој пријатељ.
+    translation: Acesta este prietenul meu.
+  - target: Где је моја књига?
+    translation: Unde este cartea mea?
+  - target: Џем је добар.
+    translation: Gemul este bun.
+pronunciation:
+  - grapheme: Ћ ћ
+    simple: "„ci” foarte moale, cu vârful limbii lângă dinții de jos"
+    ipa: t͡ɕ
+    example: кућа
+  - grapheme: Ђ ђ
+    simple: "„gi” foarte moale, cu vârful limbii lângă dinții de jos"
+    ipa: d͡ʑ
+    example: ђак
+  - grapheme: Љ љ
+    simple: "„li” scurt, un singur sunet"
+    ipa: ʎ
+    example: љубав
+  - grapheme: Њ њ
+    simple: "„ni” scurt, un singur sunet"
+    ipa: ɲ
+    example: књига
+  - grapheme: Џ џ
+    simple: "ca „ge” din „gem”, puțin mai tare"
+    ipa: d͡ʒ
+    example: џем

@@ -1,0 +1,68 @@
+{
+  "id": "R02",
+  "title": "L'article défini enclitique",
+  "level": "A1",
+  "order": 2,
+  "prerequisites": [
+    "R01"
+  ],
+  "explanation": "Données de test uniquement : la vraie fiche sera rédigée à l'étape 4.",
+  "forms_table": {
+    "headers": [
+      "indéfini",
+      "défini"
+    ],
+    "rows": [
+      [
+        "un băiat",
+        "băiatul"
+      ],
+      [
+        "o casă",
+        "casa"
+      ]
+    ]
+  },
+  "exceptions": [],
+  "typical_errors": [
+    {
+      "wrong": "Casă este mare.",
+      "right": "Casa este mare.",
+      "why": "Le sujet déterminé prend l'article défini collé au nom."
+    }
+  ],
+  "examples": [
+    {
+      "target": "Băiatul citește.",
+      "translation": "Le garçon lit."
+    },
+    {
+      "target": "Casa este mare.",
+      "translation": "La maison est grande."
+    },
+    {
+      "target": "Cartea este nouă.",
+      "translation": "Le livre est neuf."
+    },
+    {
+      "target": "Profesorul este aici.",
+      "translation": "Le professeur est ici."
+    },
+    {
+      "target": "Am un câine. Câinele doarme.",
+      "translation": "J'ai un chien. Le chien dort."
+    }
+  ],
+  "review_status": "brouillon",
+  "pronunciation": [
+    {
+      "grapheme": "ă",
+      "simple": "comme le e de « petit »",
+      "ipa": "ə",
+      "example": "casă"
+    }
+  ],
+  "glossary_terms": [
+    "article_enclitique"
+  ]
+}

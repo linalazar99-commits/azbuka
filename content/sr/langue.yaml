@@ -1,0 +1,21 @@
+# Description du cours de serbe (schemas/course.schema.json). Le serbe est enseigné depuis le ROUMAIN :
+# fiches, consignes et traductions sont en roumain. L'interface de l'appli (boutons) reste en français.
+language: sr
+source_language: ro
+name: Sârbă
+speech_lang: sr-RS
+# Tout l'alphabet, dans l'ordre serbe (azbuka). Dans une leçon d'alphabet, l'appli ne montre que les lettres déjà vues.
+keyboard: [а, б, в, г, д, ђ, е, ж, з, и, ј, к, л, љ, м, н, њ, о, п, р, с, т, ћ, у, ф, х, ц, ч, џ, ш]
+# Écriture latine officielle du serbe (latinica) : aide à la lecture, et remplace le son s'il n'y a pas de voix.
+transliteration: {а: a, б: b, в: v, г: g, д: d, ђ: đ, е: e, ж: ž, з: z, и: i, ј: j, к: k, л: l, љ: lj, м: m, н: n, њ: nj, о: o, п: p, р: r, с: s, т: t, ћ: ć, у: u, ф: f, х: h, ц: c, ч: č, џ: dž, ш: š}
+# Les traductions roumaines s'écrivent avec ș et ț à virgule.
+forbidden_characters: {ş: ș, ţ: ț, Ş: Ș, Ţ: Ț}
+# Une séance (8 exercices, environ 5 minutes) valide la journée.
+daily_goal: 8
+default_instructions:
+  traduction_source_cible: Tradu în sârbă.
+  traduction_cible_source: Tradu în română.
+  remise_en_ordre: Pune cuvintele în ordine ca să spui „{translation}”.
+  ecoute_choix: Ascultă, apoi alege ce ai auzit.
+  dictee: Ascultă, apoi scrie cu litere chirilice.
+  lecture_son: Citește, apoi alege sunetul potrivit.

@@ -1,0 +1,732 @@
+# Exercices de la règle R02.
+- id: E00047
+  rule_id: R02
+  word_ids: [W0019]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: нос
+  translation: nas
+  choices: [нос, нов, сок]
+  accepted_answers: [нос]
+  explanation: 'Н = n, С = s: нос. Cu В la sfârșit ar fi нов (nou).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00048
+  rule_id: R02
+  word_ids: [W0020]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: рука
+  translation: mână, braț
+  choices: [уво, рука, храна]
+  accepted_answers: [рука]
+  explanation: 'Р = r, У = u: рука. Pare „pyka”, dar se citește „ruca”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00049
+  rule_id: R02
+  word_ids: [W0023]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: сок
+  translation: suc
+  choices: [нос, сок, сат]
+  accepted_answers: [сок]
+  explanation: 'С se citește „s”: сок sună ca „soc” și înseamnă „suc”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00050
+  rule_id: R02
+  word_ids: [W0021]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: уво
+  translation: ureche
+  choices: [уво, ту, нов]
+  accepted_answers: [уво]
+  explanation: 'У = u, В = v: уво (ureche).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00051
+  rule_id: R02
+  word_ids: [W0028]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: сестра
+  translation: soră
+  choices: [сутра, стар, сестра]
+  accepted_answers: [сестра]
+  explanation: 'Сестра are Е după primul С: „sestra”. Сутра are У: „sutra”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00052
+  rule_id: R02
+  word_ids: [W0025]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: храна
+  translation: mâncare
+  choices: [рука, она, храна]
+  accepted_answers: [храна]
+  explanation: 'Х = h, Р = r, Н = n: храна, ca „hrana” din română.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00053
+  rule_id: R02
+  word_ids: [W0026]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: море
+  translation: mare (apa)
+  choices: [месо, море, мој]
+  accepted_answers: [море]
+  explanation: 'Р = r: море (marea). Месо are С, adică „s”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00054
+  rule_id: R02
+  word_ids: [W0031]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: сутра
+  translation: mâine
+  choices: [сестра, јутро, сутра]
+  accepted_answers: [сутра]
+  explanation: Сутра (mâine) începe cu С = s. Јутро (dimineață) începe cu Ј.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00055
+  rule_id: R02
+  word_ids: [W0033]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: трамвај
+  translation: tramvai
+  choices: [храна, трамвај, ресторан]
+  accepted_answers: [трамвај]
+  explanation: 'ВАЈ se citește „vai”: трамвај este „tramvai”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00056
+  rule_id: R02
+  word_ids: [W0038]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: она
+  translation: ea
+  choices: [он, она, не]
+  accepted_answers: [она]
+  explanation: 'Н = n: она (ea). Он, fără А, înseamnă „el”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00057
+  rule_id: R02
+  word_ids: [W0037, W0008, W0036]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Он је ту.
+  translation: El este aici.
+  choices: [Он је тамо., Он је ту., Она је ту.]
+  accepted_answers: [Он је ту.]
+  explanation: Он = el, ту = aici. Она are un А în plus.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00058
+  rule_id: R02
+  word_ids: [W0032, W0008, W0011]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Ресторан је тамо.
+  translation: Restaurantul este acolo.
+  choices: [Море је тамо., Ресторан је тамо., Ресторан је стар.]
+  accepted_answers: [Ресторан је тамо.]
+  explanation: 'Ресторан: Р = r, С = s, Н = n. Тамо = acolo.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00059
+  rule_id: R02
+  word_ids: [W0032]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: ресторан
+  translation: restaurant
+  choices: [трамвај, ресторан, сестра]
+  accepted_answers: [ресторан]
+  explanation: 'Р = r, С = s, Н = n: ресторан. Pare „pectopah”!'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00060
+  rule_id: R02
+  word_ids: [W0022]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: сат
+  translation: ceas, oră
+  choices: [сат, стар, сок]
+  accepted_answers: [сат]
+  explanation: 'С se citește mereu „s”: сат, niciodată „cat”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00061
+  rule_id: R02
+  word_ids: [W0030]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: јутро
+  translation: dimineață
+  choices: [ауто, јутро, сутра]
+  accepted_answers: [јутро]
+  explanation: 'Ј = „i” scurt, У = u, Р = r: „iutro”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00062
+  rule_id: R02
+  word_ids: [W0027]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: хумор
+  translation: umor
+  choices: [море, храна, хумор]
+  accepted_answers: [хумор]
+  explanation: 'Х = h, У = u, Р = r: хумор, ca „umor” cu „h” în față.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00063
+  rule_id: R02
+  word_ids: [W0024]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: месо
+  translation: carne
+  choices: [месо, нос, море]
+  accepted_answers: [месо]
+  explanation: 'С = s: месо (carne). Море are Р, adică „r”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00064
+  rule_id: R02
+  word_ids: [W0035]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: стар
+  translation: vechi, bătrân
+  choices: [сат, стар, нов]
+  accepted_answers: [стар]
+  explanation: 'С = s, Р = r: стар (vechi, bătrân).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00065
+  rule_id: R02
+  word_ids: [W0039]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: не
+  translation: nu
+  choices: [је, не, он]
+  accepted_answers: [не]
+  explanation: 'Н = n: не se citește „ne” și înseamnă „nu”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00066
+  rule_id: R02
+  word_ids: [W0029, W0008, W0034]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Ауто је нов.
+  translation: Mașina este nouă.
+  choices: [Ауто је стар., Он је ту., Ауто је нов.]
+  accepted_answers: [Ауто је нов.]
+  explanation: 'Нов: Н = n, В = v. Mașina este nouă.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00067
+  rule_id: R02
+  word_ids: [W0019]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: нос
+  translation: nas
+  accepted_answers: [нос]
+  explanation: Sunetul „n” se scrie Н, sunetul „s” se scrie С.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00068
+  rule_id: R02
+  word_ids: [W0020]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: рука
+  translation: mână, braț
+  accepted_answers: [рука]
+  explanation: Sunetul „r” se scrie Р, sunetul „u” se scrie У.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00069
+  rule_id: R02
+  word_ids: [W0026]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: море
+  translation: mare (apa)
+  accepted_answers: [море]
+  explanation: 'Sunetul „r” se scrie Р: море.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00070
+  rule_id: R02
+  word_ids: [W0021]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: уво
+  translation: ureche
+  accepted_answers: [уво]
+  explanation: 'Sunetul „v” se scrie В: уво.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00071
+  rule_id: R02
+  word_ids: [W0029]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: ауто
+  translation: mașină
+  accepted_answers: [ауто]
+  explanation: 'Sunetul „u” se scrie У: ауто.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00072
+  rule_id: R02
+  word_ids: [W0025]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: храна
+  translation: mâncare
+  accepted_answers: [храна]
+  explanation: 'Sunetul „h” se scrie Х, sunetul „n” se scrie Н: храна.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00073
+  rule_id: R02
+  word_ids: [W0028]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: сестра
+  translation: soră
+  accepted_answers: [сестра]
+  explanation: 'De două ori „s”, deci de două ori С: сестра.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00074
+  rule_id: R02
+  word_ids: [W0038, W0008, W0036]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Она је ту.
+  translation: Ea este aici.
+  accepted_answers: [Она је ту.]
+  explanation: '„n” se scrie Н, iar „u” se scrie У: она, ту.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00075
+  rule_id: R02
+  word_ids: [W0022]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: сат
+  translation: ceas
+  accepted_answers: [ceas, ceasul, un ceas, oră, ora, o oră]
+  explanation: Сат = ceas. Același cuvânt înseamnă și „oră”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00076
+  rule_id: R02
+  word_ids: [W0031]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: сутра
+  translation: mâine
+  accepted_answers: [mâine]
+  explanation: 'Сутра = mâine. Јутро = dimineață: seamănă, dar încep diferit.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00077
+  rule_id: R02
+  word_ids: [W0038, W0008, W0009, W0028]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Она је моја сестра.
+  translation: Ea este sora mea.
+  accepted_answers: [Ea este sora mea., Ea e sora mea., Ea-i sora mea., Este sora mea., E sora mea.]
+  explanation: Она = ea, моја сестра = sora mea.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00078
+  rule_id: R02
+  word_ids: [W0029, W0008, W0034]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ауто је нов.
+  translation: Mașina este nouă.
+  accepted_answers: [Mașina este nouă., Mașina e nouă., Mașina-i nouă., Automobilul este nou., Automobilul e nou.]
+  explanation: 'Ауто (mașină) este masculin în sârbă: de aceea нов, nu нова.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00079
+  rule_id: R02
+  word_ids: [W0025, W0008, W0036]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Храна је ту.
+  translation: Mâncarea este aici.
+  accepted_answers: [Mâncarea este aici., Mâncarea e aici., Mâncarea-i aici., Aici este mâncarea., Aici e mâncarea., Aici-i mâncarea., Hrana este aici., Hrana e aici., Hrana-i aici., Aici este hrana., Aici
+      e hrana., Aici-i hrana.]
+  explanation: Храна = mâncare, ту = aici.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00080
+  rule_id: R02
+  word_ids: [W0007, W0008, W0009, W0023]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је мој сок.
+  translation: Acesta este sucul meu.
+  accepted_answers: [Acesta este sucul meu., Acesta e sucul meu., Acesta-i sucul meu., Asta este sucul meu., Asta e sucul meu., Asta-i sucul meu., Ăsta este sucul meu., Ăsta e sucul meu., Ăsta-i sucul meu.,
+    Acela este sucul meu., Acela e sucul meu., Acela-i sucul meu., Este sucul meu., E sucul meu.]
+  explanation: 'Сок = suc: С se citește „s”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00081
+  rule_id: R02
+  word_ids: [W0039, W0001, W0008, W0036]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Не, мама је ту.
+  translation: Nu, mama este aici.
+  accepted_answers: ['Nu, mama este aici.', 'Nu, mama e aici.', 'Nu, mama-i aici.']
+  explanation: Не = nu, мама = mama, ту = aici.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00082
+  rule_id: R02
+  word_ids: [W0026, W0008, W0011]
+  type: phrase_a_trou
+  instruction: Completează cu litere chirilice.
+  target: Море је тамо.
+  translation: Marea este acolo.
+  prompt: ___ је тамо.
+  accepted_answers: [Море]
+  explanation: 'Marea = море: sunetul „r” se scrie Р.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00083
+  rule_id: R02
+  word_ids: [W0009, W0022, W0008, W0035]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Мој сат је стар.
+  translation: Ceasul meu este vechi.
+  prompt: Мој сат је ___.
+  choices: [старо, стара, стар]
+  accepted_answers: [стар]
+  explanation: Сат este masculin, deci стар, fără terminație.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00084
+  rule_id: R02
+  word_ids: [W0033, W0008, W0036]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Tramvaiul este aici”.
+  target: Трамвај је ту.
+  translation: Tramvaiul este aici.
+  tokens: [Трамвај, је, ту]
+  accepted_answers: [Трамвај је ту., Ту је трамвај.]
+  explanation: 'De obicei: întâi despre ce vorbești (трамвај), apoi је (este), apoi locul (ту).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00085
+  rule_id: R02
+  word_ids: [W0019]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: нос
+  translation: nas
+  accepted_answers: [нос]
+  explanation: 'Nas = нос: Н = n, С = s.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00086
+  rule_id: R02
+  word_ids: [W0006, W0008, W0038]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ко је она?
+  translation: Cine este ea?
+  accepted_answers: ['Ко је она?']
+  explanation: Cine = ко, este = је, ea = она.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00087
+  rule_id: R02
+  word_ids: [W0037, W0008, W0011]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Он је тамо.
+  translation: El este acolo.
+  accepted_answers: [El este acolo., El e acolo., Este acolo., E acolo., Acolo este el., Acolo e el.]
+  explanation: Он = el, тамо = acolo. „Ea” se spune она.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00088
+  rule_id: R02
+  word_ids: [W0032, W0008, W0011]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ресторан је тамо.
+  translation: Restaurantul este acolo.
+  accepted_answers: [Restaurantul este acolo., Restaurantul e acolo., Acolo este restaurantul., Acolo e restaurantul., Acolo-i restaurantul.]
+  explanation: Ресторан = restaurant, тамо = acolo.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00089
+  rule_id: R02
+  word_ids: [W0030]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: јутро
+  translation: dimineață
+  accepted_answers: [dimineață, dimineața, o dimineață]
+  explanation: Јутро = dimineață. Сутра = mâine.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00090
+  rule_id: R02
+  word_ids: [W0027]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: хумор
+  translation: umor
+  accepted_answers: [umor, umorul, un umor]
+  explanation: Хумор = umor. În sârbă, „h” se scrie și se aude.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00091
+  rule_id: R02
+  word_ids: [W0024, W0008, W0035]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Месо је старо.
+  translation: Carnea este veche.
+  accepted_answers: [Carnea este veche., Carnea e veche., Carnea-i veche.]
+  explanation: Месо (carne) este neutru în sârbă, deci старо.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00092
+  rule_id: R02
+  word_ids: [W0020]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: рука
+  translation: mână
+  accepted_answers: [рука]
+  explanation: 'Mână = рука: „r” se scrie Р, „u” se scrie У.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00093
+  rule_id: R02
+  word_ids: [W0021]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: уво
+  translation: ureche
+  accepted_answers: [уво]
+  explanation: 'Ureche = уво: „u” se scrie У, „v” se scrie В.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

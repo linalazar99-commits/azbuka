@@ -1,0 +1,27 @@
+- id: alfabet_chirilic
+  term: alfabet chirilic
+  simple: "Alfabetul cu care se scrie sârba (și alte limbi, ca bulgara sau rusa). Varianta sârbească are 30 de litere."
+  example: "мама (mamă)"
+- id: alfabet_latin
+  term: alfabet latin sârbesc
+  simple: "Al doilea alfabet al sârbei, cu litere ca ale noastre. Fiecare literă chirilică are perechea ei latină, deci același cuvânt se poate scrie în ambele feluri."
+  example: "мама = mama"
+- id: articol
+  term: articol
+  simple: "Cuvântul sau terminația care arată dacă vorbești despre ceva anume („mama”) sau nu („o mamă”). Sârba nu are articole."
+  example: "мама poate fi „mamă”, „o mamă” sau „mama”"
+- id: gen
+  term: gen
+  simple: "Categoria unui substantiv: masculin, feminin sau neutru. Adjectivul se schimbă după genul substantivului."
+  example: "мој тата (masculin), моја мама (feminin)"
+- id: neutru
+  term: neutru
+  simple: "Al treilea gen. În sârbă, cuvintele neutre se termină de obicei în -о sau -е, iar adjectivul lor se termină în -о sau -е. Nu este același lucru ca neutrul din română: „ceas” sau „telefon”, de exemplu, sunt masculine în sârbă."
+  example: "јаје (ou), око (ochi)"
+- id: vocala
+  term: vocală
+  simple: "Un sunet care poate forma singur o silabă. Sârba are cinci vocale: a, e, i, o, u. Uneori și „r” ține loc de vocală. Celelalte sunete sunt consoane."
+- id: consoana_moale
+  term: consoană moale
+  simple: "O consoană rostită cu mijlocul limbii lipit de cerul gurii, ca și cum ai pune un „i” foarte scurt după ea."
+  example: "„ni” scurt, ca în „lasagna”"

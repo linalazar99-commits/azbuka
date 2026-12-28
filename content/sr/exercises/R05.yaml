@@ -1,0 +1,731 @@
+# Exercices de la règle R05.
+- id: E00187
+  rule_id: R05
+  word_ids: [W0093]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: чај
+  translation: ceai
+  choices: [дечак, чај, чаша]
+  accepted_answers: [чај]
+  explanation: 'Ч = „ci / ce”: чај se citește „ceai”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00188
+  rule_id: R05
+  word_ids: [W0101]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: школа
+  translation: școală
+  choices: [чоколада, шума, школа]
+  accepted_answers: [школа]
+  explanation: 'Ш = ș: школа, ca „școala”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00189
+  rule_id: R05
+  word_ids: [W0088]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: цена
+  translation: preț
+  choices: [жена, цвет, цена]
+  accepted_answers: [цена]
+  explanation: 'Ц = ț: цена (preț) se citește „țena”. Жена începe cu Ж = j.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00190
+  rule_id: R05
+  word_ids: [W0086]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: улица
+  translation: stradă
+  choices: [улица, болница, музика]
+  accepted_answers: [улица]
+  explanation: 'Ц = ț: улица (stradă), ca „ulița”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00191
+  rule_id: R05
+  word_ids: [W0097]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: мачка
+  translation: pisică
+  choices: [мачка, мајка, чаша]
+  accepted_answers: [мачка]
+  explanation: 'Ч = „ci”: мачка (pisică). Мајка (mamă) are Ј în loc de Ч.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00192
+  rule_id: R05
+  word_ids: [W0103]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: пошта
+  translation: poștă
+  choices: [школа, шта, пошта]
+  accepted_answers: [пошта]
+  explanation: 'Ш = ș: пошта, ca „poșta”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00193
+  rule_id: R05
+  word_ids: [W0090]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: сунце
+  translation: soare
+  choices: [сунце, месец, цена]
+  accepted_answers: [сунце]
+  explanation: 'С = s, Ц = ț: сунце (soare) se citește „sunțe”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00194
+  rule_id: R05
+  word_ids: [W0100]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: чита
+  translation: citește (el, ea)
+  choices: [чита, шта, чај]
+  accepted_answers: [чита]
+  explanation: 'Ч + И: чита (citește) sună „cita”, cu „ci” din „cină”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00195
+  rule_id: R05
+  word_ids: [W0099]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: девојчица
+  translation: fetiță
+  choices: [улица, дечак, девојчица]
+  accepted_answers: [девојчица]
+  explanation: 'Ч și Ц în același cuvânt: „devoicița” (fetiță).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00196
+  rule_id: R05
+  word_ids: [W0085, W0008, W0007]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Шта је то?
+  translation: Ce este asta?
+  choices: ['Ко је то?', 'Шта је тамо?', 'Шта је то?']
+  accepted_answers: ['Шта је то?']
+  explanation: Шта = ce. Ко = cine.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00197
+  rule_id: R05
+  word_ids: [W0065, W0008, W0092]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Где је болница?
+  translation: Unde este spitalul?
+  choices: ['Где је пошта?', 'Где је центар?', 'Где је болница?']
+  accepted_answers: ['Где је болница?']
+  explanation: Болница (spital) se termină în „-ița”, scris -ица.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00198
+  rule_id: R05
+  word_ids: [W0097, W0062]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Мачка спава.
+  translation: Pisica doarme.
+  choices: [Мачка спава., Дечак спава., Мачка је мала.]
+  accepted_answers: [Мачка спава.]
+  explanation: Мачка = pisică, спава = doarme.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00199
+  rule_id: R05
+  word_ids: [W0095]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: чаша
+  translation: pahar
+  choices: [шума, чаша, чај]
+  accepted_answers: [чаша]
+  explanation: 'Ч = „ci / ce”, Ш = ș: чаша (pahar).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00200
+  rule_id: R05
+  word_ids: [W0087]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: центар
+  translation: centru
+  choices: [чита, центар, цена]
+  accepted_answers: [центар]
+  explanation: 'Ц = ț: центар (centru) se citește „țentar”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00201
+  rule_id: R05
+  word_ids: [W0102]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: шума
+  translation: pădure
+  choices: [школа, шума, сунце]
+  accepted_answers: [шума]
+  explanation: 'Ш = ș: шума (pădure).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00202
+  rule_id: R05
+  word_ids: [W0091]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: месец
+  translation: lună
+  choices: [месо, месец, сунце]
+  accepted_answers: [месец]
+  explanation: 'Ц = ț la sfârșit: месец (lună) se citește „meseț”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00203
+  rule_id: R05
+  word_ids: [W0094]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: човек
+  translation: om, bărbat
+  choices: [дечак, чоколада, човек]
+  accepted_answers: [човек]
+  explanation: 'Ч = „ci”: човек (om) se citește „ciovec”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00204
+  rule_id: R05
+  word_ids: [W0089]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: цвет
+  translation: floare
+  choices: [цвет, центар, чита]
+  accepted_answers: [цвет]
+  explanation: 'Ц = ț, В = v: цвет (floare) se citește „țvet”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00205
+  rule_id: R05
+  word_ids: [W0092]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: болница
+  translation: spital
+  choices: [улица, болница, девојчица]
+  accepted_answers: [болница]
+  explanation: 'Б, О, Л, Н, И, Ц, А: болница (spital). Ц = ț.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00206
+  rule_id: R05
+  word_ids: [W0098, W0100]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Дечак чита.
+  translation: Băiatul citește.
+  choices: [Дечак спава., Дечак чита., Девојчица чита.]
+  accepted_answers: [Дечак чита.]
+  explanation: Дечак = băiat, чита = citește. Ч = „ci”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00207
+  rule_id: R05
+  word_ids: [W0093]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: чај
+  translation: ceai
+  accepted_answers: [чај]
+  explanation: '„Ci” se scrie Ч, iar „i” scurt de la sfârșit se scrie Ј: чај.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00208
+  rule_id: R05
+  word_ids: [W0101]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: школа
+  translation: școală
+  accepted_answers: [школа]
+  explanation: 'Sunetul „ș” se scrie Ш: школа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00209
+  rule_id: R05
+  word_ids: [W0088]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: цена
+  translation: preț
+  accepted_answers: [цена]
+  explanation: 'Sunetul „ț” se scrie Ц: цена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00210
+  rule_id: R05
+  word_ids: [W0095]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: чаша
+  translation: pahar
+  accepted_answers: [чаша]
+  explanation: '„Ci / ce” se scrie Ч, „ș” se scrie Ш: чаша.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00211
+  rule_id: R05
+  word_ids: [W0096]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: чоколада
+  translation: ciocolată
+  accepted_answers: [чоколада]
+  explanation: '„Ci / ce” se scrie Ч, „l” se scrie Л: чоколада.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00212
+  rule_id: R05
+  word_ids: [W0097]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: мачка
+  translation: pisică
+  accepted_answers: [мачка]
+  explanation: 'Sunetul „ci” se scrie Ч: мачка.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00213
+  rule_id: R05
+  word_ids: [W0090]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: сунце
+  translation: soare
+  accepted_answers: [сунце]
+  explanation: '„s” se scrie С, „ț” se scrie Ц: сунце.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00214
+  rule_id: R05
+  word_ids: [W0085, W0008, W0007]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Шта је то?
+  translation: Ce este asta?
+  accepted_answers: ['Шта је то?']
+  explanation: 'Sunetul „ș” se scrie Ш: шта.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00215
+  rule_id: R05
+  word_ids: [W0089]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: цвет
+  translation: floare
+  accepted_answers: [floare, floarea, o floare]
+  explanation: Цвет = floare.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00216
+  rule_id: R05
+  word_ids: [W0091]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: месец
+  translation: lună
+  accepted_answers: [lună, luna, o lună]
+  explanation: Месец = lună, cea de pe cer sau cea din calendar.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00217
+  rule_id: R05
+  word_ids: [W0094, W0100]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Човек чита.
+  translation: Omul citește.
+  accepted_answers: [Omul citește., Bărbatul citește., Un om citește., Un bărbat citește.]
+  explanation: Човек = om sau bărbat. Чита = citește.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00218
+  rule_id: R05
+  word_ids: [W0065, W0008, W0103]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Где је пошта?
+  translation: Unde este poșta?
+  accepted_answers: ['Unde este poșta?', 'Unde e poșta?', 'Unde-i poșta?', 'Unde se află poșta?']
+  explanation: Где = unde. Пошта = poșta.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00219
+  rule_id: R05
+  word_ids: [W0099, W0100]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Девојчица чита.
+  translation: Fetița citește.
+  accepted_answers: [Fetița citește., Fata citește., O fetiță citește., O fată citește.]
+  explanation: Девојчица = fetiță, чита = citește.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00220
+  rule_id: R05
+  word_ids: [W0102, W0008, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Шума је лепа.
+  translation: Pădurea este frumoasă.
+  accepted_answers: [Pădurea este frumoasă., Pădurea e frumoasă., Pădurea-i frumoasă.]
+  explanation: Шума (pădure) este feminin, deci лепа.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00221
+  rule_id: R05
+  word_ids: [W0093, W0041, W0052, W0047]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Чај и млеко, молим.
+  translation: Ceai și lapte, vă rog.
+  accepted_answers: ['Ceai și lapte, vă rog.', 'Ceai și lapte, te rog.', 'Ceai și un lapte, vă rog.', 'Ceai și un lapte, te rog.', 'Un ceai și lapte, vă rog.', 'Un ceai și lapte, te rog.', 'Un ceai și un
+      lapte, vă rog.', 'Un ceai și un lapte, te rog.']
+  explanation: Чај = ceai, млеко = lapte, молим = vă rog.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00222
+  rule_id: R05
+  word_ids: [W0096, W0008, W0042]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Чоколада је добра.
+  translation: Ciocolata este bună.
+  accepted_answers: [Ciocolata este bună., Ciocolata e bună., Ciocolata-i bună.]
+  explanation: Чоколада = ciocolată. Este feminin, deci добра.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00223
+  rule_id: R05
+  word_ids: [W0088, W0008, W0042]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Цена је добра.
+  translation: Prețul este bun.
+  accepted_answers: [Prețul este bun., Prețul e bun.]
+  explanation: 'Цена (preț) este feminin în sârbă: de aceea добра.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00224
+  rule_id: R05
+  word_ids: [W0065, W0008, W0009, W0095]
+  type: phrase_a_trou
+  instruction: Completează cu litere chirilice.
+  target: Где је моја чаша?
+  translation: Unde este paharul meu?
+  prompt: Где је моја ___?
+  accepted_answers: [чаша]
+  explanation: 'Pahar = чаша: „ci / ce” se scrie Ч, „ș” se scrie Ш.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00225
+  rule_id: R05
+  word_ids: [W0090, W0008, W0079]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Сунце је жуто.
+  translation: Soarele este galben.
+  prompt: Сунце је ___.
+  choices: [жуто, жут, жута]
+  accepted_answers: [жуто]
+  explanation: Сунце se termină în -е și este neutru, deci жуто.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00226
+  rule_id: R05
+  word_ids: [W0009, W0101, W0008, W0034]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Școala mea este nouă”.
+  target: Моја школа је нова.
+  translation: Școala mea este nouă.
+  tokens: [Моја, школа, је, нова]
+  accepted_answers: [Моја школа је нова., Моја је школа нова., Нова је моја школа.]
+  explanation: De obicei, моја школа (școala mea) stă la început, apoi је și adjectivul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00227
+  rule_id: R05
+  word_ids: [W0093]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: чај
+  translation: ceai
+  accepted_answers: [чај]
+  explanation: 'Ceai = чај: Ч, А, Ј.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00228
+  rule_id: R05
+  word_ids: [W0085, W0008, W0007]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Шта је то?
+  translation: Ce este asta?
+  accepted_answers: ['Шта је то?']
+  explanation: Ce = шта, este = је, asta = то.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00229
+  rule_id: R05
+  word_ids: [W0065, W0008, W0087]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Где је центар?
+  translation: Unde este centrul?
+  accepted_answers: ['Unde este centrul?', 'Unde e centrul?', 'Unde-i centrul?', 'Unde se află centrul?']
+  explanation: Где = unde. Центар = centru.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00230
+  rule_id: R05
+  word_ids: [W0086, W0008, W0035]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Улица је стара.
+  translation: Strada este veche.
+  accepted_answers: [Strada este veche., Strada e veche., Strada-i veche.]
+  explanation: Улица = stradă. Este feminin, deci стара.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00231
+  rule_id: R05
+  word_ids: [W0097, W0062]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Мачка спава.
+  translation: Pisica doarme.
+  accepted_answers: [Pisica doarme., O pisică doarme.]
+  explanation: Мачка = pisică, спава = doarme.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00232
+  rule_id: R05
+  word_ids: [W0098, W0062]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Дечак спава.
+  translation: Băiatul doarme.
+  accepted_answers: [Băiatul doarme., Băiețelul doarme., Un băiat doarme., Un băiețel doarme.]
+  explanation: Дечак = băiat, спава = doarme.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00233
+  rule_id: R05
+  word_ids: [W0065, W0008, W0092]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Где је болница?
+  translation: Unde este spitalul?
+  accepted_answers: ['Где је болница?']
+  explanation: 'Unde = где, spital = болница: „ț” se scrie Ц.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

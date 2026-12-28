@@ -1,0 +1,750 @@
+# Exercices de la règle R04.
+- id: E00139
+  rule_id: R04
+  word_ids: [W0067]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: град
+  translation: oraș
+  choices: [брат, друг, град]
+  accepted_answers: [град]
+  explanation: 'Г = g: град (oraș). Брат începe cu Б = b.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00140
+  rule_id: R04
+  word_ids: [W0073]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: жена
+  translation: femeie, soție
+  choices: [жена, зима, она]
+  accepted_answers: [жена]
+  explanation: 'Ж = j, ca în „joc”: жена se citește „jena”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00141
+  rule_id: R04
+  word_ids: [W0070]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: зима
+  translation: iarnă
+  choices: [зима, жена, риба]
+  accepted_answers: [зима]
+  explanation: 'З = z: зима (iarnă).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00142
+  rule_id: R04
+  word_ids: [W0080]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: кафа
+  translation: cafea
+  choices: [храна, кафа, како]
+  accepted_answers: [кафа]
+  explanation: 'Ф = f: кафа, ca „cafea”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00143
+  rule_id: R04
+  word_ids: [W0074]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: нога
+  translation: picior
+  choices: [вода, нога, рука]
+  accepted_answers: [нога]
+  explanation: 'Н = n, Г = g: нога (picior). Рука este mâna.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00144
+  rule_id: R04
+  word_ids: [W0069]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: снег
+  translation: zăpadă
+  choices: [снег, зуб, сестра]
+  accepted_answers: [снег]
+  explanation: 'С, Н, Е, Г: снег (zăpadă). Se termină în „g”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00145
+  rule_id: R04
+  word_ids: [W0077]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: живот
+  translation: viață
+  choices: [пиво, живот, језик]
+  accepted_answers: [живот]
+  explanation: 'Ж = j: живот (viață).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00146
+  rule_id: R04
+  word_ids: [W0072]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: друг
+  translation: prieten, amic
+  choices: [град, друг, добар]
+  accepted_answers: [друг]
+  explanation: 'Друг (prieten) începe cu Д și se termină cu Г. Град (oraș) este invers: începe cu Г.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00147
+  rule_id: R04
+  word_ids: [W0084]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: фотографија
+  translation: fotografie
+  choices: [фотографија, телефон, музика]
+  accepted_answers: [фотографија]
+  explanation: 'Ф = f și apare de două ori: фотографија (fotografie).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00148
+  rule_id: R04
+  word_ids: [W0065, W0008, W0080]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Где је кафа?
+  translation: Unde este cafeaua?
+  choices: [Кафа је добра., 'Где је Београд?', 'Где је кафа?']
+  accepted_answers: ['Где је кафа?']
+  explanation: 'Где = unde. Г și Д se rostesc împreună: „gde”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00149
+  rule_id: R04
+  word_ids: [W0083, W0008, W0042]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Филм је добар.
+  translation: Filmul este bun.
+  choices: [Музика је добра., Живот је леп., Филм је добар.]
+  accepted_answers: [Филм је добар.]
+  explanation: 'Ф = f: филм, exact ca „film”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00150
+  rule_id: R04
+  word_ids: [W0009, W0072, W0008, W0036]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Мој друг је ту.
+  translation: Prietenul meu este aici.
+  choices: ['Где је мој телефон?', Мој брат ради., Мој друг је ту.]
+  accepted_answers: [Мој друг је ту.]
+  explanation: Друг = prieten, ту = aici.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00151
+  rule_id: R04
+  word_ids: [W0078]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: ружа
+  translation: trandafir
+  choices: [рука, ружа, жена]
+  accepted_answers: [ружа]
+  explanation: 'Ж = j: ружа se citește „ruja” (trandafir). Рука are К.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00152
+  rule_id: R04
+  word_ids: [W0076]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: језик
+  translation: limbă
+  choices: [музика, живот, језик]
+  accepted_answers: [језик]
+  explanation: 'Ј = „i” scurt: језик se citește „iezic”, nu „jezic”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00153
+  rule_id: R04
+  word_ids: [W0075]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: зуб
+  translation: dinte
+  choices: [друг, жут, зуб]
+  accepted_answers: [зуб]
+  explanation: 'З = z, Б = b: зуб (dinte).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00154
+  rule_id: R04
+  word_ids: [W0068]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Београд
+  translation: Belgrad
+  choices: [град, Београд, година]
+  accepted_answers: [Београд]
+  explanation: 'Г = g. Бео înseamnă „alb”, iar град înseamnă „oraș”: Београд, capitala Serbiei.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00155
+  rule_id: R04
+  word_ids: [W0066]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: здраво
+  translation: salut, bună
+  choices: [град, добро, здраво]
+  accepted_answers: [здраво]
+  explanation: 'З = z la început, В = v spre sfârșit: здраво (salut).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00156
+  rule_id: R04
+  word_ids: [W0071]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: година
+  translation: an
+  choices: [жена, нога, година]
+  accepted_answers: [година]
+  explanation: 'Г = g, tare: година (an).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00157
+  rule_id: R04
+  word_ids: [W0082]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: телефон
+  translation: telefon
+  choices: [фотографија, филм, телефон]
+  accepted_answers: [телефон]
+  explanation: 'Ф = f: телефон, ca „telefon”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00158
+  rule_id: R04
+  word_ids: [W0078, W0008, W0079]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Ружа је жута.
+  translation: Trandafirul este galben.
+  choices: [Ружа је жута., Музика је добра., Ружа је лепа.]
+  accepted_answers: [Ружа је жута.]
+  explanation: Жут = galben, la feminin жута. Ж = j.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00159
+  rule_id: R04
+  word_ids: [W0073]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: жена
+  translation: femeie, soție
+  accepted_answers: [жена]
+  explanation: '„j” din „joc” se scrie Ж, nu Ј: жена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00160
+  rule_id: R04
+  word_ids: [W0075]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: зуб
+  translation: dinte
+  accepted_answers: [зуб]
+  explanation: 'Sunetul „z” se scrie З, iar „b” se scrie Б: зуб.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00161
+  rule_id: R04
+  word_ids: [W0080]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: кафа
+  translation: cafea
+  accepted_answers: [кафа]
+  explanation: 'Sunetul „f” se scrie Ф: кафа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00162
+  rule_id: R04
+  word_ids: [W0067]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: град
+  translation: oraș
+  accepted_answers: [град]
+  explanation: 'Sunetul „g” se scrie Г: град.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00163
+  rule_id: R04
+  word_ids: [W0079]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: жут
+  translation: galben
+  accepted_answers: [жут]
+  explanation: '„j” din „joc” se scrie Ж, iar „u” se scrie У: жут.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00164
+  rule_id: R04
+  word_ids: [W0076]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: језик
+  translation: limbă
+  accepted_answers: [језик]
+  explanation: '„i” scurt se scrie Ј, iar „z” se scrie З: језик.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00165
+  rule_id: R04
+  word_ids: [W0081]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: музика
+  translation: muzică
+  accepted_answers: [музика]
+  explanation: 'Sunetul „z” se scrie З, „u” se scrie У: музика.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00166
+  rule_id: R04
+  word_ids: [W0066, W0065, W0008, W0082]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Здраво! Где је телефон?
+  translation: Salut! Unde este telefonul?
+  accepted_answers: ['Здраво! Где је телефон?']
+  explanation: 'Здраво (salut), где (unde): „z” se scrie З, „g” se scrie Г.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00167
+  rule_id: R04
+  word_ids: [W0074]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: нога
+  translation: picior
+  accepted_answers: [picior, piciorul, un picior]
+  explanation: Нога = picior. Рука = mână, braț.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00168
+  rule_id: R04
+  word_ids: [W0071]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: година
+  translation: an
+  accepted_answers: [an, anul, un an]
+  explanation: Година = an. Нова година este Anul Nou.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00169
+  rule_id: R04
+  word_ids: [W0069]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: снег
+  translation: zăpadă
+  accepted_answers: [zăpadă, zăpada, o zăpadă]
+  explanation: Снег = zăpadă.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00170
+  rule_id: R04
+  word_ids: [W0065, W0008, W0009, W0073]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Где је моја жена?
+  translation: Unde este soția mea?
+  accepted_answers: ['Unde este soția mea?', 'Unde e soția mea?', 'Unde-i soția mea?', 'Unde se află soția mea?', 'Unde este nevasta mea?', 'Unde e nevasta mea?', 'Unde-i nevasta mea?', 'Unde se află nevasta
+      mea?', 'Unde este femeia mea?', 'Unde e femeia mea?', 'Unde-i femeia mea?', 'Unde se află femeia mea?']
+  explanation: Где = unde. Жена înseamnă „femeie”, dar și „soție”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00171
+  rule_id: R04
+  word_ids: [W0077, W0008, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Живот је леп.
+  translation: Viața este frumoasă.
+  accepted_answers: [Viața este frumoasă., Viața e frumoasă., Viața-i frumoasă.]
+  explanation: 'Живот (viață) este masculin în sârbă: de aceea леп, nu лепа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00172
+  rule_id: R04
+  word_ids: [W0068, W0008, W0061]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Београд је велики.
+  translation: Belgradul este mare.
+  accepted_answers: [Belgradul este mare., Belgradul e mare., Belgrad este mare., Belgrad e mare.]
+  explanation: Велики = mare. Београд este masculin.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00173
+  rule_id: R04
+  word_ids: [W0080, W0008, W0042, W0046]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Кафа је добра, хвала.
+  translation: Cafeaua este bună, mulțumesc.
+  accepted_answers: ['Cafeaua este bună, mulțumesc.', 'Cafeaua e bună, mulțumesc.', 'Cafeaua-i bună, mulțumesc.', 'Cafeaua este bună, mersi.', 'Cafeaua e bună, mersi.', 'Cafeaua-i bună, mersi.']
+  explanation: Кафа = cafea. Este feminin, deci добра. Хвала = mulțumesc.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00174
+  rule_id: R04
+  word_ids: [W0007, W0008, W0009, W0084]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је моја фотографија.
+  translation: Aceasta este fotografia mea.
+  accepted_answers: [Aceasta este fotografia mea., Aceasta e fotografia mea., Aceasta-i fotografia mea., Asta este fotografia mea., Asta e fotografia mea., Asta-i fotografia mea., Aceea este fotografia
+      mea., Aceea e fotografia mea., Aceea-i fotografia mea., Este fotografia mea., E fotografia mea., Aceasta este poza mea., Aceasta e poza mea., Aceasta-i poza mea., Asta este poza mea., Asta e poza
+      mea., Asta-i poza mea., Aceea este poza mea., Aceea e poza mea., Aceea-i poza mea., Este poza mea., E poza mea.]
+  explanation: То је = aceasta este. Фотографија este feminin, deci моја.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00175
+  rule_id: R04
+  word_ids: [W0065, W0008, W0009, W0082]
+  type: phrase_a_trou
+  instruction: Completează cu litere chirilice.
+  target: Где је мој телефон?
+  translation: Unde este telefonul meu?
+  prompt: ___ је мој телефон?
+  accepted_answers: [Где]
+  explanation: 'Unde = где: „g” se scrie Г, „d” se scrie Д.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00176
+  rule_id: R04
+  word_ids: [W0081, W0008, W0042]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Музика је добра.
+  translation: Muzica este bună.
+  prompt: Музика је ___.
+  choices: [добар, добро, добра]
+  accepted_answers: [добра]
+  explanation: Музика este feminin, deci добра.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00177
+  rule_id: R04
+  word_ids: [W0065, W0008, W0068]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Unde este Belgradul?”.
+  target: Где је Београд?
+  translation: Unde este Belgradul?
+  tokens: [Где, је, Београд]
+  accepted_answers: ['Где је Београд?']
+  explanation: Întrebarea începe cu где (unde), apoi је (este).
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00178
+  rule_id: R04
+  word_ids: [W0080]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: кафа
+  translation: cafea
+  accepted_answers: [кафа]
+  explanation: 'Cafea = кафа: „f” se scrie Ф.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00179
+  rule_id: R04
+  word_ids: [W0083, W0008, W0042]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Филм је добар.
+  translation: Filmul este bun.
+  accepted_answers: [Филм је добар.]
+  explanation: Filmul = филм (fără articol), bun = добар.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00180
+  rule_id: R04
+  word_ids: [W0066, W0065, W0008, W0082]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Здраво! Где је телефон?
+  translation: Salut! Unde este telefonul?
+  accepted_answers: ['Salut! Unde este telefonul?', 'Bună! Unde este telefonul?', 'Servus! Unde este telefonul?', 'Salut! Unde e telefonul?', 'Bună! Unde e telefonul?', 'Servus! Unde e telefonul?', 'Salut!
+      Unde-i telefonul?', 'Bună! Unde-i telefonul?', 'Servus! Unde-i telefonul?', 'Salut! Unde se află telefonul?', 'Bună! Unde se află telefonul?', 'Servus! Unde se află telefonul?']
+  explanation: Здраво = salut, где = unde.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00181
+  rule_id: R04
+  word_ids: [W0009, W0072, W0008, W0036]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Мој друг је ту.
+  translation: Prietenul meu este aici.
+  accepted_answers: [Prietenul meu este aici., Prietenul meu e aici., Aici este prietenul meu., Aici e prietenul meu., Aici-i prietenul meu., Amicul meu este aici., Amicul meu e aici., Aici este amicul
+      meu., Aici e amicul meu., Aici-i amicul meu.]
+  explanation: Друг = prieten, ту = aici.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00182
+  rule_id: R04
+  word_ids: [W0067, W0008, W0035]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Град је стар.
+  translation: Orașul este vechi.
+  accepted_answers: [Orașul este vechi., Orașul e vechi.]
+  explanation: Град = oraș, стар = vechi.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00183
+  rule_id: R04
+  word_ids: [W0070, W0008, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Зима је лепа.
+  translation: Iarna este frumoasă.
+  accepted_answers: [Iarna este frumoasă., Iarna e frumoasă., Iarna-i frumoasă.]
+  explanation: Зима = iarnă. Este feminin, deci лепа.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00184
+  rule_id: R04
+  word_ids: [W0078, W0008, W0079]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ружа је жута.
+  translation: Trandafirul este galben.
+  accepted_answers: [Trandafirul este galben., Trandafirul e galben.]
+  explanation: 'Ружа (trandafir) este feminin în sârbă: de aceea жута.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00185
+  rule_id: R04
+  word_ids: [W0076]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: језик
+  translation: limbă
+  accepted_answers: [limbă, limba, o limbă]
+  explanation: Језик = limbă, cea din gură sau cea pe care o vorbești.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00186
+  rule_id: R04
+  word_ids: [W0075]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: зуб
+  translation: dinte
+  accepted_answers: [зуб]
+  explanation: 'Dinte = зуб: „z” se scrie З, „b” se scrie Б.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

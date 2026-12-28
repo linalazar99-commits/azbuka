@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://freelingo.local/schemas/rule.schema.json",
+  "title": "Règle de grammaire (fiche)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "level",
+    "order",
+    "prerequisites",
+    "explanation",
+    "forms_table",
+    "exceptions",
+    "typical_errors",
+    "examples",
+    "review_status"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/rule_id"
+    },
+    "title": {
+      "$ref": "common.schema.json#/$defs/nonempty_text"
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1"
+      ]
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Ordre d'introduction dans le programme."
+    },
+    "prerequisites": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/rule_id"
+      }
+    },
+    "explanation": {
+      "$ref": "common.schema.json#/$defs/nonempty_text",
+      "description": "Explication dans la langue source du cours (Markdown simple)."
+    },
+    "forms_table": {
+      "$ref": "#/$defs/table"
+    },
+    "more_tables": {
+      "type": "array",
+      "description": "Tableaux supplémentaires (par exemple un tableau par genre pour les pluriels).",
+      "items": {
+        "$ref": "#/$defs/table"
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/nonempty_text"
+      }
+    },
+    "typical_errors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wrong",
+          "right",
+          "why"
+        ],
+        "properties": {
+          "wrong": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          },
+          "right": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          },
+          "why": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          }
+        }
+      }
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "translation"
+        ],
+        "properties": {
+          "target": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          },
+          "translation": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "brouillon",
+        "a_relire",
+        "valide"
+      ],
+      "description": "Une fiche n'est utilisée pour générer des phrases qu'une fois « valide » (relue par l'utilisateur)."
+    },
+    "review_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "letters": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1
+      },
+      "description": "Leçon d'alphabet : lettres introduites par la règle, en majuscules (ex. В, Н, Р). L'appli montre lesquelles sont déjà lues et limite le clavier aux lettres vues."
+    },
+    "pronunciation": {
+      "type": "array",
+      "description": "Sons nouveaux introduits par la règle : une ligne simple et une description phonétique.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "grapheme",
+          "simple",
+          "ipa",
+          "example"
+        ],
+        "properties": {
+          "grapheme": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          },
+          "simple": {
+            "$ref": "common.schema.json#/$defs/nonempty_text",
+            "description": "Comparaison avec un son de la langue source."
+          },
+          "ipa": {
+            "$ref": "common.schema.json#/$defs/nonempty_text",
+            "description": "Transcription API (alphabet phonétique international)."
+          },
+          "example": {
+            "$ref": "common.schema.json#/$defs/nonempty_text"
+          }
+        }
+      }
+    },
+    "glossary_terms": {
+      "type": "array",
+      "uniqueItems": true,
+      "description": "Termes techniques de la fiche ; l'appli affiche leur explication simple (glossaire).",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$"
+      }
+    }
+  },
+  "$defs": {
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "headers",
+        "rows"
+      ],
+      "properties": {
+        "caption": {
+          "type": "string"
+        },
+        "headers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "target_columns": {
+          "type": "array",
+          "uniqueItems": true,
+          "description": "Colonnes (à partir de 0) écrites dans la langue apprise : l'appli peut les lire à voix haute.",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}

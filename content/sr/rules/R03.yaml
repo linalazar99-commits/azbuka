@@ -1,0 +1,103 @@
+id: R03
+title: "Alfabetul 3: Б Д И Л П, primele conversații"
+level: A1
+order: 3
+prerequisites: [R02]
+review_status: valide
+letters: [Б, Д, И, Л, П]
+glossary_terms: [gen, neutru, vocala]
+explanation: |
+  Cinci forme noi, cinci sunete pe care le ai deja în română:
+
+  - **Б** = **b**. Are un „steag” sus. Nu o confunda cu **В**, care este „v”;
+  - **Д** = **d**. Arată ca o căsuță: **дан** = zi;
+  - **И** = **i**. Un N văzut în oglindă: **пиво** = bere;
+  - **Л** = **l**. Un cort: **леп** = frumos;
+  - **П** = **p**. O poartă: **пас** = câine.
+
+  Cu ele poți deja să saluți și să fii politicos: **Добар дан!** (Bună ziua!), **хвала** (mulțumesc), **молим** (vă rog). Iar „da” este tot **да**!
+
+  **И sau Ј?** **И** este vocala „i” întreagă: **пиво**. **Ј** este „i” scurt, lipit de o vocală: **мој**, **ја**.
+forms_table:
+  caption: Literele noi
+  target_columns: [2]
+  headers: [Litera, Se citește, Cuvânt, Înseamnă]
+  rows:
+    - [Б б, b, беба, bebeluș]
+    - [Д д, d, дан, zi]
+    - [И и, i, сир, brânză]
+    - [Л л, l, леп, frumos]
+    - [П п, p, пас, câine]
+more_tables:
+  - caption: Cuvinte noi
+    target_columns: [0]
+    headers: [Cuvântul, Alfabetul latin, Înseamnă]
+    rows:
+      - [да, da, da]
+      - [и, i, și]
+      - [добар дан, dobar dan, bună ziua]
+      - [хвала, hvala, mulțumesc]
+      - [молим, molim, "vă rog, cu plăcere"]
+      - [добро, dobro, bine]
+      - [дан, dan, zi]
+      - [вода, voda, apă]
+      - [вино, vino, vin]
+      - [пиво, pivo, bere]
+      - [млеко, mleko, lapte]
+      - [хлеб, hleb, pâine]
+      - [сир, sir, brânză]
+      - [риба, riba, pește]
+      - [брат, brat, frate]
+      - [беба, beba, bebeluș]
+      - [дете, dete, copil]
+      - [пас, pas, câine]
+      - [спава, spava, "doarme (el, ea)"]
+      - [ради, radi, "lucrează (el, ea)"]
+      - [Србија, Srbija, Serbia]
+  - caption: "Patru adjective foarte folosite"
+    target_columns: [1, 2, 3]
+    headers: [Înseamnă, masculin, feminin, neutru]
+    rows:
+      - [bun, добар, добр**а**, добр**о**]
+      - [frumos, леп, леп**а**, леп**о**]
+      - [mic, мали, мал**а**, мал**о**]
+      - [mare, велики, велик**а**, велик**о**]
+exceptions:
+  - "**Добар** pierde litera **а** dinaintea lui **р** la feminin și la neutru: **добар**, dar **добра**, **добро**."
+  - "**Добро** are două sensuri: „bun” (neutru) și „bine”: **Добро је.** (E bine.)"
+  - "**Молим** se folosește des: „vă rog”, „cu plăcere” (ca răspuns la **хвала**) și „poftim?” (când nu ai auzit bine)."
+  - "În **Србија**, litera **р** stă între consoane și ține loc de vocală. Rostește-o vibrat: ascultă 🔊 și repetă."
+typical_errors:
+  - wrong: бино
+    right: вино
+    why: "В este „v”, Б este „b”. Vinul se scrie cu В."
+  - wrong: мои брат
+    right: мој брат
+    why: "După o vocală, „i” scurt se scrie ј, nu и."
+  - wrong: Сир је добра.
+    right: Сир је добар.
+    why: "În română „brânza” este feminin, dar сир este masculin, deci добар."
+examples:
+  - target: Добар дан!
+    translation: Bună ziua!
+  - target: Добро је, хвала.
+    translation: E bine, mulțumesc.
+  - target: Хлеб и млеко, молим.
+    translation: Pâine și lapte, vă rog.
+  - target: Беба спава.
+    translation: Bebelușul doarme.
+  - target: Мој брат ради.
+    translation: Fratele meu lucrează.
+pronunciation:
+  - grapheme: И и
+    simple: "ca „i” din „vin”, rostit întreg"
+    ipa: i
+    example: вино
+  - grapheme: Л л
+    simple: "ca „l” din „lapte”, uneori puțin mai gros"
+    ipa: l
+    example: млеко
+  - grapheme: р între consoane
+    simple: "„r” vibrat, care formează singur o silabă"
+    ipa: r̩
+    example: Србија

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://freelingo.local/schemas/content-bundle.schema.json",
+  "title": "Bundle de contenu lu par l'appli (produit par le pipeline)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schema_version",
+    "language",
+    "course",
+    "content_version",
+    "generated_at",
+    "rules",
+    "words",
+    "exercises",
+    "glossary"
+  ],
+  "properties": {
+    "format": {
+      "const": "freelingo-content"
+    },
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Version du format du bundle. 2 : champs target/translation, description du cours. 3 : exercices sonores (ecoute_choix, dictee, lecture_son), translittération, lettres d'une leçon, objectif du jour."
+    },
+    "language": {
+      "$ref": "common.schema.json#/$defs/language"
+    },
+    "course": {
+      "$ref": "course.schema.json",
+      "description": "Description du cours (langue source, nom, voix, clavier). course.language = language."
+    },
+    "content_version": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Empreinte du contenu (change à chaque mise à jour)."
+    },
+    "generated_at": {
+      "$ref": "common.schema.json#/$defs/iso_datetime"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "rule.schema.json"
+      }
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "$ref": "word.schema.json"
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "exercise.schema.json"
+          },
+          {
+            "properties": {
+              "status": {
+                "const": "valide"
+              }
+            },
+            "not": {
+              "required": [
+                "review"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "retired_exercise_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/exercise_id"
+      },
+      "description": "Exercices retirés : la progression associée est conservée mais plus proposée."
+    },
+    "glossary": {
+      "type": "array",
+      "items": {
+        "$ref": "glossary.schema.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,726 @@
+# Exercices de la règle R01.
+- id: E00001
+  rule_id: R01
+  word_ids: [W0001]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: мама
+  translation: mamă
+  choices: [тата, мама, мак]
+  accepted_answers: [мама]
+  explanation: 'М = m, А = a: мама. Cu Т ar fi тата (tată).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00002
+  rule_id: R01
+  word_ids: [W0004]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: тетка
+  translation: mătușă
+  choices: [тетка, тамо, тата]
+  accepted_answers: [тетка]
+  explanation: 'După Т vine Е: тетка se citește „tetca”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00003
+  rule_id: R01
+  word_ids: [W0013]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: јаје
+  translation: ou
+  choices: [ја, је, јаје]
+  accepted_answers: [јаје]
+  explanation: 'Ј se citește „i” scurt, de două ori: јаје. Ја înseamnă „eu”, iar је înseamnă „este”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00004
+  rule_id: R01
+  word_ids: [W0010]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: како
+  translation: cum
+  choices: [ко, кајак, како]
+  accepted_answers: [како]
+  explanation: Како (cum) are К de două ori, cu А între ele. Ко (cine) are doar unul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00005
+  rule_id: R01
+  word_ids: [W0009]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: мој
+  translation: al meu
+  choices: [мак, ко, мој]
+  accepted_answers: [мој]
+  explanation: 'О și Ј împreună sună „oi”: мој se citește „moi”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00006
+  rule_id: R01
+  word_ids: [W0017]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: комета
+  translation: cometă
+  choices: [мама, комета, тамо]
+  accepted_answers: [комета]
+  explanation: 'К, О, М, Е, Т, А au sunetele din română: комета se citește „cometa”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00007
+  rule_id: R01
+  word_ids: [W0005]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: ја
+  translation: eu
+  choices: [ко, то, ја]
+  accepted_answers: [ја]
+  explanation: 'Ј este „i” scurt: ја se citește „ia” și înseamnă „eu”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00008
+  rule_id: R01
+  word_ids: [W0007]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: то
+  translation: asta, acesta, aceasta
+  choices: [је, то, ко]
+  accepted_answers: [то]
+  explanation: 'Т = t, О = o: то. Cu К ar fi ко (cine).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00009
+  rule_id: R01
+  word_ids: [W0016]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: јак
+  translation: puternic
+  choices: [мак, јак, ја]
+  accepted_answers: [јак]
+  explanation: 'Începe cu „i” scurt, deci cu Ј: јак. Cu М ar fi мак (mac).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00010
+  rule_id: R01
+  word_ids: [W0007, W0008, W0001]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: То је мама.
+  translation: Aceasta este mama.
+  choices: [То је мама., Тата је јак., То је тата.]
+  accepted_answers: [То је мама.]
+  explanation: 'М = m: мама. „To ie” se scrie То је.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00011
+  rule_id: R01
+  word_ids: [W0006, W0008, W0011]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Ко је тамо?
+  translation: Cine este acolo?
+  choices: [Мама је тамо., 'Ко је тамо?', 'Ко је то?']
+  accepted_answers: ['Ко је тамо?']
+  explanation: Тамо (acolo) are un „a” și un „m” în plus față de то (asta).
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00012
+  rule_id: R01
+  word_ids: [W0009, W0004, W0008, W0011]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Моја тетка је тамо.
+  translation: Mătușa mea este acolo.
+  choices: [Мама је тамо., Мој тата је јак., Моја тетка је тамо.]
+  accepted_answers: [Моја тетка је тамо.]
+  explanation: 'Моја se citește „moia”: Ј este „i” scurt între О și А.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00013
+  rule_id: R01
+  word_ids: [W0014]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: око
+  translation: ochi
+  choices: [ко, око, ако]
+  accepted_answers: [око]
+  explanation: 'Începe cu О: око. Ко nu are О la început, iar ако începe cu А.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00014
+  rule_id: R01
+  word_ids: [W0011]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: тамо
+  translation: acolo
+  choices: [тата, тамо, мама]
+  accepted_answers: [тамо]
+  explanation: 'Т, apoi А, М, О: „tamo”. Înseamnă „acolo”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00015
+  rule_id: R01
+  word_ids: [W0003]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: мајка
+  translation: mamă (mai formal)
+  choices: [мајка, мак, мама]
+  accepted_answers: [мајка]
+  explanation: 'АЈ se citește „ai”: мајка sună „maica”, ca în română.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00016
+  rule_id: R01
+  word_ids: [W0018]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: кајак
+  translation: caiac
+  choices: [како, јак, кајак]
+  accepted_answers: [кајак]
+  explanation: 'АЈА se citește „aia”: кајак este „caiac”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00017
+  rule_id: R01
+  word_ids: [W0012]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: ако
+  translation: dacă
+  choices: [како, ако, око]
+  accepted_answers: [ако]
+  explanation: 'Începe cu А: ако (dacă). Како are un К în față.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00018
+  rule_id: R01
+  word_ids: [W0015]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: мак
+  translation: mac (floarea)
+  choices: [мак, мој, јак]
+  accepted_answers: [мак]
+  explanation: 'М = m, К = „c” din „cap”: мак, exact ca „mac”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00019
+  rule_id: R01
+  word_ids: [W0008]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: је
+  translation: este
+  choices: [ја, то, је]
+  accepted_answers: [је]
+  explanation: 'Ј + Е se citește „ie”: је (este). Cu А ar fi ја (eu).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00020
+  rule_id: R01
+  word_ids: [W0002, W0008, W0016]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Тата је јак.
+  translation: Tata este puternic.
+  choices: [Тата је јак., Мама је јака., Тата је тамо.]
+  accepted_answers: [Тата је јак.]
+  explanation: 'Јак se citește „iac”: puternic. La feminin este јака.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00021
+  rule_id: R01
+  word_ids: [W0006, W0008, W0007]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Ко је то?
+  translation: Cine este acesta?
+  choices: ['Ко је то?', То је мама., 'Ко је тамо?']
+  accepted_answers: ['Ко је то?']
+  explanation: 'Ко (cine) + је (este) + то (acesta): „co ie to?”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00022
+  rule_id: R01
+  word_ids: [W0015]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: мак
+  translation: mac (floarea)
+  accepted_answers: [мак]
+  explanation: 'Sunetul „c” din „cap” se scrie К: мак.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00023
+  rule_id: R01
+  word_ids: [W0002]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: тата
+  translation: tată
+  accepted_answers: [тата]
+  explanation: 'Sunetul „t” se scrie Т, iar „a” se scrie А: тата.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00024
+  rule_id: R01
+  word_ids: [W0014]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: око
+  translation: ochi
+  accepted_answers: [око]
+  explanation: 'Un К între doi О: око.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00025
+  rule_id: R01
+  word_ids: [W0013]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: јаје
+  translation: ou
+  accepted_answers: [јаје]
+  explanation: '„i” scurt se scrie Ј, aici de două ori: јаје.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00026
+  rule_id: R01
+  word_ids: [W0009]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: мој
+  translation: al meu
+  accepted_answers: [мој]
+  explanation: '„i” scurt de la sfârșit se scrie Ј: мој.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00027
+  rule_id: R01
+  word_ids: [W0004]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: тетка
+  translation: mătușă
+  accepted_answers: [тетка]
+  explanation: 'Sunetul „c” din „cap” se scrie К: тетка.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00028
+  rule_id: R01
+  word_ids: [W0018]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: кајак
+  translation: caiac
+  accepted_answers: [кајак]
+  explanation: '„Caiac” are un „i” scurt, deci Ј: кајак.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00029
+  rule_id: R01
+  word_ids: [W0007, W0008, W0001]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: То је мама.
+  translation: Aceasta este mama.
+  accepted_answers: [То је мама.]
+  explanation: '„Ie” se scrie cu două litere, Ј + Е: је.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00030
+  rule_id: R01
+  word_ids: [W0003]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: мајка
+  translation: mamă
+  accepted_answers: [mamă, mama, o mamă]
+  explanation: Мајка se citește „maica” și înseamnă „mamă”, ca мама, dar mai formal.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00031
+  rule_id: R01
+  word_ids: [W0012]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: ако
+  translation: dacă
+  accepted_answers: [dacă]
+  explanation: Ако = dacă. Nu îl confunda cu како (cum).
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00032
+  rule_id: R01
+  word_ids: [W0006, W0008, W0007]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ко је то?
+  translation: Cine este acesta?
+  accepted_answers: ['Cine este acesta?', 'Cine e acesta?', 'Cine-i acesta?', 'Cine este aceasta?', 'Cine e aceasta?', 'Cine-i aceasta?', 'Cine este asta?', 'Cine e asta?', 'Cine-i asta?', 'Cine este ăsta?',
+    'Cine e ăsta?', 'Cine-i ăsta?', 'Cine este acela?', 'Cine e acela?', 'Cine-i acela?', 'Cine este aceea?', 'Cine e aceea?', 'Cine-i aceea?', 'Cine este?', 'Cine e?', 'Cine-i?']
+  explanation: Ко = cine, је = este, то = acesta, aceasta.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00033
+  rule_id: R01
+  word_ids: [W0007, W0008, W0017]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је комета.
+  translation: Aceasta este o cometă.
+  accepted_answers: [Aceasta este o cometă., Aceasta e o cometă., Aceasta-i o cometă., Asta este o cometă., Asta e o cometă., Asta-i o cometă., Aceea este o cometă., Aceea e o cometă., Aceea-i o cometă.,
+    Este o cometă., E o cometă., Aceasta este cometa., Aceasta e cometa., Aceasta-i cometa., Asta este cometa., Asta e cometa., Asta-i cometa., Aceea este cometa., Aceea e cometa., Aceea-i cometa., Este
+      cometa., E cometa., Aceasta este cometă., Aceasta e cometă., Aceasta-i cometă., Asta este cometă., Asta e cometă., Asta-i cometă., Aceea este cometă., Aceea e cometă., Aceea-i cometă., Este cometă.,
+    E cometă.]
+  explanation: 'Sârba nu are articole: комета poate fi „cometă”, „o cometă” sau „cometa”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00034
+  rule_id: R01
+  word_ids: [W0007, W0008, W0009, W0002]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је мој тата.
+  translation: Acesta este tatăl meu.
+  accepted_answers: [Acesta este tatăl meu., Acesta e tatăl meu., Acesta-i tatăl meu., Asta este tatăl meu., Asta e tatăl meu., Asta-i tatăl meu., Ăsta este tatăl meu., Ăsta e tatăl meu., Ăsta-i tatăl meu.,
+    Acela este tatăl meu., Acela e tatăl meu., Acela-i tatăl meu., Este tatăl meu., E tatăl meu.]
+  explanation: 'Мој = al meu, тата = tată. În sârbă, мој stă înainte: мој тата.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00035
+  rule_id: R01
+  word_ids: [W0001, W0008, W0016]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Мама је јака.
+  translation: Mama este puternică.
+  accepted_answers: [Mama este puternică., Mama e puternică., Mama-i puternică., Mama este tare., Mama e tare., Mama-i tare.]
+  explanation: Јак (puternic) devine јака la feminin, ca мама.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00036
+  rule_id: R01
+  word_ids: [W0001, W0008, W0011]
+  type: phrase_a_trou
+  instruction: Completează cu litere chirilice.
+  target: Мама је тамо.
+  translation: Mama este acolo.
+  prompt: Мама је ___.
+  accepted_answers: [тамо]
+  explanation: Acolo = тамо.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00037
+  rule_id: R01
+  word_ids: [W0007, W0008, W0009, W0004]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: То је моја тетка.
+  translation: Aceasta este mătușa mea.
+  prompt: То је ___ тетка.
+  choices: [моја, моје, мој]
+  accepted_answers: [моја]
+  explanation: Тетка este feminin, deci моја тетка.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00038
+  rule_id: R01
+  word_ids: [W0007, W0008, W0009, W0013]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: То је моје јаје.
+  translation: Acesta este oul meu.
+  prompt: То је ___ јаје.
+  choices: [моје, мој, моја]
+  accepted_answers: [моје]
+  explanation: Јаје este neutru, deci моје јаје.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00039
+  rule_id: R01
+  word_ids: [W0009, W0002, W0008, W0016]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Tatăl meu este puternic”.
+  target: Мој тата је јак.
+  translation: Tatăl meu este puternic.
+  tokens: [Мој, тата, је, јак]
+  accepted_answers: [Мој тата је јак., Мој је тата јак., Јак је мој тата.]
+  explanation: 'De obicei, мој stă înaintea substantivului: мој тата. Apoi vine је (este).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00040
+  rule_id: R01
+  word_ids: [W0004]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: тетка
+  translation: mătușă
+  accepted_answers: [тетка]
+  explanation: 'Mătușă = тетка: Т, Е, Т, К, А.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00041
+  rule_id: R01
+  word_ids: [W0006, W0008, W0011]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ко је тамо?
+  translation: Cine este acolo?
+  accepted_answers: ['Ко је тамо?']
+  explanation: Cine = ко, este = је, acolo = тамо.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00042
+  rule_id: R01
+  word_ids: [W0005]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: ја
+  translation: eu
+  accepted_answers: [eu]
+  explanation: 'Ја = eu. Ј este „i” scurt: „ia”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00043
+  rule_id: R01
+  word_ids: [W0007, W0008, W0015]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: То је мак.
+  translation: Acesta este un mac.
+  accepted_answers: [Acesta este un mac., Acesta e un mac., Acesta-i un mac., Asta este un mac., Asta e un mac., Asta-i un mac., Ăsta este un mac., Ăsta e un mac., Ăsta-i un mac., Acela este un mac., Acela
+      e un mac., Acela-i un mac., Este un mac., E un mac., Acesta este macul., Acesta e macul., Acesta-i macul., Asta este macul., Asta e macul., Asta-i macul., Ăsta este macul., Ăsta e macul., Ăsta-i macul.,
+    Acela este macul., Acela e macul., Acela-i macul., Este macul., E macul., Acesta este mac., Acesta e mac., Acesta-i mac., Asta este mac., Asta e mac., Asta-i mac., Ăsta este mac., Ăsta e mac., Ăsta-i
+      mac., Acela este mac., Acela e mac., Acela-i mac., Este mac., E mac.]
+  explanation: Мак = mac (floarea). Poate fi „mac”, „un mac” sau „macul”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00044
+  rule_id: R01
+  word_ids: [W0018, W0008, W0009]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Кајак је мој.
+  translation: Caiacul este al meu.
+  accepted_answers: [Caiacul este al meu., Caiacul e al meu.]
+  explanation: Кајак = caiac. După је, мој înseamnă „al meu”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00045
+  rule_id: R01
+  word_ids: [W0010, W0008, W0011]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Како је тамо?
+  translation: Cum este acolo?
+  accepted_answers: ['Cum este acolo?', 'Cum e acolo?', 'Cum-i acolo?', 'Cum îi acolo?', 'Cum-i pe acolo?', 'Cum este pe acolo?', 'Cum e pe acolo?']
+  explanation: Како = cum, тамо = acolo.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00046
+  rule_id: R01
+  word_ids: [W0014]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: око
+  translation: ochi
+  accepted_answers: [око]
+  explanation: 'Ochi = око: О, К, О.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

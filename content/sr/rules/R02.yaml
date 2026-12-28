@@ -1,0 +1,103 @@
+id: R02
+title: "Alfabetul 2: В Н Р С У Х, literele-capcană"
+level: A1
+order: 2
+prerequisites: [R01]
+review_status: valide
+letters: [В, Н, Р, С, У, Х]
+glossary_terms: [alfabet_chirilic, gen, neutru]
+explanation: |
+  Aceste șase litere **arată** ca ale noastre, dar **se citesc altfel**. Sunt cele mai importante din tot alfabetul: după ele, multe cuvinte devin dintr-odată ușoare.
+
+  Exemplul cel mai bun îl vezi pe stradă: **РЕСТОРАН**. Pare „pectopah”, dar se citește „restoran”. Este chiar un restaurant!
+
+  - **В** se citește **v** (nu „b”): **нов** = nou;
+  - **Н** se citește **n** (nu „h”): **нос** = nas;
+  - **Р** se citește **r** (nu „p”): **рука** = mână;
+  - **С** se citește **s** (nu „c”): **сестра** = soră;
+  - **У** se citește **u** (nu „y”): **ту** = aici;
+  - **Х** se citește **h** (nu „x”): **храна** = hrană, mâncare.
+
+  **Truc:** când nu recunoști un cuvânt, citește-l literă cu literă, cu voce tare. Multe seamănă cu româna: **сок** (suc), **нос** (nas), **храна** (hrană), **трамвај** (tramvai), **хумор** (umor).
+forms_table:
+  caption: Literele noi
+  target_columns: [3]
+  headers: [Litera, Pare, Se citește, Cuvânt, Înseamnă]
+  rows:
+    - [В в, B, v, нов, nou]
+    - [Н н, H, n, нос, nas]
+    - [Р р, P, r, рука, mână]
+    - [С с, C, s, сок, suc]
+    - [У у, Y, u, ту, aici]
+    - [Х х, X, h, храна, mâncare]
+more_tables:
+  - caption: Cuvinte noi
+    target_columns: [0]
+    headers: [Cuvântul, Alfabetul latin, Înseamnă]
+    rows:
+      - [нос, nos, nas]
+      - [рука, ruka, "mână, braț"]
+      - [уво, uvo, ureche]
+      - [сат, sat, "ceas, oră"]
+      - [сутра, sutra, mâine]
+      - [јутро, jutro, dimineață]
+      - [сок, sok, suc]
+      - [месо, meso, carne]
+      - [храна, hrana, mâncare]
+      - [море, more, mare (apa)]
+      - [сестра, sestra, soră]
+      - [ауто, auto, mașină]
+      - [трамвај, tramvaj, tramvai]
+      - [ресторан, restoran, restaurant]
+      - [хумор, humor, umor]
+      - [нов, nov, nou]
+      - [стар, star, "vechi, bătrân"]
+      - [ту, tu, aici]
+      - [он, "on", el]
+      - [она, ona, ea]
+      - [не, ne, nu]
+  - caption: Adjectivul se schimbă după gen
+    target_columns: [1]
+    headers: [Gen, Exemplu, Înseamnă]
+    rows:
+      - [masculin, нов сат, ceas nou]
+      - [feminin, нов**а** комета, cometă nouă]
+      - [neutru, нов**о** јутро, o nouă dimineață]
+exceptions:
+  - "**Ауто** (mașină) este masculin în sârbă: **мој ауто**, **нов ауто**."
+  - "Genul poate fi altul decât în română: „ceas” este neutru la noi, dar **сат** este masculin: **нов сат**."
+  - "Majusculele și literele mici se citesc la fel: **НОС** = **нос**."
+typical_errors:
+  - wrong: сат (cat)
+    right: сат (sat)
+    why: "С se citește mereu „s”. Sunetul „c” din „cap” se scrie К."
+  - wrong: нос (hoc)
+    right: нос (nos)
+    why: "Н este „n”, iar С este „s”. Sunetul „h” se scrie Х."
+  - wrong: Ауто је нова.
+    right: Ауто је нов.
+    why: "În română „mașina” este feminin, dar ауто este masculin, deci нов, fără -а."
+examples:
+  - target: Она је моја сестра.
+    translation: Ea este sora mea.
+  - target: Он је ту.
+    translation: El este aici.
+  - target: Ауто је нов.
+    translation: Mașina este nouă.
+  - target: Ресторан је тамо.
+    translation: Restaurantul este acolo.
+  - target: Храна је ту.
+    translation: Mâncarea este aici.
+pronunciation:
+  - grapheme: Р р
+    simple: "ca „r” românesc, vibrat cu vârful limbii"
+    ipa: r
+    example: рука
+  - grapheme: Х х
+    simple: "ca „h” din „hrană”"
+    ipa: x
+    example: храна
+  - grapheme: В в
+    simple: "ca „v” din „vară”, rostit mai slab"
+    ipa: ʋ
+    example: нов

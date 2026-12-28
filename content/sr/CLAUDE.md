@@ -1,0 +1,45 @@
+# Cours de serbe (depuis le roumain) : règles propres
+
+Complète le `CLAUDE.md` de la racine, qui reste la référence pour tout ce qui est commun.
+
+## Public et but
+
+- Une personne qui lit le **roumain** et découvre le serbe. Fiches, consignes, traductions et glossaire sont en **roumain** (ș et ț à virgule) ; l'interface de l'appli reste en français.
+- Premier but demandé : **apprendre à lire l'alphabet cyrillique en apprenant de nouveaux mots**, en entendant chaque mot et en le voyant écrit. La grammaire vient ensuite.
+- Serbe standard de Serbie, prononciation ékavienne (*млеко*, *дете*), registre courant.
+
+## Alphabet : les règles à ne pas casser
+
+- Six leçons, 30 lettres : R01 А Е Ј К М О Т (comme en roumain) ; R02 В Н Р С У Х (faux amis) ; R03 Б Д И Л П ; R04 Г Ж З Ф ; R05 Ц Ч Ш ; R06 Ђ Ћ Љ Њ Џ. Le champ `letters` de la fiche et `LETTERS` dans `pipeline/langs/sr/` disent la même chose.
+- **Une leçon n'emploie que des lettres déjà vues**, partout : mots, tableaux, exemples, explications, entrées du glossaire ouvertes depuis la fiche, exercices et mauvais choix.
+- **Pas de lettre latine dans un mot cyrillique** (а/a, е/e, о/o, ј/j, с/c, р/p, х/x, у/y, к/k, м/m, т/t se ressemblent), pas de lettre russe. Le contrôle le refuse.
+- La lecture en lettres latines est l'écriture latine officielle du serbe (`transliteration` dans `langue.yaml`), jamais une notation inventée. Colonne « Alfabetul latin » des fiches : contrôlée automatiquement.
+- Ne pas mettre de cyrillique en italique : г, д, и, п et т y changent de forme. Dans les fiches, utiliser le **gras**.
+- YAML : mettre entre guillemets les transcriptions que YAML prend pour autre chose (`"on"`, `"no"`).
+
+## Exercices des leçons d'alphabet
+
+- Types à privilégier : `ecoute_choix` (entendre, choisir le mot écrit), `lecture_son` (lire, choisir le son), `dictee` (entendre, écrire), puis `traduction_cible_source` (lire, comprendre).
+- Les mauvais choix sont de vrais mots du cours, déjà vus, et ils obligent à lire la lettre visée (*сат / сок / стар*). Jamais deux choix qui ne diffèrent que par ч/ћ ou џ/ђ.
+- Traductions vers le roumain : accepter la forme avec et sans article (*mamă*, *mama*, *o mamă*), « este », « e » et « -i », le pronom sujet omis (*Este aici*), et les synonymes.
+- Nominatif seulement, et « је » : pas d'accusatif avant sa règle. *Хлеб, молим* convient (forme identique), *вода, молим* est faux (*воду*). Le contrôle le refuse.
+- Chaque mot est entendu au moins une fois, et travaillé au moins une fois pour son sens (traduction, phrase à compléter). Un test le vérifie : si on retire un exercice, regarder quels mots il portait.
+- La correction ignore toute la ponctuation : pas de phrase dont le sens repose sur une virgule (« Nu, e aici » serait lu comme « Nu e aici »).
+
+## Contrôles automatiques propres au serbe (`pipeline/langs/sr/`)
+
+- Lettres vues, écriture, translittération, accord en genre (adjectif et nom, attribut après « је »), commande avec « молим » à l'accusatif, sons trop proches.
+- Lexique de référence : dictionnaire orthographique serbe (la forme existe) et table de lemmes de spaCy, peu fiable pour les mots courts. Commande : `python3 pipeline/lexicon.py --fetch --lang sr`. Les écarts justifiés sont dans `lexique_homographes.yaml`.
+- Limite : le lexique dit qu'un mot existe, pas que sa traduction roumaine est juste. Cela repose sur le relecteur et la relecture humaine.
+- Une nouvelle règle doit avoir son détecteur (`detect_rule`), sinon ses exercices restent « à relire ».
+
+## Relecture
+
+- Sous-agent : `relecteur-serbe` (`.claude/agents/relecteur-serbe.md`).
+- Page de relecture humaine : `app/public/relecture/sr/` (générée), pour une personne qui parle serbe et roumain.
+
+## Suite proposée, à valider avec la personne qui suit le cours
+
+Après l'alphabet : genre du nom et adjectif (R07) ; *бити*, être, et la négation (R08) ; présent des verbes courants (R09) ; *имати*, avoir, et l'accusatif (R10) ; pluriel du nominatif (R11) ; locatif avec *у* et *на* (R12).
+
+La leçon R01 donne « је » comme un mot à part (W0008) ; il deviendra « бити » avec R08, en gardant son id.

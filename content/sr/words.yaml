@@ -1,0 +1,133 @@
+# Vocabulaire autorisé du cours de serbe (cyrillique, forme ékavienne standard). Traductions en roumain.
+# Un mot n'emploie que des lettres vues à sa leçon (available_from_rule) : contrôlé par pipeline/langs/sr/.
+# Pendant les leçons d'alphabet, les noms n'ont que le nominatif singulier (sg.nom) ; les autres cas viendront
+# avec les règles de grammaire. Adjectifs et possessifs : m.sg, f.sg, n.sg.
+# R01
+- {id: W0001, lemma: мама, translations: [mamă], category: nom, gender: f, available_from_rule: R01, forms: {sg.nom: мама}}
+- {id: W0002, lemma: тата, translations: [tată, tati], category: nom, gender: m, available_from_rule: R01, forms: {sg.nom: тата}}
+- {id: W0003, lemma: мајка, translations: [mamă], category: nom, gender: f, available_from_rule: R01, forms: {sg.nom: мајка}}
+- {id: W0004, lemma: тетка, translations: [mătușă], category: nom, gender: f, available_from_rule: R01, forms: {sg.nom: тетка}}
+- {id: W0005, lemma: ја, translations: [eu], category: pronom, available_from_rule: R01, forms: {}}
+- {id: W0006, lemma: ко, translations: [cine], category: pronom, available_from_rule: R01, forms: {}}
+- {id: W0007, lemma: то, translations: [asta, acesta, aceasta, acela, aceea], category: pronom, available_from_rule: R01, forms: {}}
+- {id: W0008, lemma: је, translations: [este, e], category: verbe, available_from_rule: R01, forms: {pres.3sg: је}, notes: "Deviendra « бити » (être) avec la leçon sur ce verbe : б et и ne sont pas encore vues ici."}
+- {id: W0009, lemma: мој, translations: [meu, al meu], category: adjectif, available_from_rule: R01, forms: {m.sg: мој, f.sg: моја, n.sg: моје}}
+- {id: W0010, lemma: како, translations: [cum], category: adverbe, available_from_rule: R01, forms: {}}
+- {id: W0011, lemma: тамо, translations: [acolo], category: adverbe, available_from_rule: R01, forms: {}}
+- {id: W0012, lemma: ако, translations: [dacă], category: conjonction, available_from_rule: R01, forms: {}}
+- {id: W0013, lemma: јаје, translations: [ou], category: nom, gender: n, available_from_rule: R01, forms: {sg.nom: јаје}}
+- {id: W0014, lemma: око, translations: [ochi], category: nom, gender: n, available_from_rule: R01, forms: {sg.nom: око}}
+- {id: W0015, lemma: мак, translations: [mac], category: nom, gender: m, available_from_rule: R01, forms: {sg.nom: мак}}
+- {id: W0016, lemma: јак, translations: [puternic, tare], category: adjectif, available_from_rule: R01, forms: {m.sg: јак, f.sg: јака, n.sg: јако}}
+- {id: W0017, lemma: комета, translations: [cometă], category: nom, gender: f, available_from_rule: R01, forms: {sg.nom: комета}}
+- {id: W0018, lemma: кајак, translations: [caiac], category: nom, gender: m, available_from_rule: R01, forms: {sg.nom: кајак}}
+# R02
+- {id: W0019, lemma: нос, translations: [nas], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: нос}}
+- {id: W0020, lemma: рука, translations: [mână, braț], category: nom, gender: f, available_from_rule: R02, forms: {sg.nom: рука}}
+- {id: W0021, lemma: уво, translations: [ureche], category: nom, gender: n, available_from_rule: R02, forms: {sg.nom: уво}}
+- {id: W0022, lemma: сат, translations: [ceas, oră], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: сат}}
+- {id: W0023, lemma: сок, translations: [suc], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: сок}}
+- {id: W0024, lemma: месо, translations: [carne], category: nom, gender: n, available_from_rule: R02, forms: {sg.nom: месо}}
+- {id: W0025, lemma: храна, translations: [mâncare, hrană], category: nom, gender: f, available_from_rule: R02, forms: {sg.nom: храна}}
+- {id: W0026, lemma: море, translations: [mare], category: nom, gender: n, available_from_rule: R02, forms: {sg.nom: море}, notes: "La mer (roumain : marea), pas l'adjectif « grand »."}
+- {id: W0027, lemma: хумор, translations: [umor], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: хумор}}
+- {id: W0028, lemma: сестра, translations: [soră], category: nom, gender: f, available_from_rule: R02, forms: {sg.nom: сестра}}
+- {id: W0029, lemma: ауто, translations: [mașină], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: ауто}, notes: "Masculin en serbe : нов ауто."}
+- {id: W0030, lemma: јутро, translations: [dimineață], category: nom, gender: n, available_from_rule: R02, forms: {sg.nom: јутро}}
+- {id: W0031, lemma: сутра, translations: [mâine], category: adverbe, available_from_rule: R02, forms: {}}
+- {id: W0032, lemma: ресторан, translations: [restaurant], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: ресторан}}
+- {id: W0033, lemma: трамвај, translations: [tramvai], category: nom, gender: m, available_from_rule: R02, forms: {sg.nom: трамвај}}
+- {id: W0034, lemma: нов, translations: [nou], category: adjectif, available_from_rule: R02, forms: {m.sg: нов, f.sg: нова, n.sg: ново}}
+- {id: W0035, lemma: стар, translations: [vechi, bătrân], category: adjectif, available_from_rule: R02, forms: {m.sg: стар, f.sg: стара, n.sg: старо}}
+- {id: W0036, lemma: ту, translations: [aici], category: adverbe, available_from_rule: R02, forms: {}}
+- {id: W0037, lemma: он, translations: [el], category: pronom, available_from_rule: R02, forms: {}}
+- {id: W0038, lemma: она, translations: [ea], category: pronom, available_from_rule: R02, forms: {}}
+- {id: W0039, lemma: не, translations: [nu], category: adverbe, available_from_rule: R02, forms: {}}
+# R03
+- {id: W0040, lemma: да, translations: [da], category: adverbe, available_from_rule: R03, forms: {}}
+- {id: W0041, lemma: и, translations: [și], category: conjonction, available_from_rule: R03, forms: {}}
+- {id: W0042, lemma: добар, translations: [bun], category: adjectif, available_from_rule: R03, forms: {m.sg: добар, f.sg: добра, n.sg: добро}}
+- {id: W0043, lemma: добро, translations: [bine], category: adverbe, available_from_rule: R03, forms: {}}
+- {id: W0044, lemma: дан, translations: [zi], category: nom, gender: m, available_from_rule: R03, forms: {sg.nom: дан}}
+- {id: W0045, lemma: добар дан, translations: [bună ziua], category: expression, available_from_rule: R03, forms: {}}
+- {id: W0046, lemma: хвала, translations: [mulțumesc, mersi], category: interjection, available_from_rule: R03, forms: {}}
+- {id: W0047, lemma: молим, translations: [vă rog, te rog, cu plăcere, "poftim?"], category: expression, available_from_rule: R03, forms: {}}
+- {id: W0048, lemma: вода, translations: [apă], category: nom, gender: f, available_from_rule: R03, forms: {sg.nom: вода}}
+- {id: W0049, lemma: пиво, translations: [bere], category: nom, gender: n, available_from_rule: R03, forms: {sg.nom: пиво}}
+- {id: W0050, lemma: вино, translations: [vin], category: nom, gender: n, available_from_rule: R03, forms: {sg.nom: вино}}
+- {id: W0051, lemma: хлеб, translations: [pâine], category: nom, gender: m, available_from_rule: R03, forms: {sg.nom: хлеб}}
+- {id: W0052, lemma: млеко, translations: [lapte], category: nom, gender: n, available_from_rule: R03, forms: {sg.nom: млеко}}
+- {id: W0053, lemma: сир, translations: [brânză], category: nom, gender: m, available_from_rule: R03, forms: {sg.nom: сир}}
+- {id: W0054, lemma: риба, translations: [pește], category: nom, gender: f, available_from_rule: R03, forms: {sg.nom: риба}}
+- {id: W0055, lemma: брат, translations: [frate], category: nom, gender: m, available_from_rule: R03, forms: {sg.nom: брат}}
+- {id: W0056, lemma: дете, translations: [copil], category: nom, gender: n, available_from_rule: R03, forms: {sg.nom: дете}}
+- {id: W0057, lemma: беба, translations: [bebeluș, bebe], category: nom, gender: f, available_from_rule: R03, forms: {sg.nom: беба}}
+- {id: W0058, lemma: пас, translations: [câine], category: nom, gender: m, available_from_rule: R03, forms: {sg.nom: пас}}
+- {id: W0059, lemma: леп, translations: [frumos], category: adjectif, available_from_rule: R03, forms: {m.sg: леп, f.sg: лепа, n.sg: лепо}}
+- {id: W0060, lemma: мали, translations: [mic], category: adjectif, available_from_rule: R03, forms: {m.sg: мали, f.sg: мала, n.sg: мало}}
+- {id: W0061, lemma: велики, translations: [mare], category: adjectif, available_from_rule: R03, forms: {m.sg: велики, f.sg: велика, n.sg: велико}}
+- {id: W0062, lemma: спавати, translations: [a dormi], category: verbe, available_from_rule: R03, forms: {inf: спавати, pres.3sg: спава}}
+- {id: W0063, lemma: радити, translations: [a lucra, a munci], category: verbe, available_from_rule: R03, forms: {inf: радити, pres.3sg: ради}}
+- {id: W0064, lemma: Србија, translations: [Serbia], category: nom, gender: f, available_from_rule: R03, forms: {sg.nom: Србија}}
+# R04
+- {id: W0065, lemma: где, translations: [unde], category: adverbe, available_from_rule: R04, forms: {}}
+- {id: W0066, lemma: здраво, translations: [salut, bună], category: interjection, available_from_rule: R04, forms: {}}
+- {id: W0067, lemma: град, translations: [oraș], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: град}}
+- {id: W0068, lemma: Београд, translations: [Belgrad], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: Београд}}
+- {id: W0069, lemma: снег, translations: [zăpadă], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: снег}}
+- {id: W0070, lemma: зима, translations: [iarnă], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: зима}}
+- {id: W0071, lemma: година, translations: [an], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: година}}
+- {id: W0072, lemma: друг, translations: [prieten, amic], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: друг}}
+- {id: W0073, lemma: жена, translations: [femeie, soție], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: жена}}
+- {id: W0074, lemma: нога, translations: [picior], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: нога}}
+- {id: W0075, lemma: зуб, translations: [dinte], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: зуб}}
+- {id: W0076, lemma: језик, translations: [limbă], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: језик}}
+- {id: W0077, lemma: живот, translations: [viață], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: живот}}
+- {id: W0078, lemma: ружа, translations: [trandafir], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: ружа}}
+- {id: W0079, lemma: жут, translations: [galben], category: adjectif, available_from_rule: R04, forms: {m.sg: жут, f.sg: жута, n.sg: жуто}}
+- {id: W0080, lemma: кафа, translations: [cafea], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: кафа}}
+- {id: W0081, lemma: музика, translations: [muzică], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: музика}}
+- {id: W0082, lemma: телефон, translations: [telefon], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: телефон}}
+- {id: W0083, lemma: филм, translations: [film], category: nom, gender: m, available_from_rule: R04, forms: {sg.nom: филм}}
+- {id: W0084, lemma: фотографија, translations: [fotografie], category: nom, gender: f, available_from_rule: R04, forms: {sg.nom: фотографија}}
+# R05
+- {id: W0085, lemma: шта, translations: [ce], category: pronom, available_from_rule: R05, forms: {}}
+- {id: W0086, lemma: улица, translations: [stradă], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: улица}}
+- {id: W0087, lemma: центар, translations: [centru], category: nom, gender: m, available_from_rule: R05, forms: {sg.nom: центар}}
+- {id: W0088, lemma: цена, translations: [preț], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: цена}}
+- {id: W0089, lemma: цвет, translations: [floare], category: nom, gender: m, available_from_rule: R05, forms: {sg.nom: цвет}}
+- {id: W0090, lemma: сунце, translations: [soare], category: nom, gender: n, available_from_rule: R05, forms: {sg.nom: сунце}}
+- {id: W0091, lemma: месец, translations: [lună], category: nom, gender: m, available_from_rule: R05, forms: {sg.nom: месец}}
+- {id: W0092, lemma: болница, translations: [spital], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: болница}}
+- {id: W0093, lemma: чај, translations: [ceai], category: nom, gender: m, available_from_rule: R05, forms: {sg.nom: чај}}
+- {id: W0094, lemma: човек, translations: [om, bărbat], category: nom, gender: m, available_from_rule: R05, forms: {sg.nom: човек}}
+- {id: W0095, lemma: чаша, translations: [pahar], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: чаша}}
+- {id: W0096, lemma: чоколада, translations: [ciocolată], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: чоколада}}
+- {id: W0097, lemma: мачка, translations: [pisică], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: мачка}}
+- {id: W0098, lemma: дечак, translations: [băiat], category: nom, gender: m, available_from_rule: R05, forms: {sg.nom: дечак}}
+- {id: W0099, lemma: девојчица, translations: [fetiță], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: девојчица}}
+- {id: W0100, lemma: читати, translations: [a citi], category: verbe, available_from_rule: R05, forms: {inf: читати, pres.3sg: чита}}
+- {id: W0101, lemma: школа, translations: [școală], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: школа}}
+- {id: W0102, lemma: шума, translations: [pădure], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: шума}}
+- {id: W0103, lemma: пошта, translations: [poștă], category: nom, gender: f, available_from_rule: R05, forms: {sg.nom: пошта}}
+# R06
+- {id: W0104, lemma: ћао, translations: [salut, pa], category: interjection, available_from_rule: R06, forms: {}}
+- {id: W0105, lemma: довиђења, translations: [la revedere], category: expression, available_from_rule: R06, forms: {}}
+- {id: W0106, lemma: лаку ноћ, translations: [noapte bună], category: expression, available_from_rule: R06, forms: {}}
+- {id: W0107, lemma: кућа, translations: [casă], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: кућа}}
+- {id: W0108, lemma: ноћ, translations: [noapte], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: ноћ}}
+- {id: W0109, lemma: шећер, translations: [zahăr], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: шећер}}
+- {id: W0110, lemma: воће, translations: [fructe], category: nom, gender: n, available_from_rule: R06, forms: {sg.nom: воће}, notes: "Collectif singulier en serbe : воће је добро."}
+- {id: W0111, lemma: ђак, translations: [elev], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: ђак}}
+- {id: W0112, lemma: рођендан, translations: [zi de naștere], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: рођендан}}
+- {id: W0113, lemma: љубав, translations: [dragoste, iubire], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: љубав}}
+- {id: W0114, lemma: пријатељ, translations: [prieten], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: пријатељ}}
+- {id: W0115, lemma: недеља, translations: [duminică, săptămână], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: недеља}}
+- {id: W0116, lemma: земља, translations: [pământ, țară], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: земља}}
+- {id: W0117, lemma: књига, translations: [carte], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: књига}}
+- {id: W0118, lemma: коњ, translations: [cal], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: коњ}}
+- {id: W0119, lemma: кухиња, translations: [bucătărie], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: кухиња}}
+- {id: W0120, lemma: његов, translations: [lui, al lui], category: adjectif, available_from_rule: R06, forms: {m.sg: његов, f.sg: његова, n.sg: његово}}
+- {id: W0121, lemma: џем, translations: [gem], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: џем}}
+- {id: W0122, lemma: џеп, translations: [buzunar], category: nom, gender: m, available_from_rule: R06, forms: {sg.nom: џеп}}
+- {id: W0123, lemma: пиџама, translations: [pijama], category: nom, gender: f, available_from_rule: R06, forms: {sg.nom: пиџама}}

@@ -1,0 +1,702 @@
+# Exercices de la règle R03.
+- id: E00094
+  rule_id: R03
+  word_ids: [W0046]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: хвала
+  translation: mulțumesc
+  choices: [вода, храна, хвала]
+  accepted_answers: [хвала]
+  explanation: 'Хвала (mulțumesc) are В și Л: „hvala”. Храна are Р și Н.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00095
+  rule_id: R03
+  word_ids: [W0049]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: пиво
+  translation: bere
+  choices: [вино, пас, пиво]
+  accepted_answers: [пиво]
+  explanation: 'П = p: пиво (bere). Вино (vin) începe cu В = v.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00096
+  rule_id: R03
+  word_ids: [W0048]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: вода
+  translation: apă
+  choices: [вино, вода, беба]
+  accepted_answers: [вода]
+  explanation: 'В = v, Д = d: вода (apă).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00097
+  rule_id: R03
+  word_ids: [W0051]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: хлеб
+  translation: pâine
+  choices: [сир, пас, хлеб]
+  accepted_answers: [хлеб]
+  explanation: 'Х = h la început, Б = b la sfârșit: хлеб (pâine).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00098
+  rule_id: R03
+  word_ids: [W0054]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: риба
+  translation: pește
+  choices: [беба, спава, риба]
+  accepted_answers: [риба]
+  explanation: 'Р = r, И = i, Б = b: риба (pește).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00099
+  rule_id: R03
+  word_ids: [W0055]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: брат
+  translation: frate
+  choices: [сат, брат, дан]
+  accepted_answers: [брат]
+  explanation: 'Б = b, Р = r: брат (frate). Сат începe cu С = s.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00100
+  rule_id: R03
+  word_ids: [W0058]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: пас
+  translation: câine
+  choices: [пас, нос, дан]
+  accepted_answers: [пас]
+  explanation: 'П = p, С = s: пас (câine).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00101
+  rule_id: R03
+  word_ids: [W0060]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: мали
+  translation: mic
+  choices: [велики, мали, молим]
+  accepted_answers: [мали]
+  explanation: 'М, А, Л, И: мали (mic). Молим are О și се termină cu М.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00102
+  rule_id: R03
+  word_ids: [W0009, W0058, W0008, W0061]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Мој пас је велики.
+  translation: Câinele meu este mare.
+  choices: [Мој пас је мали., Мој брат ради., Мој пас је велики.]
+  accepted_answers: [Мој пас је велики.]
+  explanation: Велики = mare, мали = mic. Пас = câine.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00103
+  rule_id: R03
+  word_ids: [W0042, W0045, W0044]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Добар дан!
+  translation: Bună ziua!
+  choices: [Добар дан!, 'Не, хвала.', 'Добро је, хвала.']
+  accepted_answers: [Добар дан!]
+  explanation: 'Д = d, Б = b, Р = r: добар дан (bună ziua).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00104
+  rule_id: R03
+  word_ids: [W0057, W0062]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Беба спава.
+  translation: Bebelușul doarme.
+  choices: [Дете спава., Беба спава., Мој брат ради.]
+  accepted_answers: [Беба спава.]
+  explanation: 'Б = b: беба (bebeluș). Дете (copil) începe cu Д.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00105
+  rule_id: R03
+  word_ids: [W0040, W0046]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Да, хвала.
+  translation: Da, mulțumesc.
+  choices: ['Не, хвала.', 'Да, хвала.', 'Да, молим.']
+  accepted_answers: ['Да, хвала.']
+  explanation: Да = da, не = nu. Хвала = mulțumesc, молим = vă rog.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00106
+  rule_id: R03
+  word_ids: [W0047]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: молим
+  translation: vă rog
+  choices: [молим, велики, мали]
+  accepted_answers: [молим]
+  explanation: 'М, О, Л, И, М: молим (vă rog).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00107
+  rule_id: R03
+  word_ids: [W0056]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: дете
+  translation: copil
+  choices: [дете, да, беба]
+  accepted_answers: [дете]
+  explanation: 'Д = d, Т = t: дете (copil).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00108
+  rule_id: R03
+  word_ids: [W0059]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: леп
+  translation: frumos
+  choices: [велики, леп, пас]
+  accepted_answers: [леп]
+  explanation: 'Л = l, П = p: леп (frumos).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00109
+  rule_id: R03
+  word_ids: [W0050]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: вино
+  translation: vin
+  choices: [пиво, вода, вино]
+  accepted_answers: [вино]
+  explanation: 'В = v, Н = n: вино. Ca „vin”, cu un О la sfârșit.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00110
+  rule_id: R03
+  word_ids: [W0053]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: сир
+  translation: brânză
+  choices: [сир, мали, риба]
+  accepted_answers: [сир]
+  explanation: 'С = s, И = i, Р = r: сир (brânză).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00111
+  rule_id: R03
+  word_ids: [W0064]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Србија
+  translation: Serbia
+  choices: [Србија, добар, сестра]
+  accepted_answers: [Србија]
+  explanation: 'Р stă între consoane și ține loc de vocală: Србија = Serbia.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00112
+  rule_id: R03
+  word_ids: [W0051, W0041, W0052, W0047]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Хлеб и млеко, молим.
+  translation: Pâine și lapte, vă rog.
+  choices: ['Вино и пиво, молим.', 'Добро је, хвала.', 'Хлеб и млеко, молим.']
+  accepted_answers: ['Хлеб и млеко, молим.']
+  explanation: Хлеб = pâine, млеко = lapte. И între ele înseamnă „și”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00113
+  rule_id: R03
+  word_ids: [W0009, W0055, W0063]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Мој брат ради.
+  translation: Fratele meu lucrează.
+  choices: [Моја сестра ради., Мој брат ради., Беба спава.]
+  accepted_answers: [Мој брат ради.]
+  explanation: Брат = frate, ради = lucrează. Мој se termină cu „i” scurt.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00114
+  rule_id: R03
+  word_ids: [W0048]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: вода
+  translation: apă
+  accepted_answers: [вода]
+  explanation: Sunetul „d” se scrie Д, sunetul „v” se scrie В.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00115
+  rule_id: R03
+  word_ids: [W0049]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: пиво
+  translation: bere
+  accepted_answers: [пиво]
+  explanation: Sunetul „p” se scrie П, iar „i” întreg se scrie И.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00116
+  rule_id: R03
+  word_ids: [W0057]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: беба
+  translation: bebeluș
+  accepted_answers: [беба]
+  explanation: Sunetul „b” se scrie Б, nu В.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00117
+  rule_id: R03
+  word_ids: [W0052]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: млеко
+  translation: lapte
+  accepted_answers: [млеко]
+  explanation: 'Sunetul „l” se scrie Л: млеко.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00118
+  rule_id: R03
+  word_ids: [W0046]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: хвала
+  translation: mulțumesc
+  accepted_answers: [хвала]
+  explanation: 'Х = h, В = v, Л = l: хвала.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00119
+  rule_id: R03
+  word_ids: [W0059]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: леп
+  translation: frumos
+  accepted_answers: [леп]
+  explanation: '„l” se scrie Л, „p” se scrie П: леп.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00120
+  rule_id: R03
+  word_ids: [W0042, W0045, W0044]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Добар дан!
+  translation: Bună ziua!
+  accepted_answers: [Добар дан!]
+  explanation: 'Două cuvinte: добар și дан. „b” se scrie Б, „r” se scrie Р.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00121
+  rule_id: R03
+  word_ids: [W0042, W0043, W0008, W0046]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Добро је, хвала.
+  translation: E bine, mulțumesc.
+  accepted_answers: ['Добро је, хвала.']
+  explanation: '„ie” se scrie cu două litere, Ј + Е: добро је (e bine).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00122
+  rule_id: R03
+  word_ids: [W0053]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: сир
+  translation: brânză
+  accepted_answers: [brânză, brânza, o brânză]
+  explanation: Сир = brânză. С se citește „s”, Р se citește „r”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00123
+  rule_id: R03
+  word_ids: [W0051, W0041, W0052, W0047]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Хлеб и млеко, молим.
+  translation: Pâine și lapte, vă rog.
+  accepted_answers: ['Pâine și lapte, vă rog.', 'Pâine și lapte, te rog.', 'O pâine și un lapte, vă rog.', 'O pâine și un lapte, te rog.', 'O pâine și lapte, vă rog.', 'O pâine și lapte, te rog.']
+  explanation: Хлеб = pâine, и = și, млеко = lapte, молим = vă rog.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00124
+  rule_id: R03
+  word_ids: [W0042, W0043, W0008, W0046]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Добро је, хвала.
+  translation: E bine, mulțumesc.
+  accepted_answers: ['E bine, mulțumesc.', 'Este bine, mulțumesc.', 'E bine, mersi.', 'Este bine, mersi.', 'Bine, mulțumesc.', 'Bine, mersi.']
+  explanation: Добро је = e bine. Хвала = mulțumesc.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00125
+  rule_id: R03
+  word_ids: [W0009, W0055, W0063]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Мој брат ради.
+  translation: Fratele meu lucrează.
+  accepted_answers: [Fratele meu lucrează., Fratele meu muncește.]
+  explanation: Брат = frate. Ради = lucrează, el sau ea.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00126
+  rule_id: R03
+  word_ids: [W0054, W0008, W0061]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Риба је велика.
+  translation: Peștele este mare.
+  accepted_answers: [Peștele este mare., Peștele e mare., Peștele-i mare.]
+  explanation: 'Риба (pește) este feminin în sârbă: de aceea велика.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00127
+  rule_id: R03
+  word_ids: [W0064, W0008, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Србија је лепа.
+  translation: Serbia este frumoasă.
+  accepted_answers: [Serbia este frumoasă., Serbia e frumoasă., Serbia-i frumoasă.]
+  explanation: Србија = Serbia. Este feminin, deci лепа.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00128
+  rule_id: R03
+  word_ids: [W0056, W0062]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Дете спава.
+  translation: Copilul doarme.
+  accepted_answers: [Copilul doarme., Un copil doarme.]
+  explanation: Дете = copil. Спава = doarme, el sau ea.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00129
+  rule_id: R03
+  word_ids: [W0050, W0041, W0049, W0047]
+  type: phrase_a_trou
+  instruction: Completează cu litere chirilice.
+  target: Вино и пиво, молим.
+  translation: Vin și bere, vă rog.
+  prompt: Вино и ___, молим.
+  accepted_answers: [пиво]
+  explanation: 'Bere = пиво: „p” se scrie П, „i” se scrie И.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00130
+  rule_id: R03
+  word_ids: [W0050, W0008, W0042, W0043]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Вино је добро.
+  translation: Vinul este bun.
+  prompt: Вино је ___.
+  choices: [добра, добар, добро]
+  accepted_answers: [добро]
+  explanation: Вино se termină în -о și este neutru, deci добро.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00131
+  rule_id: R03
+  word_ids: [W0009, W0058, W0008, W0060]
+  type: choix_multiple
+  instruction: Alege forma corectă.
+  target: Мој пас је мали.
+  translation: Câinele meu este mic.
+  prompt: Мој пас је ___.
+  choices: [мали, мала, мало]
+  accepted_answers: [мали]
+  explanation: Пас este masculin, deci мали.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00132
+  rule_id: R03
+  word_ids: [W0009, W0028, W0063]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Sora mea lucrează”.
+  target: Моја сестра ради.
+  translation: Sora mea lucrează.
+  tokens: [Моја, сестра, ради]
+  accepted_answers: [Моја сестра ради., Ради моја сестра.]
+  explanation: De obicei, моја сестра (sora mea) stă la început, apoi verbul ради (lucrează).
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00133
+  rule_id: R03
+  word_ids: [W0046]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: хвала
+  translation: mulțumesc
+  accepted_answers: [хвала]
+  explanation: 'Mulțumesc = хвала: Х = h, В = v, Л = l.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00134
+  rule_id: R03
+  word_ids: [W0057, W0062]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Беба спава.
+  translation: Bebelușul doarme.
+  accepted_answers: [Беба спава.]
+  explanation: Bebeluș = беба, doarme = спава. Fără articol.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00135
+  rule_id: R03
+  word_ids: [W0042, W0045, W0044]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Добар дан!
+  translation: Bună ziua!
+  accepted_answers: [Bună ziua!]
+  explanation: 'Добар = bun, дан = zi (masculin în sârbă). Împreună: bună ziua.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00136
+  rule_id: R03
+  word_ids: [W0048, W0008, W0042]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Вода је добра.
+  translation: Apa este bună.
+  accepted_answers: [Apa este bună., Apa e bună., Apa-i bună.]
+  explanation: Вода = apă. Este feminin, deci добра.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00137
+  rule_id: R03
+  word_ids: [W0040, W0046]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Да, хвала.
+  translation: Da, mulțumesc.
+  accepted_answers: ['Da, mulțumesc.', 'Da, mersi.']
+  explanation: Да = da, хвала = mulțumesc.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00138
+  rule_id: R03
+  word_ids: [W0044, W0008, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Дан је леп.
+  translation: Ziua este frumoasă.
+  accepted_answers: [Ziua este frumoasă., Ziua e frumoasă., Ziua-i frumoasă.]
+  explanation: 'Дан (zi) este masculin în sârbă: de aceea леп, nu лепа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

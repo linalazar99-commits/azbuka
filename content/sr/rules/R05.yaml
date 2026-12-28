@@ -1,0 +1,87 @@
+id: R05
+title: "Alfabetul 5: Ц Ч Ш, adică ț, ci și ș"
+level: A1
+order: 5
+prerequisites: [R04]
+review_status: valide
+letters: [Ц, Ч, Ш]
+glossary_terms: [gen, alfabet_latin]
+explanation: |
+  Aici româna te ajută mult: ai deja toate cele trei sunete.
+
+  - **Ц** = **ț**, ca în „țară”: **цена** = preț;
+  - **Ч** = **ci / ce**, ca în „ceai”: **чај** = ceai;
+  - **Ш** = **ș**, ca în „școală”: **школа** = școală.
+
+  **Atenție la scrierea latină:** în alfabetul latin sârbesc, **c** se citește „ț”, **č** se citește „ci”, iar **š** se citește „ș”. Deci **улица** (stradă) se scrie „ulica”, dar se citește „ulița”. Seamănă cu „ulița” noastră, nu?
+
+  O întrebare foarte utilă: **Шта је то?** (Ce este asta?) Întreabă așa despre orice lucru al cărui nume nu îl știi.
+forms_table:
+  caption: Literele noi
+  target_columns: [2]
+  headers: [Litera, Se citește, Cuvânt, Înseamnă]
+  rows:
+    - [Ц ц, "ț, ca în „țară”", цена, preț]
+    - [Ч ч, "ci / ce, ca în „ceai”", чај, ceai]
+    - [Ш ш, "ș, ca în „școală”", школа, școală]
+more_tables:
+  - caption: Cuvinte noi
+    target_columns: [0]
+    headers: [Cuvântul, Alfabetul latin, Înseamnă]
+    rows:
+      - [шта, šta, ce]
+      - [улица, ulica, stradă]
+      - [центар, centar, centru]
+      - [пошта, pošta, poștă]
+      - [болница, bolnica, spital]
+      - [школа, škola, școală]
+      - [цена, cena, preț]
+      - [цвет, cvet, floare]
+      - [шума, šuma, pădure]
+      - [сунце, sunce, soare]
+      - [месец, mesec, lună]
+      - [чај, čaj, ceai]
+      - [чаша, čaša, pahar]
+      - [чоколада, čokolada, ciocolată]
+      - [човек, čovek, "om, bărbat"]
+      - [дечак, dečak, băiat]
+      - [девојчица, devojčica, fetiță]
+      - [мачка, mačka, pisică]
+      - [чита, čita, "citește (el, ea)"]
+exceptions:
+  - "**Месец** înseamnă „lună” în ambele sensuri: luna de pe cer și luna din calendar."
+  - "**Ч** este un singur sunet, fără „i” după el: **чаша** se citește „ceașa”, nu „ci-a-șa”."
+typical_errors:
+  - wrong: цај
+    right: чај
+    why: "Ц este „ț”, Ч este „ci / ce”. Ceaiul începe cu Ч."
+  - wrong: скола
+    right: школа
+    why: "Se aude „ș”, ca în „școală”, deci se scrie ш."
+  - wrong: Мачка је мали.
+    right: Мачка је мала.
+    why: "Мачка este feminin, deci мала, cu -а."
+examples:
+  - target: Шта је то?
+    translation: Ce este asta?
+  - target: Где је пошта?
+    translation: Unde este poșta?
+  - target: Дечак чита.
+    translation: Băiatul citește.
+  - target: Мачка је мала.
+    translation: Pisica este mică.
+  - target: Чај је добар.
+    translation: Ceaiul este bun.
+pronunciation:
+  - grapheme: Ц ц
+    simple: "ca „ț” din „țară”"
+    ipa: t͡s
+    example: цена
+  - grapheme: Ч ч
+    simple: "ca „ci” din „ciorbă”, puțin mai tare"
+    ipa: t͡ʃ
+    example: човек
+  - grapheme: Ш ш
+    simple: "ca „ș” din „școală”, puțin mai tare"
+    ipa: ʃ
+    example: шума

@@ -1,0 +1,88 @@
+id: R04
+title: "Alfabetul 4: Г Ж З Ф, prin oraș"
+level: A1
+order: 4
+prerequisites: [R03]
+review_status: valide
+letters: [Г, Ж, З, Ф]
+glossary_terms: [gen, neutru]
+explanation: |
+  Patru litere noi, patru sunete pe care le ai deja în română:
+
+  - **Г** = **g** tare, ca în „gară”: **град** = oraș;
+  - **Ж** = **j**, ca în „joc”. Arată ca un gândăcel: **жена** = femeie;
+  - **З** = **z**. Arată ca cifra 3: **зима** = iarnă;
+  - **Ф** = **f**: **кафа** = cafea.
+
+  **Atenție la „j”:** sunetul din „joc” se scrie **Ж**. Litera **Ј** este „i” scurt. De aceea **жена** se citește „jena”, iar **ја** se citește „ia”. În scrierea latină, sunetul din „joc” este **ž**, cu un semn deasupra: „žena”.
+
+  Acum poți citi și numele capitalei: **Београд** (Belgrad). Și poți întreba unde este ceva: **Где је…?** (Unde este…?)
+forms_table:
+  caption: Literele noi
+  target_columns: [2]
+  headers: [Litera, Se citește, Cuvânt, Înseamnă]
+  rows:
+    - [Г г, "g, ca în „gară”", град, oraș]
+    - [Ж ж, "j, ca în „joc”", жена, femeie]
+    - [З з, z, зима, iarnă]
+    - [Ф ф, f, филм, film]
+more_tables:
+  - caption: Cuvinte noi
+    target_columns: [0]
+    headers: [Cuvântul, Alfabetul latin, Înseamnă]
+    rows:
+      - [здраво, zdravo, "salut, bună"]
+      - [где, gde, unde]
+      - [град, grad, oraș]
+      - [Београд, Beograd, Belgrad]
+      - [снег, sneg, zăpadă]
+      - [зима, zima, iarnă]
+      - [година, godina, an]
+      - [друг, drug, "prieten, amic"]
+      - [жена, žena, "femeie, soție"]
+      - [нога, noga, picior]
+      - [зуб, zub, dinte]
+      - [језик, jezik, limbă]
+      - [живот, život, viață]
+      - [ружа, ruža, trandafir]
+      - [жут, žut, galben]
+      - [кафа, kafa, cafea]
+      - [музика, muzika, muzică]
+      - [телефон, telefon, telefon]
+      - [филм, film, film]
+      - [фотографија, fotografija, fotografie]
+exceptions:
+  - "**Г** și **К** rămân tari și înainte de **е** și **и**: **ге** se citește „ghe”, **ки** se citește „chi”."
+  - "**Језик** înseamnă „limbă” în ambele sensuri, ca în română: cea din gură și cea pe care o vorbești."
+  - "**Здраво** se spune prietenilor. Unei persoane necunoscute îi spui **Добар дан**."
+typical_errors:
+  - wrong: јена
+    right: жена
+    why: "Sunetul „j” din „joc” se scrie ж. Litera ј se citește „i” scurt."
+  - wrong: здрабо
+    right: здраво
+    why: "Se aude „v”, deci se scrie в, nu б."
+  - wrong: Кафа је добар.
+    right: Кафа је добра.
+    why: "Кафа este feminin, ca „cafeaua” în română: adjectivul ia -а."
+examples:
+  - target: Здраво! Где је телефон?
+    translation: Salut! Unde este telefonul?
+  - target: Београд је велики.
+    translation: Belgradul este mare.
+  - target: Кафа је добра.
+    translation: Cafeaua este bună.
+  - target: Где је моја жена?
+    translation: Unde este soția mea?
+    note: "**Жена** înseamnă și „femeie”, și „soție”."
+  - target: Филм је добар.
+    translation: Filmul este bun.
+pronunciation:
+  - grapheme: Ж ж
+    simple: "ca „j” din „joc”, puțin mai tare"
+    ipa: ʒ
+    example: жена
+  - grapheme: Г г
+    simple: "ca „g” din „gară”, mereu tare"
+    ipa: ɡ
+    example: година
