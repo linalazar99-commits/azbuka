@@ -62,7 +62,7 @@ Mieux vaut 100 phrases sûres que 1 000 douteuses.
 
 ## Leçons, exercices et correction
 
-Types d'exercice : choix multiple, phrase à trou, mots à remettre dans l'ordre, transformation, traduction langue apprise → langue source (`traduction_cible_source`), traduction langue source → langue apprise au clavier (`traduction_source_cible`). Exercices sonores, pour apprendre une autre écriture : écouter et choisir (`ecoute_choix`), dictée (`dictee`), lire et choisir le son (`lecture_son`) ; sans voix sur l'appareil, la lecture en lettres latines remplace le son.
+Types d'exercice : choix multiple, phrase à trou, mots à remettre dans l'ordre, transformation, traduction langue apprise → langue source (`traduction_cible_source`), traduction langue source → langue apprise au clavier (`traduction_source_cible`). Exercices sonores, pour apprendre une autre écriture : écouter et choisir (`ecoute_choix`), dictée (`dictee`), lire et choisir le son (`lecture_son`) ; si rien ne peut s'entendre, la lecture en lettres latines remplace le son.
 
 - Chaque leçon commence par la fiche de la règle, qui reste consultable pendant les exercices.
 - Dans les fiches, les termes techniques (« enclitique », « neutre »…) sont gardés, avec une **explication simple à portée de main** (glossaire).
@@ -97,7 +97,7 @@ Types d'exercice : choix multiple, phrase à trou, mots à remettre dans l'ordre
 
 ## Hors périmètre (pour l'instant)
 
-Notifications, comptes, synchronisation, classements, publication sur un store, audio enregistré, traduction de l'interface.
+Notifications, comptes, synchronisation, classements, publication sur un store, voix humaine enregistrée, traduction de l'interface.
 Plus tard, en option : sauvegarde automatique vers le serveur de l'utilisateur.
 
 ## Commandes
@@ -107,7 +107,7 @@ Plus tard, en option : sauvegarde automatique vers le serveur de l'utilisateur.
 - Validation du contenu : `python3 pipeline/validate.py` (`--write` pour enregistrer les résultats et les statuts)
 - Ajout d'exercices depuis un brouillon : `python3 pipeline/add_exercises.py brouillon.yaml --lang sr`
 - Retours du relecteur humain : `python3 pipeline/apply_review.py retours.json`
-- Enregistrements : `python3 pipeline/audio.py --list`, puis `--generate --engine <RHVoice-test>` (voix Dragana, CC0)
+- Enregistrements (à refaire dès qu'un texte serbe change, un test le vérifie) : `python3 pipeline/audio.py --list`, puis `--generate --engine <RHVoice-test>` ; installation du moteur dans `docs/architecture.md`
 - Tests de l'appli : `cd app && npm test` et `npm run check`
 
 ## Où en est le cours

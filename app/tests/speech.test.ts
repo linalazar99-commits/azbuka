@@ -191,6 +191,8 @@ describe('enregistrements livrés avec l’appli', () => {
     expect(speak('Мама!', undefined)).toBe('ok');
     expect(FakeAudio.last.src).toContain('audio/a.mp3');
     expect(recordingFor('тата')).toBeNull();
+    recordings.files = { мама: 'data:audio/mpeg;base64,AAAA' };
+    expect(recordingFor('мама')).toBe('data:audio/mpeg;base64,AAAA');
   });
 
   it('si le fichier ne se lit pas, la voix de l’appareil prend le relais', async () => {
@@ -200,6 +202,26 @@ describe('enregistrements livrés avec l’appli', () => {
     const s = synth([voice('ro-RO')]);
     speak('мама', s);
     await vi.waitFor(() => expect(s.speak).toHaveBeenCalled());
+  });
+
+  it('fichier illisible et aucune voix : le dit, et l’exercice montre la lecture', async () => {
+    recordings.files = { мама: 'a.mp3', тата: 'b.mp3' };
+    vi.stubGlobal('Audio', FakeAudio);
+    FakeAudio.last.play.mockImplementation(() => Promise.reject({ name: 'NotSupportedError' }));
+    speak('мама', undefined);
+    await vi.waitFor(() => expect(speechNotice.text).not.toBe(''));
+    expect(canHear('мама')).toBe(false);
+    expect(canHear('тата')).toBe(true);
+  });
+
+  it('lecture automatique refusée par le navigateur : pas une panne, le bouton marche', async () => {
+    recordings.files = { мама: 'a.mp3' };
+    vi.stubGlobal('Audio', FakeAudio);
+    FakeAudio.last.play.mockImplementation(() => Promise.reject({ name: 'NotAllowedError' }));
+    speak('мама', undefined, { auto: true });
+    await vi.advanceTimersByTimeAsync(START_TIMEOUT_MS);
+    expect(speechNotice.text).toBe('');
+    expect(canHear('мама')).toBe(true);
   });
 
   it('sans fichier d’enregistrements, rien ne change', async () => {

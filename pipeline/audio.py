@@ -57,7 +57,7 @@ def texts(content: dict) -> dict[str, str]:
             columns = table.get("target_columns") or []
             found += [str(row[i]) for row in table.get("rows") or [] for i in columns if i < len(row)]
         found += [e["target"] for e in rule.get("examples") or []]
-        found += [e["right"] for e in rule.get("common_errors") or []]
+        found += [e["right"] for e in rule.get("typical_errors") or []]
         found += [p["example"] for p in rule.get("pronunciation") or [] if p.get("example")]
     out: dict[str, str] = {}
     for text in map(clean, found):
@@ -71,16 +71,30 @@ def file_name(key: str) -> str:
 
 
 def record(text: str, dest: Path, engine: str, voice: str) -> None:
-    """Texte → MP3 mono, volume égalisé, silences du début et de la fin raccourcis."""
+    """Texte → MP3 mono, un peu plus fort (petit haut-parleur), silences du début et de la fin raccourcis."""
     wav = dest.with_suffix(".wav")
     try:
         subprocess.run([engine, "-p", voice, "-r", "85", "-o", str(wav)], input=text, text=True, check=True, capture_output=True)
         trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav),
-                        "-af", f"{trim},areverse,{trim},areverse,loudnorm=I=-18:TP=-2", "-ar", "24000", "-ac", "1", "-b:a", "40k", str(dest)],
+                        "-af", f"{trim},areverse,{trim},areverse,volume=5dB,alimiter=limit=0.9:level=disabled", "-ar", "24000", "-ac", "1", "-b:a", "40k", str(dest)],
                        check=True, capture_output=True)
     finally:
         wav.unlink(missing_ok=True)
+    check(text, dest)
+
+
+def check(text: str, sound: Path) -> None:
+    """Contrôle automatique : le son n'est ni muet, ni trop court ou trop long pour ce texte. Il ne juge pas l'accent."""
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(sound), "-af", "volumedetect", "-f", "null", "-"],
+                         capture_output=True, text=True, check=True).stderr
+    hours, minutes, seconds = re.search(r"Duration: (\d+):(\d+):([\d.]+)", out).groups()
+    length = int(hours) * 3600 + int(minutes) * 60 + float(seconds)
+    volume = float(re.search(r"mean_volume: (-?[\d.]+|-inf) dB", out).group(1))
+    syllables = max(1, len(re.findall(r"[аеиоу]", text.lower())))
+    if volume < -30 or not 0.08 * syllables + 0.1 <= length <= 0.6 * syllables + 1.5:
+        sound.unlink()
+        raise ValueError(f"son douteux pour « {text} » : {length:.2f} s, {volume:.0f} dB")
 
 
 def main() -> int:

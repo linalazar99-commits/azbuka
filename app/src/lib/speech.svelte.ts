@@ -4,7 +4,7 @@
  * La langue lue est celle du cours ouvert (course.speech_lang, ex. ro-RO).
  */
 import { course, courseNameLower } from './course.svelte';
-import { recordingFor, recordings } from './recordings.svelte';
+import { forgetRecording, loadRecordings, recordingFor, recordings } from './recordings.svelte';
 import { saveSettings, settings } from './settings.svelte';
 
 export type SpeakResult = 'ok' | 'pas_de_voix' | 'non_disponible';
@@ -95,7 +95,10 @@ export function speak(
     player.play().catch((e: unknown) => {
       // NotAllowedError : lecture automatique refusée ; AbortError : un autre son a pris la place. Le bouton marche.
       const name = (e as { name?: string })?.name;
-      if (name !== 'NotAllowedError' && name !== 'AbortError') speakWithDevice(text, synth, auto);
+      if (name === 'NotAllowedError' || name === 'AbortError') return;
+      // Fichier illisible ou pas encore téléchargé : la voix de l'appareil, sinon la lecture en lettres latines.
+      forgetRecording(cleanForSpeech(text));
+      if (speakWithDevice(text, synth, auto) === 'non_disponible') speechNotice.text = noSoundHelp();
     });
     return 'ok';
   }
@@ -165,6 +168,7 @@ export function retrySound() {
   saveSettings();
   device.mute = false;
   speechNotice.text = '';
+  void loadRecordings(); // si un fichier n'avait pas pu être lu
 }
 
 // Certains navigateurs chargent la liste des voix plus tard.
