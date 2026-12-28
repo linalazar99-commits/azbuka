@@ -1,0 +1,105 @@
+id: R53
+title: 'Cuvinte: orașul, drumul și transportul'
+level: A1
+order: 21
+kind: vocabulaire
+prerequisites: [R12]
+review_status: a_relire
+glossary_terms: [locativ, acuzativ]
+explanation: |
+  Pentru a întreba drumul, începi cu **Извините, где је…?** Răspunsul are de obicei **право** (drept înainte), **лево** (la stânga) și **десно** (la dreapta).
+
+  Pentru mijloacele de transport, sârba folosește **аутобусом**, **возом**, **аутом**, fără „cu”. Este un caz pe care îl înveți la nivelul A2; până atunci ține minte cuvintele întregi. **Пешке** înseamnă „pe jos”.
+forms_table:
+  caption: Locuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [град, oraș]
+  - [село, sat]
+  - [центар, centru]
+  - [улица, stradă]
+  - [трг, piață (în oraș)]
+  - [пијаца, piață (de alimente)]
+  - [продавница, magazin]
+  - [апотека, farmacie]
+  - [болница, spital]
+  - [пошта, poștă]
+  - [банка, bancă]
+  - [школа, școală]
+  - [ресторан, restaurant]
+  - [хотел, hotel]
+  - [парк, parc]
+  - [музеј, muzeu]
+  - [црква, biserică]
+  - [биоскоп, cinematograf]
+more_tables:
+- caption: Transport
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [аутобус, autobuz]
+  - [трамвај, tramvai]
+  - [воз, tren]
+  - [ауто, mașină (m.)]
+  - [такси, taxi]
+  - [бицикл, bicicletă]
+  - [авион, avion]
+  - [станица, stație]
+  - [железничка станица, gară]
+  - [аеродром, aeroport]
+  - [карта, 'bilet, hartă']
+  - [аутобусом, cu autobuzul]
+  - [возом, cu trenul]
+  - [пешке, pe jos]
+- caption: Drumul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [лево, la stânga]
+  - [десно, la dreapta]
+  - [право, drept înainte]
+  - [близу, aproape]
+  - [далеко, departe]
+  - [овде, aici]
+  - [тамо, acolo]
+  - [мост, pod]
+  - [раскрсница, intersecție]
+  - [семафор, semafor]
+  - [адреса, adresă]
+- caption: Pe harta lumii
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [земља, 'țară, pământ']
+  - [река, râu]
+  - [планина, munte]
+  - [море, mare]
+  - [језеро, lac]
+  - [север, nord]
+  - [југ, sud]
+  - [исток, est]
+  - [запад, vest]
+  - [Дунав, Dunărea]
+exceptions:
+- '**Трг** este o piață din oraș, iar **пијаца** este locul unde cumperi legume.'
+- 'Cu **станица** folosești **на**: **на станици**. Cu **пошта** merg amândouă: **у пошти**, **на пошти**.'
+- '**Карта** poate fi un bilet, o hartă sau o carte de joc.'
+typical_errors:
+- wrong: Идем са аутобус.
+  right: Идем аутобусом.
+  why: Cu mijloacele de transport nu pui са.
+- wrong: Ја сам на станицу.
+  right: Ја сам на станици.
+  why: 'Unde ești? Locativ: -а devine -и.'
+examples:
+- target: Извините, где је апотека?
+  translation: Scuzați-mă, unde este farmacia?
+- target: Идите право, па лево.
+  translation: Mergeți drept înainte, apoi la stânga.
+- target: Хотел је близу, пет минута пешке.
+  translation: Hotelul este aproape, la cinci minute pe jos.
+- target: На посао идем аутобусом.
+  translation: La serviciu merg cu autobuzul.
+- target: Живимо у малом граду на Дунаву.
+  translation: Locuim într-un oraș mic de pe malul Dunării.

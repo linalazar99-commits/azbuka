@@ -28,9 +28,9 @@ describe('chargement du contenu', () => {
     expect(() => checkBundle({ format: 'freelingo-content', schema_version: 1, rules: [], words: [], exercises: [] })).toThrow(/ancien format/);
   });
 
-  it('lit encore un bundle de version 2 (la version 3 ajoute seulement des champs facultatifs)', () => {
-    const b = { ...read('sr.json'), schema_version: 2 };
-    expect(checkBundle(b).language).toBe('sr');
+  it('lit encore un bundle plus ancien, sans textes à lire (versions 2 et 3)', () => {
+    const { texts: _, ...b } = read('sr.json');
+    expect(checkBundle({ ...b, schema_version: 2 })).toMatchObject({ language: 'sr', texts: [] });
   });
 
   it('refuse une liste de cours vide', () => {

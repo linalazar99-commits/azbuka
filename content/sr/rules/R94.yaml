@@ -1,0 +1,90 @@
+id: R94
+title: 'Cuvinte: psihic, relații și comportament'
+level: C1
+order: 86
+kind: vocabulaire
+prerequisites: [R39]
+review_status: a_relire
+glossary_terms: [regim]
+explanation: |
+  Aici sunt cuvinte pentru stări complicate, cele care nu încap în „vesel” sau „trist”: **двоумити се** (a sta în cumpănă), **презирати** (a disprețui), **помирити се са судбином** (a se împăca cu soarta).
+
+  Atenție la cazul cerut: **завидети** + dativ, **презирати** + acuzativ, **одрицати се** + genitiv, **дивити се** + dativ.
+forms_table:
+  caption: Trăsături
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [самопоуздање, încredere în sine]
+  - [достојанство, demnitate]
+  - [истрајност, perseverență (f.)]
+  - [осетљивост, sensibilitate (f.)]
+  - ['подмукао, подмукла', 'perfid, perfidă']
+  - ['охол, охола', 'arogant, arogantă']
+  - ['сујетан, сујетна', 'vanitos, vanitoasă']
+  - ['помирљив, помирљива', 'împăciuitor, împăciuitoare']
+  - ['непредвидив, непредвидива', 'imprevizibil, imprevizibilă']
+  - ['проницљив, проницљива', perspicace]
+more_tables:
+- caption: Stări
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [неизвесност, incertitudine (f.)]
+  - [стрепња, 'neliniște, teamă']
+  - [равнодушност, indiferență (f.)]
+  - [понос, mândrie]
+  - [стид, rușine]
+  - [кајање, remușcare]
+  - [огорчење, amărăciune]
+  - [усхићење, 'entuziasm, exaltare']
+  - [малодушност, descurajare (f.)]
+  - [олакшање, ușurare]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['двоумити се, двоумим се', a sta în cumpănă]
+  - ['завидети, завидим', a invidia]
+  - ['дивити се, дивим се', a admira]
+  - ['презирати, презирем', a disprețui]
+  - ['кајати се, кајем се', a se căi]
+  - ['одрицати се, одричем се', a renunța la]
+  - ['наметати се, намећем се', 'a se impune, a se băga']
+  - ['устручавати се, устручавам се', a se sfii]
+  - ['измирити се, измирим се', a se împăca]
+  - ['попустити, попустим', a ceda]
+- caption: Relații
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [присност, 'apropiere, intimitate (f.)']
+  - [блискост, apropiere (f.)]
+  - [отуђеност, înstrăinare (f.)]
+  - [ослонац, sprijin]
+  - ['узајаман, узајамна', 'reciproc, reciprocă']
+  - ['поверљив, поверљива', 'confidențial, confidențială']
+  - [издаја, trădare]
+  - [жртвовање, sacrificiu]
+  - [подстицај, 'încurajare, stimulent']
+exceptions:
+- '**Завидети** cere dativul persoanei și **на** + locativ: **Завидим ти на стрпљењу.** (Îți invidiez răbdarea.)'
+- '**Дивити се** cere dativul: **Дивим се твојој храбрости.**'
+typical_errors:
+- wrong: Завидим те.
+  right: Завидим ти.
+  why: Завидети cere dativul.
+- wrong: Дивим се твоју храброст.
+  right: Дивим се твојој храбрости.
+  why: Дивити се cere dativul.
+examples:
+- target: Двоумила се између останка и одласка.
+  translation: Stătea în cumpănă între a rămâne și a pleca.
+- target: Не устручавајте се да питате.
+  translation: Nu vă sfiiți să întrebați.
+- target: Завидим ти на самопоуздању.
+  translation: Îți invidiez încrederea în tine.
+- target: Одрекао се свега ради породице.
+  translation: A renunțat la tot de dragul familiei.
+- target: Њихово поштовање је узајамно.
+  translation: Respectul lor este reciproc.

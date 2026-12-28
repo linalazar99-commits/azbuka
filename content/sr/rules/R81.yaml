@@ -1,0 +1,60 @@
+id: R81
+title: 'Scop și contrast: да, како би, иако, без обзира на'
+level: B2
+order: 67
+kind: grammaire
+prerequisites: [R31]
+review_status: a_relire
+glossary_terms: [conditional, conector]
+explanation: |
+  **Scopul** se spune în mai multe feluri, de la simplu la îngrijit:
+
+  - **да** + prezent: **Дошла сам да помогнем.** (Am venit să ajut.);
+  - **како би** sau **да би** + participiu: **Штеди како би купио кућу.** (Economisește ca să cumpere o casă.);
+  - **ради** + genitiv: **Дошли су ради разговора.** (Au venit pentru discuții.)
+
+  **Contrastul** se spune cu **иако** sau **мада** (deși), cu **упркос** + dativ (în ciuda) și cu **без обзира на** + acuzativ (indiferent de).
+
+  **Би** se schimbă după persoană: **како бих**, **како би**, **како бисмо**, **како бисте**.
+forms_table:
+  caption: Scopul
+  target_columns: [0, 2]
+  headers: [Cuvântul, Înseamnă, Exemplu]
+  rows:
+  - [да, să, Зовем да те питам нешто.]
+  - [како би, ca să, Учим српски како бих разумела свекрву.]
+  - [да би, ca să, 'Да би успео, мораш да вежбаш.']
+  - [ради, 'pentru, în scopul', Путује ради посла.]
+  - [у циљу, cu scopul (oficial), Мере су донете у циљу заштите грађана.]
+more_tables:
+- caption: Contrastul
+  target_columns: [0, 2]
+  headers: [Cuvântul, Înseamnă, Exemplu]
+  rows:
+  - [иако, deși, 'Иако је познат, живи скромно.']
+  - [мада, 'deși, cu toate că', 'Пристао је, мада није био сигуран.']
+  - [упркос, în ciuda, 'Упркос киши, концерт је одржан.']
+  - [без обзира на, indiferent de, Идемо без обзира на време.]
+  - [ма колико, oricât (de), 'Ма колико се трудио, не успева.']
+  - [а камоли, darămite, 'Нема времена за ручак, а камоли за одмор.']
+exceptions:
+- '**Упркос** cere dativul, iar **без обзира на** acuzativul.'
+- '**Да би** arată scopul, dar **кад би** arată o condiție: **Кад би вежбао, успео би.**'
+typical_errors:
+- wrong: Упркос кишу смо изашли.
+  right: Упркос киши смо изашли.
+  why: Упркос cere dativul.
+- wrong: Учим како би положила испит. (vorbesc despre mine)
+  right: Учим како бих положила испит.
+  why: La „eu”, forma este бих.
+examples:
+- target: Устали смо рано како бисмо избегли гужву.
+  translation: Ne-am trezit devreme ca să evităm aglomerația.
+- target: Иако сам га упозорила, није ме послушао.
+  translation: Deși l-am avertizat, nu m-a ascultat.
+- target: Дошао је ради потписивања уговора.
+  translation: A venit pentru semnarea contractului.
+- target: Помоћи ћу ти без обзира на све.
+  translation: Te voi ajuta orice ar fi.
+- target: Не зна ни да скува јаје, а камоли сарму.
+  translation: Nu știe să fiarbă nici măcar un ou, darămite sarmale.

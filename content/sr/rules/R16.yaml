@@ -1,9 +1,9 @@
 id: R16
 title: 'Dativul: помажем мами, свиђа ми се'
 level: A2
-order: 16
+order: 27
 prerequisites: [R12]
-review_status: a_relire
+review_status: valide
 glossary_terms: [caz, dativ, enclitic]
 explanation: |
   **Dativul** răspunde la **коме?** (cui?). La singular are aceleași forme ca locativul: **брат** → **брату**, **сестра** → **сестри**.

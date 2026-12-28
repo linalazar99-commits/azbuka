@@ -1,0 +1,93 @@
+id: R95
+title: 'Cuvinte: istorie, identitate și memorie'
+level: C1
+order: 83
+kind: vocabulaire
+prerequisites: [R38]
+review_status: a_relire
+glossary_terms: [aorist]
+explanation: |
+  Textele istorice folosesc des **prezentul istoric** (**Турци освајају град 1521. године**), iar cele literare, **aoristul**. Cuvintele de aici te ajută cu manuale, muzee și reportaje.
+
+  **Сећање** este o amintire, iar **памћење** este memoria, capacitatea de a ține minte. Pentru memoria unui popor se folosesc amândouă.
+forms_table:
+  caption: Epoci și state
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [раздобље, 'perioadă, epocă']
+  - ['владар, владарка', 'suveran, suverană']
+  - [владавина, 'domnie, guvernare']
+  - [краљевина, regat]
+  - [царевина, imperiu]
+  - [кнез, 'cneaz, principe']
+  - [племство, nobilime]
+  - [сељаштво, țărănime]
+  - [освајање, cucerire]
+  - [опсада, asediu]
+  - [надгробни споменик, piatră funerară]
+more_tables:
+- caption: Războaie și schimbări
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [рат, război]
+  - [битка, bătălie]
+  - [устанак, răscoală]
+  - [побуна, revoltă]
+  - [примирје, armistițiu]
+  - [пад, cădere]
+  - [ослобођење, eliberare]
+  - [прогон, 'persecuție, exil']
+  - [разарање, distrugere]
+  - [обнова, reconstrucție]
+  - [прекретница, moment de cotitură]
+- caption: Identitate
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [порекло, origine]
+  - [завичај, loc natal]
+  - [наслеђе, moștenire]
+  - [припадност, apartenență (f.)]
+  - [матерњи језик, limbă maternă]
+  - [вера, credință]
+  - [писменост, 'știință de carte, scriere (f.)']
+  - [досељавање, 'imigrare, așezare într-un loc nou']
+  - [мањина, minoritate]
+  - [суживот, conviețuire]
+  - [заборав, uitare]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['владати, владам', 'a domni, a stăpâni']
+  - ['освојити, освојим', a cuceri]
+  - ['подићи устанак, подигнем устанак', a porni o răscoală]
+  - ['сачувати, сачувам', a păstra]
+  - ['памтити, памтим', a ține minte]
+  - ['присећати се, присећам се', a-și aminti]
+  - ['потицати, потичем', a proveni]
+  - ['пасти у заборав, паднем у заборав', a cădea în uitare]
+  - ['сведочити, сведочим', a depune mărturie]
+exceptions:
+- '**Владати** cere instrumentalul: **владати земљом**. Tot așa **владати језиком** înseamnă „a stăpâni o limbă”.'
+- '**Потицати** cere **из** + genitiv: **Потиче из Баната.**'
+typical_errors:
+- wrong: Он влада српски.
+  right: Он влада српским.
+  why: Владати cere instrumentalul.
+- wrong: Присећам детињство.
+  right: Присећам се детињства.
+  why: Присећати се cere genitivul și are се.
+examples:
+- target: Град је освојен после дуге опсаде.
+  translation: Orașul a fost cucerit după un asediu lung.
+- target: Њена породица потиче из Баната.
+  translation: Familia ei provine din Banat.
+- target: Тај догађај је био прекретница.
+  translation: Acel eveniment a fost un moment de cotitură.
+- target: Стари занати полако падају у заборав.
+  translation: Vechile meșteșuguri cad încet în uitare.
+- target: У бакиним сећањима рат је увек био близу.
+  translation: În amintirile bunicii, războiul era mereu aproape.

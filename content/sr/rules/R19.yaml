@@ -1,9 +1,9 @@
 id: R19
 title: 'Vreau, pot, trebuie: хоћу да, могу да, треба да'
 level: A2
-order: 19
+order: 34
 prerequisites: [R09]
-review_status: a_relire
+review_status: valide
 glossary_terms: [persoana, infinitiv]
 explanation: |
   Vestea bună: sârba spune **хоћу да идем** exact ca româna, „vreau **să** merg”. După **да**, verbul stă la prezent, la persoana potrivită: **Хоћу да идем.** (Vreau să merg.) **Хоћу да идеш.** (Vreau să mergi.)

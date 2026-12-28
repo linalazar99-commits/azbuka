@@ -1,0 +1,92 @@
+id: R77
+title: 'Cuvinte: sănătate și stil de viață'
+level: B1
+order: 62
+kind: vocabulaire
+prerequisites: [R30]
+review_status: a_relire
+glossary_terms: [reflexiv]
+explanation: |
+  Multe verbe despre grija față de tine au **се**: **хранити се** (a se hrăni), **одмарати се** (a se odihni), **опустити се** (a se relaxa), **бавити се спортом** (a face sport).
+
+  Obiceiurile se spun cu imperfectivul: **Вежбам три пута недељно.** O schimbare încheiată se spune cu perfectivul: **Престао сам да пушим.** (M-am lăsat de fumat.)
+forms_table:
+  caption: Obiceiuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [навика, obicei]
+  - ['вежбати, вежбам', a face exerciții]
+  - ['бавити се, бавим се', a se ocupa cu]
+  - ['хранити се, храним се', a se hrăni]
+  - ['мршавити, мршавим', a slăbi]
+  - ['гојити се, гојим се', a se îngrășa]
+  - ['престати, престанем', a înceta]
+  - ['пушити, пушим', a fuma]
+  - ['опустити се, опустим се', a se relaxa]
+  - ['наспавати се, наспавам се', a dormi destul]
+more_tables:
+- caption: Corp și minte
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [здравље, sănătate]
+  - [снага, 'putere, forță']
+  - [умор, oboseală]
+  - [несаница, insomnie]
+  - [стрес, stres]
+  - [притисак, 'tensiune, presiune']
+  - [тежина, greutate]
+  - [кондиција, condiție fizică]
+  - [равнотежа, echilibru]
+  - [расположење, dispoziție]
+  - [мир, 'liniște, pace']
+  - [заразна болест, boală contagioasă]
+- caption: Hrană sănătoasă
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [здрава исхрана, alimentație sănătoasă]
+  - [оброк, masă]
+  - [житарице, cereale]
+  - [махунарке, leguminoase]
+  - [масноћа, grăsime]
+  - [витамин, vitamină]
+  - [количина, cantitate]
+  - ['прескочити, прескочим', a sări peste]
+  - [посни оброк, masă de post]
+  - ['мрсан, мрсна', 'gras, de dulce']
+- caption: Prevenire
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [превентивни преглед, control preventiv]
+  - [вакцина, vaccin]
+  - [здравствено осигурање, asigurare de sănătate]
+  - [операција, operație]
+  - [опоравак, recuperare]
+  - ['опорављати се, опорављам се', a se reface]
+  - [ризик, risc]
+  - ['навикнути се, навикнем се', a se obișnui]
+  - ['избегавати, избегавам', a evita]
+exceptions:
+- '**Бавити се** cere instrumentalul: **бавим се јогом**, **бавим се спортом**.'
+- 'După **престати** vine de obicei **да** + prezent: **престала сам да пушим**.'
+typical_errors:
+- wrong: Бавим се спорт.
+  right: Бавим се спортом.
+  why: Бавити се cere instrumentalul.
+- wrong: Навикла сам се на стресу.
+  right: Навикла сам се на стрес.
+  why: 'Aici după на vine acuzativul. Se spune și fără се: навикла сам на стрес.'
+examples:
+- target: Откад трчим, боље спавам.
+  translation: De când alerg, dorm mai bine.
+- target: Престала сам да пијем газиране сокове.
+  translation: Am încetat să beau sucuri acidulate.
+- target: Трудим се да не прескачем доручак.
+  translation: Mă străduiesc să nu sar peste micul dejun.
+- target: После операције се брзо опоравио.
+  translation: După operație s-a refăcut repede.
+- target: Избегавам кафу после пет сати.
+  translation: Evit cafeaua după ora cinci.

@@ -1,0 +1,144 @@
+id: T18
+level: B2
+order: 18
+title: Комшиница са трећег спрата
+title_translation: Vecina de la etajul trei
+rules: [R33, R88]
+paragraphs:
+- - target: 'Седам година сам живела изнад госпође Вере, а знала сам о њој само две ствари: да свира клавир и да не подноси моје штикле.'
+    translation: 'Am locuit șapte ani deasupra doamnei Vera și știam despre ea doar două lucruri: că știe să cânte la pian și că nu îmi suportă tocurile.'
+  - target: Сваки пут кад сам се касно вратила, сутрадан ме је на вратима чекала цедуља.
+    translation: De fiecare dată când mă întorceam târziu, a doua zi mă aștepta pe ușă un bilețel.
+  - target: „Поштована комшинице, у овој згради живе и људи који спавају.”
+    translation: „Stimată vecină, în această clădire locuiesc și oameni care dorm.”
+  - target: Рукопис је био леп, школски, без иједне грешке.
+    translation: Scrisul era frumos, ca la școală, fără nicio greșeală.
+- - target: Једне зиме цедуље су престале да стижу.
+    translation: Într-o iarnă, bilețelele au încetat să mai vină.
+  - target: У почетку сам осетила олакшање, а после недељу дана нелагодност.
+    translation: La început am simțit ușurare, iar după o săptămână, o stare de disconfort.
+  - target: Клавир се више није чуо.
+    translation: Pianul nu se mai auzea.
+  - target: Сишла сам спрат ниже и стајала пред њеним вратима као дете које је разбило прозор.
+    translation: Am coborât un etaj și am stat în fața ușii ei ca un copil care a spart un geam.
+- - target: Отворила ми је у кућном огртачу, с руком у гипсу.
+    translation: Mi-a deschis în halat, cu mâna în ghips.
+  - target: „Закаснили сте”, рекла је, „скувала сам кафу још пре три дана.”
+    translation: „Ați întârziat”, a spus, „am făcut cafeaua încă de acum trei zile.”
+  - target: Нисам знала да ли се шали.
+    translation: Nu știam dacă glumește.
+  - target: У соби је мирисало на лаванду и старе књиге.
+    translation: În cameră mirosea a lavandă și a cărți vechi.
+  - target: На клавиру је, уредно сложен, стајао свежањ празних папирића.
+    translation: Pe pian stătea, așezat cu grijă, un teanc de hârtiuțe goale.
+  - target: „Видите”, рекла је, „сломила сам десну руку, па немам чиме да се жалим.”
+    translation: „Vedeți”, a spus, „mi-am rupt mâna dreaptă, așa că nu am cu ce să mă plâng.”
+- - target: Од тада сам јој сваке вечери носила хлеб и новине, а она ми је левом руком свирала половину Шопена.
+    translation: De atunci îi duceam în fiecare seară pâine și ziare, iar ea îmi cânta, cu mâna stângă, jumătate din Chopin.
+  - target: „Другу половину замислите”, говорила је.
+    translation: „Cealaltă jumătate imaginați-v-o”, spunea ea.
+  - target: Научила сам да ходам у чарапама, а она да куца у плафон кад јој је досадно.
+    translation: Eu am învățat să umblu în șosete, iar ea să bată în tavan când se plictisește.
+- - target: У пролеће су јој скинули гипс.
+    translation: În primăvară i-au scos ghipsul.
+  - target: Сутрадан ме је на вратима чекала цедуља, исписана оним истим школским рукописом.
+    translation: A doua zi mă aștepta pe ușă un bilețel scris cu aceeași caligrafie frumoasă, de școală.
+  - target: „Поштована комшинице, синоћ сте дошли у пола дванаест. Чула сам вас и обрадовала се.”
+    translation: „Stimată vecină, aseară ați venit la unsprezece și jumătate. V-am auzit și m-am bucurat.”
+words:
+- form: изнад
+  lemma: изнад
+  translation: deasupra
+- form: свира
+  lemma: свирати
+  translation: a cânta (la un instrument)
+- form: клавир
+  lemma: клавир
+  translation: pian
+- form: подноси
+  lemma: подносити
+  translation: a suporta
+- form: штикле
+  lemma: штикла
+  translation: toc (înalt)
+- form: сутрадан
+  lemma: сутрадан
+  translation: a doua zi
+- form: цедуља
+  lemma: цедуља
+  translation: bilețel
+- form: комшинице
+  lemma: комшиница
+  translation: vecină
+- form: рукопис
+  lemma: рукопис
+  translation: scris de mână
+- form: олакшање
+  lemma: олакшање
+  translation: ușurare
+- form: нелагодност
+  lemma: нелагодност
+  translation: disconfort, stinghereală
+- form: сишла
+  lemma: сићи
+  translation: a coborî
+- form: разбило
+  lemma: разбити
+  translation: a sparge
+- form: огртачу
+  lemma: огртач
+  translation: halat, pelerină
+- form: гипсу
+  lemma: гипс
+  translation: ghips
+- form: шали
+  lemma: шалити се
+  translation: a glumi
+- form: мирисало
+  lemma: мирисати
+  translation: a mirosi
+- form: уредно
+  lemma: уредно
+  translation: ordonat, îngrijit
+- form: свежањ
+  lemma: свежањ
+  translation: teanc, legătură
+- form: сломила
+  lemma: сломити
+  translation: a rupe, a frânge
+- form: жалим
+  lemma: жалити се
+  translation: a se plânge
+- form: замислите
+  lemma: замислити
+  translation: a-și imagina
+- form: куца
+  lemma: куцати
+  translation: a bate, a ciocăni
+- form: плафон
+  lemma: плафон
+  translation: tavan
+- form: скинули
+  lemma: скинути
+  translation: a scoate, a da jos
+- form: обрадовала
+  lemma: обрадовати се
+  translation: a se bucura
+questions:
+- question: Зашто су цедуље престале да стижу?
+  choices: [Комшиница се одселила., Ауторка је купила нове ципеле., Комшиница је сломила руку.]
+  answer: Комшиница је сломила руку.
+  explanation: „Сломила сам десну руку, па немам чиме да се жалим.” (Își rupsese mâna.)
+- question: Зашто је госпођа Вера свирала само половину?
+  choices: [Свирала је само левом руком., Није знала да свира., Клавир је био покварен.]
+  answer: Свирала је само левом руком.
+  explanation: Левом руком је свирала половину Шопена. (Cânta doar cu stânga.)
+- question: По чему се последња цедуља разликује од првих?
+  choices: ['Више није прекор, него знак пријатељства.', У њој госпођа Вера тражи тишину., Написана је другим рукописом.]
+  answer: Више није прекор, него знак пријатељства.
+  explanation: „Чула сам вас и обрадовала се.” (Bilețelul nu mai este un reproș.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

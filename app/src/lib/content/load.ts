@@ -1,8 +1,8 @@
 import type { ContentBundle, CoursesIndex } from './types';
 
 /** Version du format de bundle que cette appli sait lire. */
-export const SUPPORTED_BUNDLE_VERSION = 3;
-/** Version la plus ancienne encore lisible : la version 3 n'a fait qu'ajouter des champs facultatifs à la 2. */
+export const SUPPORTED_BUNDLE_VERSION = 4;
+/** Version la plus ancienne encore lisible : les versions 3 et 4 n'ont fait qu'ajouter des champs à la 2. */
 export const OLDEST_BUNDLE_VERSION = 2;
 
 export class ContentError extends Error {}
@@ -19,7 +19,7 @@ export function checkBundle(data: unknown): ContentBundle {
   if (!Array.isArray(b.rules) || !Array.isArray(b.exercises) || !Array.isArray(b.words)) {
     throw new ContentError('Fichier de contenu incomplet.');
   }
-  return { glossary: [], ...b } as ContentBundle;
+  return { glossary: [], texts: [], ...b } as ContentBundle;
 }
 
 export function checkIndex(data: unknown): CoursesIndex {

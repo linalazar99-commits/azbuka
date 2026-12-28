@@ -1,0 +1,67 @@
+id: R90
+title: 'Cuvinte care merg împreună: донети одлуку, водити рачуна'
+level: C1
+order: 85
+kind: vocabulaire
+prerequisites: [R39]
+review_status: a_relire
+glossary_terms: [regim, idiom]
+explanation: |
+  La nivelul C1 nu mai cauți cuvinte izolate, ci **perechi**. În română „iei” o hotărâre; în sârbă o „aduci”: **донети одлуку**. „Faci” o greșeală: **направити грешку** sau, mai îngrijit, **починити грешку**.
+
+  Aceste perechi nu se traduc cuvânt cu cuvânt. Învață-le întregi, cu verbul și cu cazul lor.
+forms_table:
+  caption: Verb și substantiv
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['донети одлуку, донесем', a lua o hotărâre]
+  - [водити рачуна о нечему, a avea grijă de ceva]
+  - [имати у виду, a avea în vedere]
+  - ['доћи до закључка, дођем', a ajunge la concluzia]
+  - ['довести у питање, доведем', a pune la îndoială]
+  - ['узети у обзир, узмем', a lua în considerare]
+  - [поставити питање, a pune o întrebare]
+  - [ступити на снагу, a intra în vigoare]
+  - [пружити помоћ, a acorda ajutor]
+  - [изразити жаљење, a-și exprima regretul]
+  - ['преузети одговорност, преузмем', a-și asuma răspunderea]
+  - ['скренути пажњу на нешто, скренем', a atrage atenția asupra a ceva]
+  - [одржати говор, a ține un discurs]
+  - [задобити поверење, a câștiga încrederea]
+more_tables:
+- caption: Adjectiv sau adverb și cuvântul lui
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [густа магла, ceață deasă]
+  - [јака киша, ploaie puternică]
+  - [дубок сан, somn adânc]
+  - [тешка болест, boală grea]
+  - [оштра критика, critică aspră]
+  - [широк избор, gamă largă]
+  - [строго забрањено, strict interzis]
+  - [дубоко захвалан, profund recunoscător]
+  - [жестоко се преварити, a se înșela amarnic]
+  - [гробна тишина, liniște de mormânt]
+exceptions:
+- '**Водити рачуна** cere **о** + locativ: **Води рачуна о себи!** (Ai grijă de tine!)'
+- '**Донети** apare și cu **закон**, **меру**, **закључак**; **узети** nu merge cu **одлуку**.'
+typical_errors:
+- wrong: Узела сам одлуку.
+  right: Донела сам одлуку.
+  why: În sârbă hotărârea se „aduce”.
+- wrong: Он прави питање.
+  right: Он поставља питање.
+  why: 'O întrebare se „pune”: поставити питање.'
+examples:
+- target: Пре него што донесеш одлуку, узми у обзир и трошкове.
+  translation: Înainte să iei o hotărâre, ia în considerare și cheltuielile.
+- target: Ново правило ступа на снагу првог јануара.
+  translation: Noua regulă intră în vigoare la întâi ianuarie.
+- target: Дошли смо до закључка да треба почети испочетка.
+  translation: Am ajuns la concluzia că trebuie să o luăm de la capăt.
+- target: Скренула нам је пажњу на опасност.
+  translation: Ne-a atras atenția asupra pericolului.
+- target: Имајте у виду да је рок кратак.
+  translation: Aveți în vedere că termenul este scurt.

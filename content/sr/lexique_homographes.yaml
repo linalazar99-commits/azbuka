@@ -21,3 +21,14 @@
 - {forme: жуто, mot: жут, table: null, raison: "Neutre régulier de жут, absent de la table."}
 - {forme: ради, mot: радити, table: ради, raison: "3e personne du singulier de радити ; la table y voit la préposition ради (pour)."}
 - {forme: чита, mot: читати, table: null, raison: "3e personne du singulier de читати, absente de la table."}
+#
+# Grammaire A1 (R07 à R14)
+- {forme: отворена, mot: отворен, table: отворити, raison: "Adjectif отворен (ouvert), formé sur le participe de отворити."}
+- {forme: кише, mot: киша, table: кихати, raison: "Génitif de киша (la pluie) ; la table y voit кихати (éternuer)."}
+- {forme: воде, mot: вода, table: водити, raison: "Génitif de вода (l'eau) ; la table y voit водити (mener)."}
+- {forme: воли, mot: волети, table: волити, raison: "3e personne de волети ; la table note la variante non standard волити."}
+- {forme: волим, mot: волети, table: волити, raison: "1re personne de волети ; même remarque."}
+- {forme: воле, mot: волети, table: волити, raison: "3e personne du pluriel de волети ; même remarque."}
+- {forme: старе, mot: стар, table: старати, raison: "Féminin pluriel de стар ; la table y voit старати (се), prendre soin."}
+- {forme: марка, mot: марко, table: марка, raison: "Accusatif du prénom Марко ; la table y voit марка (la marque, le timbre)."}
+- {forme: столови, mot: сто, table: стол, raison: "Pluriel de сто ; la table note la variante croate стол."}

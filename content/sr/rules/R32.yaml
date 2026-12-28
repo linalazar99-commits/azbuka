@@ -1,9 +1,9 @@
 id: R32
 title: 'Pasivul: књига је преведена, овде се продаје'
 level: B2
-order: 32
+order: 68
 prerequisites: [R20]
-review_status: a_relire
+review_status: valide
 glossary_terms: [participiu_pasiv, aspect]
 explanation: |
   Sârba are două feluri de pasiv.

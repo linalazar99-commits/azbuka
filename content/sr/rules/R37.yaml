@@ -1,9 +1,9 @@
 id: R37
 title: 'Aoristul: одох, стигосмо, рече'
 level: B2
-order: 37
+order: 81
 prerequisites: [R20]
-review_status: a_relire
+review_status: valide
 glossary_terms: [aorist, perfectiv]
 explanation: |
   **Aoristul** este un trecut scurt, dintr-un singur cuvânt, ca „plecai” din română. Se face mai ales de la verbe **perfective**.

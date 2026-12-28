@@ -1,9 +1,9 @@
 id: R11
 title: 'Pluralul: књиге, градови, деца'
 level: A1
-order: 11
+order: 17
 prerequisites: [R10]
-review_status: a_relire
+review_status: valide
 glossary_terms: [plural, nominativ]
 explanation: |
   Pluralul se formează după gen:

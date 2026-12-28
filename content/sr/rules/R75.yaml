@@ -1,0 +1,92 @@
+id: R75
+title: 'Cuvinte: mediul și natura în pericol'
+level: B1
+order: 51
+kind: vocabulaire
+prerequisites: [R25]
+review_status: a_relire
+glossary_terms: [genitiv, plural]
+explanation: |
+  **Животна средина** este mediul înconjurător. Multe expresii din acest domeniu sunt „substantiv + genitiv”: **загађење ваздуха** (poluarea aerului), **заштита природе** (protecția naturii).
+
+  Pentru sfaturi folosești **требало би да** sau **треба да**: **Требало би да трошимо мање воде.**
+forms_table:
+  caption: Probleme
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [животна средина, mediu înconjurător]
+  - [загађење, poluare]
+  - [отпад, deșeuri]
+  - [смеће, gunoi]
+  - [депонија, groapă de gunoi]
+  - [климатске промене, schimbări climatice]
+  - [суша, secetă]
+  - [пожар, incendiu]
+  - [сеча шума, tăierea pădurilor]
+  - [издувни гасови, gaze de eșapament]
+  - [пластика, plastic]
+  - [отров, otravă]
+more_tables:
+- caption: Soluții
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [рециклажа, reciclare]
+  - [обновљива енергија, energie regenerabilă]
+  - [соларни панел, panou solar]
+  - [ветрењача, 'moară de vânt, turbină eoliană']
+  - [уштеда, economie]
+  - [заштита, protecție]
+  - [национални парк, parc național]
+  - ['садити, садим', a planta]
+  - ['рециклирати, рециклирам', a recicla]
+  - ['штедети, штедим', a economisi]
+  - ['смањити, смањим', a reduce]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['загађивати, загађујем', a polua]
+  - ['уништити, уништим', a distruge]
+  - ['изумрети, изумрем', a dispărea (o specie)]
+  - ['преживети, преживим', a supraviețui]
+  - ['утицати, утичем', a influența]
+  - ['бацати, бацам', a arunca]
+  - ['користити, користим', a folosi]
+  - ['заштитити, заштитим', a proteja]
+- caption: Locuri și specii
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [врста, 'specie, fel']
+  - [станиште, habitat]
+  - [извор, 'izvor, sursă']
+  - [водопад, cascadă]
+  - [пећина, peșteră]
+  - [клисура, defileu]
+  - [ливада, pajiște]
+  - [мочвара, mlaștină]
+  - [гнездо, cuib]
+  - [биљка, plantă]
+exceptions:
+- '**Утицати** cere **на** + acuzativ: **То утиче на здравље.** (Asta influențează sănătatea.)'
+- '**Извор** înseamnă și „izvor”, și „sursă”: **извори енергије** (surse de energie).'
+typical_errors:
+- wrong: загађење ваздух
+  right: загађење ваздуха
+  why: Poluarea „a ce”? Genitiv.
+- wrong: То утиче здравље.
+  right: То утиче на здравље.
+  why: Утицати cere на și acuzativul.
+examples:
+- target: Загађење ваздуха је велики проблем у градовима.
+  translation: Poluarea aerului este o mare problemă în orașe.
+- target: Одвајамо стакло, папир и пластику.
+  translation: Separăm sticla, hârtia și plasticul.
+- target: Овде би требало посадити више дрвећа.
+  translation: Aici ar trebui plantați mai mulți copaci.
+- target: Због суше је вода поскупела.
+  translation: Din cauza secetei, apa s-a scumpit.
+- target: Ђердап је највећи национални парк у Србији.
+  translation: Đerdap este cel mai mare parc național din Serbia.

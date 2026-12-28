@@ -1,9 +1,9 @@
 id: R44
 title: 'Registrele: паре, новац, новчана средства'
 level: C1
-order: 44
+order: 93
 prerequisites: [R32, R35]
-review_status: a_relire
+review_status: valide
 glossary_terms: [registru, vocativ]
 explanation: |
   Același lucru se spune altfel unui prieten, unui necunoscut și într-o cerere oficială. La nivelul C1, a alege registrul potrivit contează la fel de mult ca gramatica.

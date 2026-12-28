@@ -1,0 +1,164 @@
+id: T22
+level: C1
+order: 22
+title: О инату
+title_translation: Despre „inat”
+rules: [R40, R94]
+paragraphs:
+- - target: Постоје речи које се преводе и речи које се објашњавају.
+    translation: Există cuvinte care se traduc și cuvinte care se explică.
+  - target: Инат спада у ове друге.
+    translation: „Inat” face parte dintre acestea din urmă.
+  - target: Речници нуде тврдоглавост, пркос, упорност, али свака од тих речи погађа само једну његову страну.
+    translation: Dicționarele propun încăpățânare, sfidare, perseverență, dar fiecare dintre aceste cuvinte prinde doar o latură a lui.
+  - target: Инат је тврдоглавост која зна да ће је нешто коштати и баш зато не попушта.
+    translation: Inatul este o încăpățânare care știe că o va costa ceva și tocmai de aceea nu cedează.
+- - target: Реч је у српски стигла из турског, а у турски из арапског.
+    translation: Cuvântul a ajuns în sârbă din turcă, iar în turcă din arabă.
+  - target: 'Занимљиво је, међутим, шта су Срби од ње направили: готово похвалу.'
+    translation: 'Interesant este însă ce au făcut sârbii din el: aproape o laudă.'
+  - target: Кад за некога кажу да је нешто урадио из ината, ретко мисле само на грешку.
+    translation: Când spun despre cineva că a făcut ceva din inat, rareori se gândesc doar la o greșeală.
+  - target: У гласу се, поред прекора, чује и мало дивљења.
+    translation: În glas se aude, pe lângă reproș, și puțină admirație.
+- - target: Најпознатија прича о инату зидана је, дословно, од цигала.
+    translation: Cea mai cunoscută poveste despre inat este zidită, la propriu, din cărămizi.
+  - target: У Сарајеву, каже предање, један старац није дозволио да му се кућа сруши ради нове градске већнице.
+    translation: La Sarajevo, spune legenda, un bătrân nu a lăsat să i se dărâme casa pentru noua primărie.
+  - target: Пристао је тек кад су му обећали да ће кућу, циглу по циглу, пренети на другу обалу реке.
+    translation: A acceptat abia când i-au promis că îi vor muta casa, cărămidă cu cărămidă, pe celălalt mal al râului.
+  - target: 'Кућа и данас стоји тамо, претворена у ресторан, и носи име које јој је једино и приличило: Инат кућа.'
+    translation: 'Casa stă și astăzi acolo, transformată în restaurant, și poartă singurul nume care i se potrivea: Inat kuća, „casa inatului”.'
+- - target: Инат има и своју свакодневну, готово смешну страну.
+    translation: Inatul are și o latură cotidiană, aproape comică.
+  - target: Мој комшија двадесет година није прешао праг продавнице преко пута, јер му је покојни газда једном, наводно, закинуо на ваги.
+    translation: De douăzeci de ani, vecinul meu nu a mai trecut pragul magazinului de peste drum, pentru că răposatul patron l-a înșelat odată, chipurile, la cântar.
+  - target: Продавница је у међувремену три пута променила власника, а он и даље, по киши и снегу, носи кесе с другог краја града.
+    translation: Magazinul și-a schimbat între timp proprietarul de trei ori, iar el tot cară, pe ploaie și pe ninsoare, sacoșele din celălalt capăt al orașului.
+  - target: Кад га питају зар му није тешко, одговара да јесте, али да је њима теже.
+    translation: Când este întrebat dacă nu îi este greu, răspunde că ba da, dar că lor le este și mai greu.
+  - target: Коме то „њима”, више не зна ни он.
+    translation: Cui anume „lor”, nu mai știe nici el.
+- - target: Ипак, не треба улепшавати.
+    translation: Totuși, nu trebuie să înfrumusețăm lucrurile.
+  - target: Из ината се нису само чувале куће; из ината се годинама није разговарало с рођеним братом, остајало се у лошем браку, одбијала се пружена рука.
+    translation: Din inat nu s-au păstrat doar case; din inat nu s-a vorbit ani la rând cu propriul frate, s-a rămas într-o căsnicie proastă, s-a refuzat o mână întinsă.
+  - target: Инат има памћење слона, а рачуна као пијан коцкар.
+    translation: Inatul are memorie de elefant, dar socotește ca un cartofor beat.
+  - target: Он не пита шта добијам, него ко ће први трепнути.
+    translation: El nu întreabă ce câștig, ci cine va clipi primul.
+- - target: Разлика између ината и истрајности, чини ми се, лежи у погледу.
+    translation: Diferența dintre inat și perseverență stă, mi se pare, în privire.
+  - target: Истрајан човек гледа у циљ, а инаџија у противника.
+    translation: Omul perseverent se uită la țintă, iar cel plin de inat la adversar.
+  - target: 'Уклоните противника: истрајан човек ће наставити да хода, док ће инаџија збуњено стати насред пута.'
+    translation: 'Îndepărtați adversarul: cel perseverent va merge mai departe, în timp ce omul inatului se va opri nedumerit în mijlocul drumului.'
+- - target: Па ипак, признајем да и сама понекад посегнем за њим.
+    translation: Și totuși, recunosc că uneori recurg și eu la el.
+  - target: Кад ми је наставник рекао да српски „није за одрасле почетнике”, отворила сам свеску и из чистог ината научила свих седам падежа.
+    translation: Când un profesor mi-a spus că sârba „nu este pentru începători adulți”, am deschis caietul și, din pur inat, am învățat toate cele șapte cazuri.
+  - target: Тек негде код петог сам приметила да ми тај наставник више није важан.
+    translation: Abia pe la al cincilea am observat că profesorul acela nu mai conta pentru mine.
+words:
+- form: инат
+  lemma: инат
+  translation: încăpățânare plină de sfidare
+- form: спада
+  lemma: спадати
+  translation: a face parte din
+- form: тврдоглавост
+  lemma: тврдоглавост
+  translation: încăpățânare
+- form: пркос
+  lemma: пркос
+  translation: sfidare
+- form: погађа
+  lemma: погађати
+  translation: a nimeri
+- form: попушта
+  lemma: попуштати
+  translation: a ceda
+- form: похвалу
+  lemma: похвала
+  translation: laudă
+- form: дивљења
+  lemma: дивљење
+  translation: admirație
+- form: дословно
+  lemma: дословно
+  translation: la propriu, literal
+- form: предање
+  lemma: предање
+  translation: legendă, tradiție orală
+- form: већнице
+  lemma: већница
+  translation: primărie (clădire)
+- form: пристао
+  lemma: пристати
+  translation: a accepta
+- form: обалу
+  lemma: обала
+  translation: mal
+- form: приличило
+  lemma: приличити
+  translation: a se cuveni, a se potrivi
+- form: улепшавати
+  lemma: улепшавати
+  translation: a înfrumuseța
+- form: браку
+  lemma: брак
+  translation: căsnicie
+- form: пијан
+  lemma: пијан
+  translation: beat
+- form: коцкар
+  lemma: коцкар
+  translation: cartofor, jucător la jocuri de noroc
+- form: трепнути
+  lemma: трепнути
+  translation: a clipi
+- form: истрајности
+  lemma: истрајност
+  translation: perseverență
+- form: уклоните
+  lemma: уклонити
+  translation: a îndepărta
+- form: збуњено
+  lemma: збуњено
+  translation: nedumerit
+- form: посегнем
+  lemma: посегнути
+  translation: a recurge, a întinde mâna
+- form: падежа
+  lemma: падеж
+  translation: caz (gramatical)
+- form: праг
+  lemma: праг
+  translation: prag
+- form: покојни
+  lemma: покојни
+  translation: răposat
+- form: наводно
+  lemma: наводно
+  translation: chipurile
+- form: власника
+  lemma: власник
+  translation: proprietar
+questions:
+- question: По чему се инат разликује од обичне тврдоглавости?
+  choices: [Увек је смешан., 'Зна да ће га то коштати, и баш зато не попушта.', Траје краће.]
+  answer: Зна да ће га то коштати, и баш зато не попушта.
+  explanation: Инат зна да ће га нешто коштати и баш зато не попушта. (Știe prețul și tocmai de aceea nu cedează.)
+- question: Шта илуструје прича из Сарајева?
+  choices: [да су старе куће скупе, да инат уме да изазове и дивљење, да је инат увек штетан]
+  answer: да инат уме да изазове и дивљење
+  explanation: Старац је пристао тек под својим условом, а прича о њему је најпознатија прича о инату. (Povestea stârnește și admirație.)
+- question: У шта гледа истрајан човек, а у шта инаџија?
+  choices: [обојица у циљ, 'у противника, односно у циљ', 'у циљ, односно у противника']
+  answer: у циљ, односно у противника
+  explanation: Истрајан човек гледа у циљ, а инаџија у противника. (Ținta, respectiv adversarul.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

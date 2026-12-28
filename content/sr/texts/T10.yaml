@@ -1,0 +1,110 @@
+id: T10
+level: A2
+order: 10
+title: Први дан на послу
+title_translation: Prima zi la serviciu
+rules: [R14, R18, R65]
+paragraphs:
+- - target: Јована се пробудила пре будилника.
+    translation: Jovana s-a trezit înainte de ceasul deșteptător.
+  - target: Била је узбуђена, јер је то био њен први дан на новом послу.
+    translation: Era emoționată, pentru că era prima ei zi la noul serviciu.
+  - target: Обукла је белу кошуљу и на брзину попила кафу.
+    translation: Și-a pus o cămașă albă și a băut cafeaua în grabă.
+  - target: Нажалост, пола кафе је завршило на кошуљи!
+    translation: Din păcate, jumătate din cafea a ajuns pe cămașă!
+- - target: У аутобусу је била велика гужва.
+    translation: În autobuz era mare aglomerație.
+  - target: Један младић јој је уступио место.
+    translation: Un tânăr i-a cedat locul.
+  - target: „Хвала”, рекла је. „Данас ми све иде наопако.”
+    translation: „Mulțumesc”, a spus ea. „Astăzi totul îmi merge pe dos.”
+  - target: „Не брините”, насмејао се он, „ја сам јутрос обуо две различите чарапе.”
+    translation: „Nu vă faceți griji”, a râs el, „eu mi-am pus azi-dimineață două șosete diferite.”
+- - target: Када је ушла у канцеларију, колеге су је љубазно дочекале.
+    translation: Când a intrat în birou, colegii au întâmpinat-o cu amabilitate.
+  - target: Показале су јој сто, рачунар и, најважније, апарат за кафу.
+    translation: I-au arătat masa de lucru, calculatorul și, cel mai important, aparatul de cafea.
+  - target: Онда је стигао шеф.
+    translation: Apoi a sosit șeful.
+  - target: Био је то младић из аутобуса!
+    translation: Era tânărul din autobuz!
+- - target: Погледали су се и почели да се смеју.
+    translation: S-au privit și au început să râdă.
+  - target: „Покажите ми чарапе”, рекла је Јована тихо.
+    translation: „Arătați-mi șosetele”, a spus Jovana încet.
+  - target: Тако је почео њен најбољи посао.
+    translation: Așa a început cel mai bun serviciu al ei.
+words:
+- form: пробудила
+  lemma: пробудити се
+  translation: a se trezi
+- form: будилника
+  lemma: будилник
+  translation: ceas deșteptător
+- form: узбуђена
+  lemma: узбуђен
+  translation: emoționat
+- form: обукла
+  lemma: обући
+  translation: a îmbrăca, a-și pune (haine)
+- form: обуо
+  lemma: обути
+  translation: a încălța, a-și pune (șosete, pantofi)
+- form: на брзину
+  lemma: на брзину
+  translation: în grabă
+- form: нажалост
+  lemma: нажалост
+  translation: din păcate
+- form: гужва
+  lemma: гужва
+  translation: aglomerație
+- form: младић
+  lemma: младић
+  translation: tânăr
+- form: уступио
+  lemma: уступити
+  translation: a ceda
+- form: наопако
+  lemma: наопако
+  translation: pe dos
+- form: брините
+  lemma: бринути
+  translation: a-și face griji
+- form: различите
+  lemma: различит
+  translation: diferit
+- form: љубазно
+  lemma: љубазно
+  translation: cu amabilitate
+- form: дочекале
+  lemma: дочекати
+  translation: a întâmpina
+- form: стигао
+  lemma: стићи
+  translation: a sosi
+- form: смеју
+  lemma: смејати се
+  translation: a râde
+- form: тихо
+  lemma: тихо
+  translation: încet, cu voce joasă
+questions:
+- question: Ce s-a întâmplat cu cămașa Jovanei?
+  choices: [S-a pătat cu cafea., A uitat-o acasă., S-a rupt.]
+  answer: S-a pătat cu cafea.
+  explanation: Пола кафе је завршило на кошуљи.
+- question: Ce era amuzant la tânărul din autobuz?
+  choices: [Dormea., Avea cămașa pătată., Avea două șosete diferite.]
+  answer: Avea două șosete diferite.
+  explanation: Ја сам јутрос обуо две различите чарапе.
+- question: Cine era tânărul?
+  choices: [Șeful ei, Un coleg de facultate, Șoferul]
+  answer: Șeful ei
+  explanation: Онда је стигао шеф. Био је то младић из аутобуса!
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

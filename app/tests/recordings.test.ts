@@ -33,6 +33,12 @@ describe('enregistrements livrés', () => {
     expect(missing(texts)).toEqual([]);
   });
 
+  it('chaque titre, chaque phrase et chaque mot des textes à lire aussi', () => {
+    expect(bundle.texts.length).toBe(25);
+    const texts = bundle.texts.flatMap((t) => [t.title, ...t.paragraphs.flat().map((x) => x.target), ...t.words.map((w) => w.lemma)]);
+    expect(missing(texts)).toEqual([]);
+  });
+
   it('chaque son est à sa place dans le paquet de sa leçon : les MP3 se suivent, sans trou', () => {
     const byPack = new Map<string, Clip[]>();
     for (const c of Object.values(files)) byPack.set(c[0], [...(byPack.get(c[0]) ?? []), c]);

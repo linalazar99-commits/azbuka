@@ -1,0 +1,100 @@
+id: R54
+title: 'Cuvinte: corpul, hainele și culorile'
+level: A1
+order: 18
+kind: vocabulaire
+prerequisites: [R11]
+review_status: a_relire
+glossary_terms: [plural, adjectiv]
+explanation: |
+  Culorile sunt adjective: se schimbă după gen. **Црвен ауто**, **црвена хаљина**, **црвено вино**.
+
+  Unele lucruri au doar plural: **панталоне** (pantaloni), **наочаре** (ochelari). Verbul este atunci la plural: **Панталоне су нове.**
+
+  Pentru „a purta” se spune **носити**: **Носим плаву кошуљу.** (Port o cămașă albastră.)
+forms_table:
+  caption: Corpul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [глава, cap]
+  - [коса, păr]
+  - [лице, față]
+  - ['око, очи', ochi]
+  - ['уво, уши', 'ureche, urechi']
+  - [нос, nas]
+  - [уста, gură (pl.)]
+  - ['зуб, зуби', 'dinte, dinți']
+  - [врат, gât]
+  - ['рука, руке', 'mână, mâini']
+  - ['прст, прсти', 'deget, degete']
+  - [леђа, spate (pl.)]
+  - [стомак, 'burtă, stomac']
+  - ['нога, ноге', 'picior, picioare']
+  - [срце, inimă]
+more_tables:
+- caption: Haine
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [мајица, tricou]
+  - [кошуља, cămașă]
+  - [џемпер, pulover]
+  - [хаљина, rochie]
+  - [сукња, fustă]
+  - [панталоне, pantaloni (pl.)]
+  - [фармерке, blugi (pl.)]
+  - [јакна, geacă]
+  - [капут, palton]
+  - [ципеле, pantofi]
+  - [патике, adidași]
+  - [чарапе, șosete]
+  - [капа, căciulă]
+  - [наочаре, ochelari (pl.)]
+- caption: Culori
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['бео, бела', 'alb, albă']
+  - ['црн, црна', 'negru, neagră']
+  - ['црвен, црвена', 'roșu, roșie']
+  - ['плав, плава', 'albastru, albastră']
+  - ['зелен, зелена', verde]
+  - ['жут, жута', 'galben, galbenă']
+  - [браон, maro]
+  - ['сив, сива', gri]
+- caption: Cum arată cineva
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['висок, висока', 'înalt, înaltă']
+  - ['низак, ниска', 'scund, scundă']
+  - ['млад, млада', 'tânăr, tânără']
+  - ['стар, стара', 'bătrân, bătrână']
+  - ['леп, лепа', 'frumos, frumoasă']
+  - ['мршав, мршава', 'slab, slabă']
+  - ['јак, јака', 'puternic, puternică']
+  - [дугачка коса, păr lung]
+  - [кратка коса, păr scurt]
+exceptions:
+- 'Despre păr, **плав** înseamnă blond: **плава коса** este „păr blond”.'
+- '**Браон** nu se schimbă niciodată: **браон кошуља**, **браон очи**.'
+- '**Коса** (păr) este la singular și feminin: **Моја коса је дугачка.**'
+typical_errors:
+- wrong: плав хаљина
+  right: плава хаљина
+  why: Culoarea se acordă cu substantivul.
+- wrong: Панталоне је црна.
+  right: Панталоне су црне.
+  why: Панталоне are doar plural.
+examples:
+- target: Она има плаве очи.
+  translation: Ea are ochi albaștri.
+- target: Носим црну јакну.
+  translation: Port o geacă neagră.
+- target: Мој син је висок.
+  translation: Fiul meu este înalt.
+- target: Твоје ципеле су лепе.
+  translation: Pantofii tăi sunt frumoși.
+- target: Његова коса је кратка.
+  translation: Părul lui este scurt.

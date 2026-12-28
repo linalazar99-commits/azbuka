@@ -1,0 +1,63 @@
+id: R70
+title: 'Cum legi frazele: кад, док, чим, јер, зато, иако'
+level: B1
+order: 56
+kind: grammaire
+prerequisites: [R20, R28]
+review_status: a_relire
+glossary_terms: [aspect, perfectiv, imperfectiv]
+explanation: |
+  La nivelul B1 povestești în fraze legate, nu în propoziții scurte. Alegerea aspectului este importantă:
+
+  - **док** + imperfectiv = „în timp ce”: **Док сам кувао, она је читала.**
+  - **док не** + perfectiv = „până când”: **Чекај док не дођем.** (Așteaptă până vin.) Acest **не** nu neagă nimic.
+  - **чим** + perfectiv = „imediat ce”: **Чим стигнем, зваћу те.**
+
+  Pentru cauză folosești **јер**, **зато што** sau, la începutul frazei, **пошто**. Pentru urmare folosești **зато** sau **па**: **Касно је, па идем кући.**
+forms_table:
+  caption: Timpul
+  target_columns: [0, 2]
+  headers: [Cuvântul, Înseamnă, Exemplu]
+  rows:
+  - [кад, când, 'Кад сам био мали, живели смо на селу.']
+  - [док, în timp ce, 'Док пада киша, седимо у кафићу.']
+  - [док не, până când, Нећу спавати док не завршим.]
+  - [чим, imediat ce, 'Чим дођеш, почињемо.']
+  - [пре него што, înainte să, Угаси светло пре него што изађеш.]
+  - [након што, după ce, 'Након што је отишла, постало је тихо.']
+  - [откад, de când, 'Откад вежбам, боље спавам.']
+  - [сваки пут кад, de fiecare dată când, 'Сваки пут кад дође, донесе колаче.']
+more_tables:
+- caption: Cauza, urmarea, contrastul
+  target_columns: [0, 2]
+  headers: [Cuvântul, Înseamnă, Exemplu]
+  rows:
+  - [јер, pentru că, Журим јер касним.]
+  - [пошто, fiindcă, 'Пошто касним, идем таксијем.']
+  - [зато, de aceea, 'Болестан сам, зато остајем код куће.']
+  - [па, 'și, așa că', 'Уморна сам, па идем да спавам.']
+  - [тако да, astfel încât, 'Говорио је тихо, тако да га нисам чула.']
+  - [иако, deși, 'Иако је скупо, купићу га.']
+  - [ипак, totuși, 'Пада киша, а ипак излазимо.']
+  - [док, în timp ce (contrast), 'Ја волим море, док он воли планину.']
+exceptions:
+- '**Зато** (de aceea) și **зато што** (pentru că) au sensuri opuse: primul arată urmarea, al doilea cauza.'
+- '**Јер** nu stă de obicei la începutul frazei; acolo pui **пошто**.'
+typical_errors:
+- wrong: Чекај кад дођем.
+  right: Чекај док не дођем.
+  why: „Până când” se spune док не.
+- wrong: Болестан сам, зато што остајем код куће.
+  right: Болестан сам, зато остајем код куће.
+  why: Urmarea se arată cu зато.
+examples:
+- target: Јави ми се чим стигнеш.
+  translation: Dă-mi un semn imediat ce ajungi.
+- target: Док сам чекала аутобус, срела сам Марка.
+  translation: În timp ce așteptam autobuzul, m-am întâlnit cu Marko.
+- target: Иако је био уморан, помогао нам је.
+  translation: Deși era obosit, ne-a ajutat.
+- target: Опери руке пре него што једеш.
+  translation: Spală-te pe mâini înainte să mănânci.
+- target: Пошто нема воза, путујемо аутобусом.
+  translation: Fiindcă nu este tren, călătorim cu autobuzul.

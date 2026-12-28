@@ -1,0 +1,92 @@
+id: R87
+title: 'Cuvinte: instituții, acte și drepturi'
+level: B2
+order: 78
+kind: vocabulaire
+prerequisites: [R35]
+review_status: a_relire
+glossary_terms: [substantiv_verbal, registru]
+explanation: |
+  Limba ghișeelor este mai rece: în loc de „dai o cerere”, **подносите захтев** (depuneți o cerere). În loc de „trebuie”, **потребно је** sau **дужни сте** (sunteți obligat).
+
+  Pe formulare vezi substantive din verbe: **издавање** (eliberare), **подношење** (depunere), **продужење** (prelungire).
+forms_table:
+  caption: Instituții
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [општина, 'primărie, comună']
+  - [матична служба, stare civilă]
+  - [суд, tribunal]
+  - [полицијска станица, secție de poliție]
+  - [завод, 'institut, oficiu']
+  - [служба, serviciu (public)]
+  - [министарство, minister]
+  - ['надлежан, надлежна', 'competent, competentă (oficial)']
+  - ['службеник, службеница', 'funcționar, funcționară']
+  - [шалтер, ghișeu]
+more_tables:
+- caption: Acte
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [извод из матичне књиге рођених, certificat de naștere]
+  - [лична карта, carte de identitate]
+  - [возачка дозвола, permis de conducere]
+  - [боравишна дозвола, permis de ședere]
+  - [држављанство, cetățenie]
+  - [уверење, adeverință]
+  - [потврда, 'confirmare, adeverință']
+  - [пуномоћје, procură]
+  - [образац, formular]
+  - [оверен превод, traducere legalizată]
+  - [такса, taxă]
+- caption: Proceduri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['поднети захтев, поднесем захтев', a depune o cerere]
+  - ['издати, издам', a elibera (un act)]
+  - ['продужити, продужим', a prelungi]
+  - ['оверити, оверим', a legaliza]
+  - ['одобрити, одобрим', a aproba]
+  - ['одбити, одбијем', a respinge]
+  - ['жалити се на одлуку, жалим се на одлуку', a contesta o decizie]
+  - [рок важења, termen de valabilitate]
+  - [поступак, procedură]
+  - [потребно је, este necesar]
+- caption: Drepturi și obligații
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [обавеза, obligație]
+  - [право на жалбу, drept de contestație]
+  - ['дужан, дужна', 'obligat, obligată']
+  - ['забрањен, забрањена', 'interzis, interzisă']
+  - ['дозвољен, дозвољена', 'permis, permisă']
+  - ['кршити, кршим', a încălca]
+  - [казна, 'pedeapsă, amendă']
+  - [адвокат, avocat]
+  - [сведок, martor]
+  - [уговорна страна, parte contractantă]
+exceptions:
+- '**Дужан** înseamnă „obligat”, dar și „dator”: **Дужан сам ти сто динара.**'
+- '**Продужити** este „a prelungi”, dar și „a merge mai departe”: **Продужите право.**'
+typical_errors:
+- wrong: Поднела сам захтеву.
+  right: Поднела сам захтев.
+  why: Ce ai depus? Acuzativ.
+- wrong: Дозвола је издат.
+  right: Дозвола је издата.
+  why: Дозвола este feminin.
+examples:
+- target: Захтев се подноси на шалтеру број три.
+  translation: Cererea se depune la ghișeul numărul trei.
+- target: Потребно је приложити оверен превод.
+  translation: Este necesar să anexați o traducere legalizată.
+- target: Рок за жалбу је петнаест дана.
+  translation: Termenul pentru contestație este de cincisprezece zile.
+- target: Дозвола ми истиче крајем месеца.
+  translation: Permisul îmi expiră la sfârșitul lunii.
+- target: Захтев је одбијен због непотпуне документације.
+  translation: Cererea a fost respinsă din cauza documentației incomplete.

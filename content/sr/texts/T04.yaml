@@ -1,0 +1,91 @@
+id: T04
+level: A1
+order: 4
+title: Разгледница из Београда
+title_translation: Carte poștală din Belgrad
+rules: [R12, R13, R53]
+paragraphs:
+- - target: Драга Марија, поздрав из Београда!
+    translation: Dragă Maria, salutări din Belgrad!
+  - target: Овде сам са сестром већ три дана.
+    translation: Sunt aici cu sora mea de trei zile deja.
+  - target: Хотел је близу реке и има леп поглед.
+    translation: Hotelul este aproape de râu și are o priveliște frumoasă.
+  - target: Данас је топло, али јуче је падала киша.
+    translation: Astăzi este cald, dar ieri a plouat.
+- - target: Јуче смо биле на Калемегдану.
+    translation: Ieri am fost la Kalemegdan.
+  - target: То је стара тврђава и велики парк.
+    translation: Este o cetate veche și un parc mare.
+  - target: Данас идемо у музеј, а увече на концерт.
+    translation: Astăzi mergem la muzeu, iar seara la concert.
+  - target: Храна је одлична и није скупа.
+    translation: Mâncarea este excelentă și nu este scumpă.
+  - target: Сваки дан једемо бурек за доручак!
+    translation: În fiecare zi mâncăm burek la micul dejun!
+- - target: 'Читам ћирилицу на улици: „апотека”, „пекара”, „излаз”.'
+    translation: 'Citesc chirilicele pe stradă: „farmacie”, „brutărie”, „ieșire”.'
+  - target: Полако, али читам!
+    translation: Încet, dar citesc!
+  - target: Враћамо се у недељу.
+    translation: Ne întoarcem duminică.
+  - target: Пуно поздрава, Елена
+    translation: Multe salutări, Elena
+words:
+- form: разгледница
+  lemma: разгледница
+  translation: carte poștală
+- form: поздрав
+  lemma: поздрав
+  translation: salut, salutare
+- form: овде
+  lemma: овде
+  translation: aici
+- form: реке
+  lemma: река
+  translation: râu
+- form: поглед
+  lemma: поглед
+  translation: priveliște, privire
+- form: тврђава
+  lemma: тврђава
+  translation: cetate
+- form: храна
+  lemma: храна
+  translation: mâncare
+- form: одлична
+  lemma: одличан
+  translation: excelent
+- form: скупа
+  lemma: скуп
+  translation: scump
+- form: доручак
+  lemma: доручак
+  translation: mic dejun
+- form: пекара
+  lemma: пекара
+  translation: brutărie
+- form: излаз
+  lemma: излаз
+  translation: ieșire
+- form: полако
+  lemma: полако
+  translation: încet, fără grabă
+questions:
+- question: Cu cine este Elena la Belgrad?
+  choices: [Cu sora ei, Cu Maria, Cu mama ei]
+  answer: Cu sora ei
+  explanation: Овде сам са сестром.
+- question: Ce este Kalemegdan?
+  choices: [Un hotel, O brutărie, O cetate și un parc]
+  answer: O cetate și un parc
+  explanation: То је стара тврђава и велики парк.
+- question: Cum a fost vremea ieri?
+  choices: [A fost cald., A plouat., A nins.]
+  answer: A plouat.
+  explanation: Јуче је падала киша.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

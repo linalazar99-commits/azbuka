@@ -1,9 +1,9 @@
 id: R35
 title: 'Substantivele din verbe: читање, учење, решење'
 level: B2
-order: 35
+order: 76
 prerequisites: [R20, R13]
-review_status: a_relire
+review_status: valide
 glossary_terms: [substantiv_verbal, genitiv]
 explanation: |
   Dintr-un verb poți face un substantiv neutru, ca „a citi” → „citire, cititul”: **читати** → **читање**.

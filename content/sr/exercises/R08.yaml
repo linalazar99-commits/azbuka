@@ -1,0 +1,572 @@
+# Exercices de la règle R08.
+- id: E00316
+  rule_id: R08
+  word_ids: [W0005, W0152, W0165]
+  type: choix_multiple
+  instruction: Alege forma lui бити.
+  target: Ја сам Ана.
+  translation: Eu sunt Ana.
+  prompt: Ја ___ Ана.
+  choices: [је, си, сам]
+  accepted_answers: [сам]
+  explanation: Cu ја (eu) folosești сам.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00317
+  rule_id: R08
+  word_ids: [W0153, W0152, W0161]
+  type: choix_multiple
+  instruction: Alege forma lui бити.
+  target: Ти си уморан.
+  translation: Tu ești obosit.
+  prompt: Ти ___ уморан.
+  choices: [си, је, сам]
+  accepted_answers: [си]
+  explanation: Cu ти (tu) folosești си.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00318
+  rule_id: R08
+  word_ids: [W0154, W0152, W0159]
+  type: choix_multiple
+  instruction: Alege forma lui бити.
+  target: Ми смо код куће.
+  translation: Noi suntem acasă.
+  prompt: Ми ___ код куће.
+  choices: [сте, су, смо]
+  accepted_answers: [смо]
+  explanation: Cu ми (noi) folosești смо.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00319
+  rule_id: R08
+  word_ids: [W0038, W0152, W0162]
+  type: choix_multiple
+  instruction: Alege forma negativă a lui бити.
+  target: Она није лекар.
+  translation: Ea nu este medic.
+  prompt: Она ___ лекар.
+  choices: [није, нисам, ниси]
+  accepted_answers: [није]
+  explanation: Cu она (ea) forma negativă este није.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00320
+  rule_id: R08
+  word_ids: [W0156, W0152, W0011]
+  type: choix_multiple
+  instruction: Alege forma lui бити.
+  target: Они су тамо.
+  translation: Ei sunt acolo.
+  prompt: Они ___ тамо.
+  choices: [смо, сте, су]
+  accepted_answers: [су]
+  explanation: Cu они (ei) folosești су.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00321
+  rule_id: R08
+  word_ids: [W0065, W0152, W0155]
+  type: phrase_a_trou
+  instruction: Completează cu forma lui бити.
+  target: Где сте ви?
+  translation: Unde sunteți voi?
+  prompt: Где ___ ви?
+  accepted_answers: [сте]
+  explanation: Cu ви (voi) folosești сте.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00322
+  rule_id: R08
+  word_ids: [W0005, W0152, W0161]
+  type: phrase_a_trou
+  instruction: Completează cu forma negativă a lui бити.
+  target: Ја нисам уморна.
+  translation: Eu nu sunt obosită.
+  prompt: Ја ___ уморна.
+  accepted_answers: [нисам]
+  explanation: 'Negația și verbul se scriu împreună: нисам.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00323
+  rule_id: R08
+  word_ids: [W0157, W0152, W0036]
+  type: phrase_a_trou
+  instruction: Completează cu forma lui бити.
+  target: Оне су ту.
+  translation: Ele sunt aici.
+  prompt: Оне ___ ту.
+  accepted_answers: [су]
+  explanation: Cu оне (ele) folosești су, ca și cu они (ei).
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00324
+  rule_id: R08
+  word_ids: [W0009, W0139, W0008, W0163]
+  type: phrase_a_trou
+  instruction: Completează cu forma lui бити.
+  target: Мој муж је Румун.
+  translation: Soțul meu este român.
+  prompt: Мој муж ___ Румун.
+  accepted_answers: [је]
+  explanation: Pentru „el este” folosești је.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00325
+  rule_id: R08
+  word_ids: [W0154, W0152, W0011]
+  type: phrase_a_trou
+  instruction: Completează cu forma negativă a lui бити.
+  target: Ми нисмо тамо.
+  translation: Noi nu suntem acolo.
+  prompt: Ми ___ тамо.
+  accepted_answers: [нисмо]
+  explanation: Cu ми (noi) forma negativă este нисмо.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00326
+  rule_id: R08
+  word_ids: [W0040, W0158, W0008, W0165, W0159]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Este Ana acasă?”.
+  target: Да ли је Ана код куће?
+  translation: Este Ana acasă?
+  tokens: [Да, ли, је, Ана, код, куће]
+  accepted_answers: ['Да ли је Ана код куће?', 'Да ли је код куће Ана?']
+  explanation: 'După да ли vine imediat forma scurtă: да ли је.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00327
+  rule_id: R08
+  word_ids: [W0009, W0028, W0152, W0161]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Sora mea nu este obosită”.
+  target: Моја сестра није уморна.
+  translation: Sora mea nu este obosită.
+  tokens: [Моја, сестра, није, уморна]
+  accepted_answers: [Моја сестра није уморна., Није уморна моја сестра., Није моја сестра уморна.]
+  explanation: Није stă înaintea adjectivului.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00328
+  rule_id: R08
+  word_ids: [W0005, W0152, W0164, W0160, W0153, W0163]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Eu sunt româncă, iar tu ești român”.
+  target: Ја сам Румунка, а ти си Румун.
+  translation: Eu sunt româncă, iar tu ești român.
+  tokens: [Ја, сам, 'Румунка,', а, ти, си, Румун]
+  accepted_answers: ['Ја сам Румунка, а ти си Румун.', 'Ти си Румун, а ја сам Румунка.']
+  explanation: А leagă două propoziții puse față în față, ca „iar”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00329
+  rule_id: R08
+  word_ids: [W0065, W0152, W0001, W0041, W0002]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Unde sunt mama și tata?”.
+  target: Где су мама и тата?
+  translation: Unde sunt mama și tata?
+  tokens: [Где, су, мама, и, тата]
+  accepted_answers: ['Где су мама и тата?', 'Где су тата и мама?']
+  explanation: Sunt două persoane, deci verbul este су.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00330
+  rule_id: R08
+  word_ids: [W0005, W0152, W0162]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ја сам лекар.
+  translation: Eu sunt medic. (spune un bărbat)
+  accepted_answers: [Ја сам лекар., Лекар сам., Ја сам доктор., Доктор сам.]
+  explanation: Meseria se spune fără articol, ca în română.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00331
+  rule_id: R08
+  word_ids: [W0038, W0008, W0161]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Она је уморна.
+  translation: Ea este obosită.
+  accepted_answers: [Она је уморна., Уморна је.]
+  explanation: 'Она cere femininul: уморна.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00332
+  rule_id: R08
+  word_ids: [W0040, W0158, W0152, W0159]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Да ли си код куће?
+  translation: Ești acasă?
+  accepted_answers: ['Да ли си код куће?', 'Да ли си ти код куће?', 'Јеси ли код куће?', 'Јеси ли ти код куће?', 'Ти си код куће?', 'Код куће си?']
+  explanation: O întrebare cu „da” sau „nu” începe cu да ли.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00333
+  rule_id: R08
+  word_ids: [W0152, W0163]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Нисам Румун.
+  translation: Nu sunt român.
+  accepted_answers: [Нисам Румун., Ја нисам Румун.]
+  explanation: Нисам poate sta primul în propoziție, dar сам nu poate.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00334
+  rule_id: R08
+  word_ids: [W0156, W0152, W0159]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Они нису код куће.
+  translation: Ei nu sunt acasă.
+  accepted_answers: [Они нису код куће., Нису код куће.]
+  explanation: Cu они forma negativă este нису.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00335
+  rule_id: R08
+  word_ids: [W0040, W0158, W0152, W0155, W0162]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Да ли сте ви лекар?
+  translation: Sunteți medic?
+  accepted_answers: ['Sunteți medic?', 'Dumneavoastră sunteți medic?', 'Sunteți dumneavoastră medic?', 'Sunteți doctor?', 'Dumneavoastră sunteți doctor?', 'Sunteți dumneavoastră doctor?']
+  explanation: Ви este și forma de politețe, ca „dumneavoastră”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00336
+  rule_id: R08
+  word_ids: [W0165, W0008, W0009, W0146]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ана је моја пријатељица.
+  translation: Ana este prietena mea.
+  accepted_answers: [Ana este prietena mea., Ana e prietena mea., Ana este o prietenă de-a mea., Ana e o prietenă de-a mea.]
+  explanation: Пријатељица este prietena, пријатељ este prietenul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00337
+  rule_id: R08
+  word_ids: [W0152, W0159]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Нисмо код куће.
+  translation: Nu suntem acasă.
+  accepted_answers: [Nu suntem acasă., Noi nu suntem acasă.]
+  explanation: Нисмо arată singur că este vorba de „noi”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00338
+  rule_id: R08
+  word_ids: [W0006, W0152, W0153]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ко си ти?
+  translation: Cine ești tu?
+  accepted_answers: ['Cine ești tu?', 'Cine ești?', 'Tu cine ești?']
+  explanation: Forma scurtă си vine imediat după cuvântul de întrebare.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00339
+  rule_id: R08
+  word_ids: [W0153, W0152, W0159]
+  type: transformation
+  instruction: Pune propoziția la forma negativă.
+  target: Ти ниси код куће.
+  translation: Tu nu ești acasă.
+  prompt: Ти си код куће.
+  accepted_answers: [Ти ниси код куће., Ниси код куће.]
+  explanation: Си devine ниси.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00340
+  rule_id: R08
+  word_ids: [W0040, W0158, W0008, W0165, W0161]
+  type: transformation
+  instruction: Fă o întrebare cu да ли.
+  target: Да ли је Ана уморна?
+  translation: Este Ana obosită?
+  prompt: Ана је уморна.
+  accepted_answers: ['Да ли је Ана уморна?', 'Да ли је уморна Ана?']
+  explanation: După да ли vine imediat је.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00341
+  rule_id: R08
+  word_ids: [W0161, W0152]
+  type: transformation
+  instruction: Spune același lucru fără ја.
+  target: Уморна сам.
+  translation: Sunt obosită.
+  prompt: Ја сам уморна.
+  accepted_answers: [Уморна сам.]
+  explanation: Сам nu poate sta primul, deci trece după уморна.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00342
+  rule_id: R08
+  word_ids: [W0154, W0152, W0036]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Ми смо ту.
+  translation: Noi suntem aici.
+  choices: [Они су ту., Ви сте ту., Ми смо ту.]
+  accepted_answers: [Ми смо ту.]
+  explanation: Ми cu смо, ви cu сте, они cu су.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00343
+  rule_id: R08
+  word_ids: [W0040, W0158, W0152, W0155, W0162]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Да ли сте ви лекар?
+  translation: Sunteți medic?
+  choices: [Ви нисте лекар., 'Да ли сте ви лекар?', 'Да ли је он лекар?']
+  accepted_answers: ['Да ли сте ви лекар?']
+  explanation: Да ли arată că este o întrebare.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00344
+  rule_id: R08
+  word_ids: [W0038, W0008, W0164]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Она је Румунка.
+  translation: Ea este româncă.
+  choices: [Он је Румун., Она је Румунка., Она је лекар.]
+  accepted_answers: [Она је Румунка.]
+  explanation: Румунка este femeia, Румун bărbatul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00345
+  rule_id: R08
+  word_ids: [W0157, W0152, W0159]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Оне су код куће.
+  translation: Ele sunt acasă.
+  choices: [Она је код куће., Они су код куће., Оне су код куће.]
+  accepted_answers: [Оне су код куће.]
+  explanation: Оне înseamnă „ele”, они „ei”, она „ea”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00346
+  rule_id: R08
+  word_ids: [W0005, W0152, W0165, W0160, W0153]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Ја сам Ана, а ти?
+  translation: Eu sunt Ana, iar tu?
+  accepted_answers: ['Ја сам Ана, а ти?']
+  explanation: А înseamnă aici „iar” sau „dar”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00347
+  rule_id: R08
+  word_ids: [W0152, W0161]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Ниси уморан.
+  translation: Nu ești obosit.
+  accepted_answers: [Ниси уморан.]
+  explanation: Ниси se scrie într-un singur cuvânt.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00348
+  rule_id: R08
+  word_ids: [W0037, W0008, W0163]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Он је Румун.
+  translation: El este român.
+  choices: [Он је Румун., Он је лекар., Она је Румунка.]
+  accepted_answers: [Он је Румун.]
+  explanation: Он este „el”, она este „ea”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00349
+  rule_id: R08
+  word_ids: [W0156, W0152, W0011]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Они нису тамо.
+  translation: Ei nu sunt acolo.
+  choices: [Ми нисмо тамо., Ви нисте тамо., Они нису тамо.]
+  accepted_answers: [Они нису тамо.]
+  explanation: Cu они forma negativă este нису.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00567
+  rule_id: R08
+  word_ids: [W0037, W0008, W0338]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Он је доктор.
+  translation: El este medic.
+  choices: [Он је лекар., Он је доктор., Ја сам доктор.]
+  accepted_answers: [Он је доктор.]
+  explanation: Доктор și лекар înseamnă amândouă „medic”; доктор se spune mai ales în vorbire. Cu он folosești је, cu ја folosești сам.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00568
+  rule_id: R08
+  word_ids: [W0037, W0008, W0042, W0338]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Он је добар доктор.
+  translation: El este un medic bun.
+  accepted_answers: [El este un medic bun., El e un medic bun., Este un medic bun., El este un doctor bun., El e un doctor bun., Este un doctor bun., El este un bun medic., El e un bun medic., Este un bun
+      medic., E un medic bun., El-i un medic bun., E un doctor bun., El-i un doctor bun., E un bun medic., El-i un bun medic., El este un bun doctor., El e un bun doctor., Este un bun doctor., E un bun
+      doctor., El-i un bun doctor.]
+  explanation: Доктор este masculin, deci adjectivul este добар.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

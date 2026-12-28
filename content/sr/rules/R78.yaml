@@ -1,0 +1,93 @@
+id: R78
+title: 'Cuvinte: obiceiuri și tradiții'
+level: B1
+order: 59
+kind: vocabulaire
+prerequisites: [R29]
+review_status: a_relire
+glossary_terms: [aspect]
+explanation: |
+  **Обичај** este un obicei al unui popor sau al unei familii, iar **навика** este obiceiul unei persoane.
+
+  La **слава**, familia așteaptă oaspeții cu **славски колач** (colac), **жито** (colivă) și o lumânare aprinsă. Se spune **Срећна слава, домаћине!** (Sărbătoare fericită, gazdă!)
+
+  Verbele de mișcare cu prefix apar des aici: **гости долазе**, **обилазимо родбину** (facem vizite la rude).
+forms_table:
+  caption: Sărbătoarea
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [обичај, 'obicei, tradiție']
+  - ['домаћин, домаћица', gazdă]
+  - ['гост, гошћа', oaspete]
+  - [славски колач, colac de slavă]
+  - [жито, 'colivă, grâu']
+  - [свећа, lumânare]
+  - [икона, icoană]
+  - [пост, post]
+  - [бадњак, stejar tânăr ars în Ajun]
+  - [Бадње вече, Ajunul Crăciunului]
+  - [ускршње јаје, ou de Paște]
+  - [чесница, pâine de Crăciun cu o monedă]
+  - [родбина, rude]
+more_tables:
+- caption: Nunta și familia
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [млада, mireasă]
+  - [младожења, mire]
+  - ['кум, кума', 'naș, nașă']
+  - ['сват, сватови', 'nuntaș, nuntași']
+  - [крштење, botez]
+  - [венац, cunună]
+  - [благослов, binecuvântare]
+  - [генерација, generație]
+  - ['предак, преци', 'strămoș, strămoși']
+- caption: Folclor
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [народна ношња, port popular]
+  - [коло, horă]
+  - [вез, broderie]
+  - [народна песма, cântec popular]
+  - [предање, legendă]
+  - [бајка, basm]
+  - [пословица, proverb]
+  - [занат, meșteșug]
+  - [грнчар, olar]
+  - [вашар, bâlci]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['дочекати, дочекам', a întâmpina]
+  - ['обићи, обиђем', 'a vizita, a ocoli']
+  - ['окупљати се, окупљамо се', a se aduna]
+  - ['преносити, преносим', a transmite]
+  - ['поштовати, поштујем', a respecta]
+  - ['послужити, послужим', a servi]
+  - ['наздравити, наздравим', a toasta]
+  - ['чувати, чувам', a păstra]
+exceptions:
+- La Paște se spune **Христос воскресе!**, iar răspunsul este **Ваистину воскресе!**
+- '**Млада** este și adjectivul „tânără”, și substantivul „mireasă”.'
+typical_errors:
+- wrong: Идемо на слави.
+  right: Идемо на славу.
+  why: 'Încotro? Acuzativ: на славу.'
+- wrong: Домаћица је дочекао госте.
+  right: Домаћица је дочекала госте.
+  why: Домаћица este feminin.
+examples:
+- target: На славу се иде без позива.
+  translation: La slavă se merge fără invitație.
+- target: Окупљамо се сваке године код баке.
+  translation: Ne adunăm în fiecare an la bunica.
+- target: Овај обичај се преноси с генерације на генерацију.
+  translation: Obiceiul acesta se transmite din generație în generație.
+- target: Кум је наздравио младенцима.
+  translation: Nașul a toastat pentru miri.
+- target: Ко нађе новчић у чесници, имаће среће.
+  translation: Cine găsește moneda în česnica va avea noroc.

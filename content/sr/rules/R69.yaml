@@ -1,0 +1,63 @@
+id: R69
+title: 'Pronumele în toate cazurile: мене, мени, са мном'
+level: B1
+order: 48
+kind: grammaire
+prerequisites: [R24]
+review_status: a_relire
+glossary_terms: [caz, enclitic]
+explanation: |
+  Știi deja formele scurte: **видим га**, **дај ми**. Formele **lungi** apar în trei situații:
+
+  - după o prepoziție: **за мене** (pentru mine), **код њега** (la el), **са мном** (cu mine);
+  - când insiști: **Њему верујем, а њој не.** (Pe el îl cred, pe ea nu.);
+  - când cuvântul stă singur sau primul: **Кога тражиш? Тебе.**
+
+  După prepoziție, formele pentru „el, ea, ei” încep mereu cu **њ-**: **за њу**, **од њих**, **о њему**.
+
+  La instrumental există doar formele lungi: **са мном**, **с тобом**, **с њим**.
+forms_table:
+  caption: Formele lungi
+  target_columns: [1, 2, 3, 4]
+  headers: [Persoana, genitiv și acuzativ, dativ, instrumental, locativ (о…)]
+  rows:
+  - [eu, мене, мени, мном, о мени]
+  - [tu, тебе, теби, тобом, о теби]
+  - [el, њега, њему, њим, о њему]
+  - [ea, 'ње, њу', њој, њом, о њој]
+  - [noi, нас, нама, нама, о нама]
+  - [voi, вас, вама, вама, о вама]
+  - [ei / ele, њих, њима, њима, о њима]
+more_tables:
+- caption: Cu prepoziții folosite des
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [за мене, pentru mine]
+  - [без тебе, fără tine]
+  - [код њега, la el]
+  - [од ње, de la ea]
+  - [с њима, cu ei]
+  - [поред нас, lângă noi]
+  - [према мени, față de mine]
+exceptions:
+- 'Înainte de **мном** se spune **са**: **са мном**. Cu celelalte forme poți spune **с**: **с тобом**, **с њим**.'
+- 'La „ea” sunt două forme: **ње** la genitiv (**без ње**, fără ea) și **њу** la acuzativ (**за њу**, pentru ea). La celelalte persoane, genitivul și acuzativul lung sunt la fel.'
+typical_errors:
+- wrong: Ово је за ми.
+  right: Ово је за мене.
+  why: După prepoziție folosești forma lungă.
+- wrong: Идем са он.
+  right: Идем с њим.
+  why: După с vine instrumentalul.
+examples:
+- target: Хоћеш ли да идеш са мном?
+  translation: Vrei să mergi cu mine?
+- target: Причали смо о теби.
+  translation: Am vorbit despre tine.
+- target: Без њих није исто.
+  translation: Fără ei nu este la fel.
+- target: Мени се допада, а теби?
+  translation: Mie îmi place, dar ție?
+- target: Били смо код њих на вечери.
+  translation: Am fost la ei la cină.

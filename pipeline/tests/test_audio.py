@@ -57,6 +57,15 @@ def test_un_texte_partage_est_range_dans_sa_premiere_lecon():
     assert "мама" in lessons["R01"]
 
 
+def test_chaque_phrase_des_textes_a_lire_a_son_son():
+    content = load_content(audio.COURSE)
+    lessons, keys = audio.lesson_texts(content), set(audio.texts(content))
+    for text in (t for t in content["texts"] if t["status"] == "valide"):
+        said = [text["title"], *(s["target"] for p in text["paragraphs"] for s in p), *(w["lemma"] for w in text["words"])]
+        assert {audio.sound_key(audio.clean(x)) for x in said} <= keys
+        assert text["id"] in lessons  # un paquet par texte
+
+
 @pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="ffmpeg absent")
 def test_fabrication_avec_un_faux_moteur(tmp_path):
     engine = tmp_path / "moteur"

@@ -1,9 +1,10 @@
 # Azbuka
 
-Une petite appli pour apprendre à lire le **serbe en cyrillique**, à partir du **roumain** : on écoute un mot (enregistré dans l'appli), on le reconnaît, on l'écrit, on le comprend. L'alphabet est complet (six leçons, 30 lettres, 123 mots, 281 exercices) ; 39 leçons de grammaire, de A1 à C1, sont écrites, leurs exercices viendront ensuite. Hors ligne après la première ouverture, sans compte ni serveur.
+Une petite appli pour apprendre à lire le **serbe en cyrillique**, à partir du **roumain** : on écoute un mot (enregistré dans l'appli), on le reconnaît, on l'écrit, on le comprend. 97 leçons de A1 à C1 (alphabet, grammaire, vocabulaire), 570 exercices pour l'alphabet et la grammaire A1 (R01 à R14), et 25 textes à lire et à écouter, cinq par niveau. Les exercices des leçons suivantes viendront ensuite. Hors ligne après la première ouverture, sans compte ni serveur.
 
 - Règles du projet : [`CLAUDE.md`](CLAUDE.md), et celles du cours : [`content/sr/CLAUDE.md`](content/sr/CLAUDE.md)
 - Fonctionnement : [`docs/architecture.md`](docs/architecture.md)
+- Ce que chaque niveau demande et ce que le cours couvre : [`docs/niveaux.md`](docs/niveaux.md)
 
 La base technique (appli, contrôles, formats) vient de [FreeLingo](https://github.com/ZeM0nBou/FreeLingo). Les deux applis sont indépendantes : chacune a son adresse, ses réglages et sa progression.
 

@@ -1,0 +1,103 @@
+id: T08
+level: A2
+order: 8
+title: Писмо из Новог Сада
+title_translation: Scrisoare din Novi Sad
+rules: [R14, R19, R63]
+paragraphs:
+- - target: Драги тата, стигла сам у Нови Сад синоћ у девет.
+    translation: Dragă tată, am ajuns la Novi Sad aseară la nouă.
+  - target: Воз је каснио само десет минута, а пут је био пријатан.
+    translation: Trenul a întârziat doar zece minute, iar drumul a fost plăcut.
+  - target: Седела сам поред једне старије госпође.
+    translation: Am stat lângă o doamnă mai în vârstă.
+  - target: Целим путем ми је причала о својим унуцима.
+    translation: Tot drumul mi-a povestit despre nepoții ei.
+- - target: Јутрос сам шетала поред Дунава и видела Петроварадинску тврђаву.
+    translation: Azi-dimineață m-am plimbat pe malul Dunării și am văzut cetatea Petrovaradin.
+  - target: 'Горе има један чудан сат: велика казаљка показује сате, а мала минуте.'
+    translation: 'Sus este un ceas ciudat: acul mare arată orele, iar cel mic minutele.'
+  - target: Кажу да су тако и рибари из даљине могли да виде колико је сати.
+    translation: Se spune că așa și pescarii puteau să vadă de departe cât este ceasul.
+- - target: Сутра ћу ићи у музеј, а у петак ћу посетити Сремске Карловце.
+    translation: Mâine voi merge la muzeu, iar vineri voi vizita Sremski Karlovci.
+  - target: То је мали град, познат по вину и старим кућама.
+    translation: Este un oraș mic, cunoscut pentru vin și pentru casele vechi.
+  - target: Ако буде лепо време, возићу бицикл.
+    translation: Dacă va fi vreme frumoasă, voi merge cu bicicleta.
+- - target: Купила сам ти мали поклон, али нећу ти рећи шта је.
+    translation: Ți-am cumpărat un mic cadou, dar nu îți voi spune ce este.
+  - target: Јави ми да ли је мачка јела!
+    translation: Spune-mi dacă a mâncat pisica!
+  - target: Воли те твоја Ива
+    translation: Te iubește a ta Iva
+words:
+- form: стигла
+  lemma: стићи
+  translation: a ajunge
+- form: каснио
+  lemma: каснити
+  translation: a întârzia
+- form: пут
+  lemma: пут
+  translation: drum
+- form: пријатан
+  lemma: пријатан
+  translation: plăcut
+- form: седела
+  lemma: седети
+  translation: a sta (jos)
+- form: унуцима
+  lemma: унук
+  translation: nepot (de bunic)
+- form: јутрос
+  lemma: јутрос
+  translation: azi-dimineață
+- form: шетала
+  lemma: шетати
+  translation: a se plimba
+- form: чудан
+  lemma: чудан
+  translation: ciudat
+- form: казаљка
+  lemma: казаљка
+  translation: ac de ceas
+- form: показује
+  lemma: показивати
+  translation: a arăta
+- form: рибари
+  lemma: рибар
+  translation: pescar
+- form: из даљине
+  lemma: из даљине
+  translation: de departe
+- form: посетити
+  lemma: посетити
+  translation: a vizita
+- form: познат
+  lemma: познат
+  translation: cunoscut
+- form: поклон
+  lemma: поклон
+  translation: cadou
+- form: јави
+  lemma: јавити
+  translation: a anunța, a da de știre
+questions:
+- question: Cât a întârziat trenul?
+  choices: [Nouă ore, Zece minute, Deloc]
+  answer: Zece minute
+  explanation: Воз је каснио само десет минута.
+- question: Ce este ciudat la ceasul de pe cetate?
+  choices: [Acul mare arată orele., Nu are ace., Nu funcționează.]
+  answer: Acul mare arată orele.
+  explanation: Велика казаљка показује сате, а мала минуте.
+- question: Ce nu îi spune Iva tatălui ei?
+  choices: [Ce cadou i-a cumpărat, Când a ajuns, Unde merge vineri]
+  answer: Ce cadou i-a cumpărat
+  explanation: Нећу ти рећи шта је.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

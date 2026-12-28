@@ -1,0 +1,175 @@
+id: T23
+level: C1
+order: 23
+title: Зидни сат
+title_translation: Ceasul de perete
+rules: [R37, R38, R96]
+paragraphs:
+- - target: Отац нам остави кућу, дугове и један зидни сат који није радио.
+    translation: Tata ne lăsă casa, niște datorii și un ceas de perete care nu mergea.
+  - target: Кућу продадосмо, дугове вратисмо, а за сат се нико не јави.
+    translation: Casa o vândurăm, datoriile le plătirăm, iar ceasul nu-l ceru nimeni.
+  - target: Узех га ја, више из стида него из жеље, и окачих у ходнику, изнад ципела.
+    translation: Îl luai eu, mai mult de rușine decât din dorință, și îl atârnai pe hol, deasupra pantofilor.
+- - target: Казаљке су стајале на пет до четири.
+    translation: Acele stăteau la patru fără cinci.
+  - target: Мајка је тврдила да је стао оне ноћи кад се мој брат родио; тетка, да је стао кад је деда отишао у рат; отац би на то само слегао раменима и запалио цигарету.
+    translation: Mama susținea că s-a oprit în noaptea în care s-a născut fratele meu; mătușa, că s-a oprit când a plecat bunicul la război; tata doar ridica din umeri și își aprindea o țigară.
+  - target: У нашој породици истина је увек имала више верзија, а ниједног сведока.
+    translation: În familia noastră, adevărul a avut mereu mai multe versiuni și niciun martor.
+- - target: Отац је иначе ћутао о многим стварима, али о сату је ћутао нарочито упорно.
+    translation: De altfel, tata tăcea în privința multor lucruri, dar despre ceas tăcea cu deosebită încăpățânare.
+  - target: Једном сам га, као девојчица, затекла како стоји пред њим са кључем за навијање у руци.
+    translation: Odată, pe când eram fetiță, l-am găsit stând în fața lui cu cheia de întors în mână.
+  - target: „Хоћеш ли га поправити?”, упитах.
+    translation: „Ai să-l repari?”, întrebai.
+  - target: Он врати кључ у џеп, полако, као да враћа нешто туђе.
+    translation: El puse cheia înapoi în buzunar, încet, ca și cum ar fi dat înapoi ceva ce nu era al lui.
+  - target: „Неке ствари”, рече, „боље раде кад стоје.”
+    translation: „Unele lucruri”, zise, „merg mai bine când stau pe loc.”
+  - target: Дуго сам мислила да је то шала, и то једна од слабијих.
+    translation: Multă vreme am crezut că este o glumă, și încă una nu prea reușită.
+- - target: Прођоше године.
+    translation: Anii trecură.
+  - target: Деца су расла испод тог сата, мерила се уз његов оквир, гађала га лоптом.
+    translation: Copiii creșteau sub ceasul acela, se măsurau lângă rama lui, aruncau în el cu mingea.
+  - target: Кад би гости приметили да касни, одговарала сам да не касни, него чека.
+    translation: Când musafirii observau că rămâne în urmă, le răspundeam că nu rămâne în urmă, ci așteaptă.
+  - target: То би обично изазвало смех, а мене би, не знам зашто, нешто штрецнуло испод ребара.
+    translation: De obicei asta stârnea râsete, iar pe mine, nu știu de ce, mă înțepa ceva sub coaste.
+- - target: Прошле јесени доведох часовничара, старца прстију танких као игле.
+    translation: Toamna trecută adusei un ceasornicar, un bătrân cu degete subțiri ca acele.
+  - target: Он отвори сат, погледа, па извуче из механизма пресавијен папирић.
+    translation: El deschise ceasul, se uită, apoi scoase din mecanism o hârtiuță împăturită.
+  - target: „Госпођо”, рече, „овај сат није покварен. Неко га је зауставио.”
+    translation: „Doamnă”, zise, „ceasul acesta nu este stricat. Cineva l-a oprit.”
+- - target: 'На папирићу је очевим косим рукописом писало: „Кад ово нађете, сетите се да сам имао времена за вас, само нисам умео да га покажем.”'
+    translation: 'Pe hârtiuță scria, cu scrisul înclinat al tatei: „Când veți găsi asta, amintiți-vă că am avut timp pentru voi, doar că nu am știut să-l arăt.”'
+  - target: Старац се накашља, окрену главу и поче да скупља алат.
+    translation: Bătrânul își drese glasul, întoarse capul și începu să-și strângă uneltele.
+  - target: Не питах га колико сам дужна, нити он рече.
+    translation: Nu-l întrebai cât îi datorez și nici el nu spuse.
+- - target: Те вечери окупих децу и прочитах им поруку.
+    translation: În seara aceea îi adunai pe copii și le citii mesajul.
+  - target: Најмлађе упита зашто деда то није просто рекао.
+    translation: Cel mai mic întrebă de ce nu a spus bunicul asta, pur și simplu.
+  - target: 'Нисам знала одговор, па сам урадила оно што он никад није: оставила сам судове у судопери, села на под и пустила децу да причају докле год хоће.'
+    translation: 'Nu știam răspunsul, așa că am făcut ceea ce el nu făcuse niciodată: am lăsat vasele în chiuvetă, m-am așezat pe jos și i-am lăsat să povestească oricât voiau.'
+- - target: Сат и данас стоји на пет до четири.
+    translation: Ceasul stă și astăzi la patru fără cinci.
+  - target: Папирић сам вратила тамо где је био.
+    translation: Hârtiuța am pus-o la loc, acolo unde fusese.
+  - target: Само понекад, кад деца утрче у кућу и залупе вратима, учини ми се да чујем како откуцава.
+    translation: Doar uneori, când copiii intră în fugă în casă și trântesc ușa, mi se pare că îl aud ticăind.
+words:
+- form: зидни
+  lemma: зидни
+  translation: de perete
+- form: дугове
+  lemma: дуг
+  translation: datorie
+- form: стида
+  lemma: стид
+  translation: rușine
+- form: окачих
+  lemma: окачити
+  translation: a atârna
+- form: ходнику
+  lemma: ходник
+  translation: hol
+- form: казаљке
+  lemma: казаљка
+  translation: ac de ceas
+- form: слегао раменима
+  lemma: слегнути раменима
+  translation: a ridica din umeri
+- form: запалио
+  lemma: запалити
+  translation: a aprinde
+- form: сведока
+  lemma: сведок
+  translation: martor
+- form: мерила
+  lemma: мерити се
+  translation: a se măsura
+- form: оквир
+  lemma: оквир
+  translation: ramă, cadru
+- form: гађала
+  lemma: гађати
+  translation: a ținti, a arunca în
+- form: штрецнуло
+  lemma: штрецнути
+  translation: a înțepa, a tresări
+- form: ребара
+  lemma: ребро
+  translation: coastă
+- form: доведох
+  lemma: довести
+  translation: a aduce (pe cineva)
+- form: часовничара
+  lemma: часовничар
+  translation: ceasornicar
+- form: игле
+  lemma: игла
+  translation: ac
+- form: извуче
+  lemma: извући
+  translation: a scoate
+- form: пресавијен
+  lemma: пресавијен
+  translation: împăturit
+- form: зауставио
+  lemma: зауставити
+  translation: a opri
+- form: косим
+  lemma: кос
+  translation: înclinat, oblic
+- form: накашља
+  lemma: накашљати се
+  translation: a-și drege glasul
+- form: скупља
+  lemma: скупљати
+  translation: a aduna
+- form: дужна
+  lemma: дужан
+  translation: dator
+- form: залупе
+  lemma: залупити
+  translation: a trânti
+- form: откуцава
+  lemma: откуцавати
+  translation: a ticăi, a bate (despre ceas)
+- form: упорно
+  lemma: упорно
+  translation: cu încăpățânare
+- form: кључем
+  lemma: кључ
+  translation: cheie
+- form: џеп
+  lemma: џеп
+  translation: buzunar
+- form: судопери
+  lemma: судопера
+  translation: chiuvetă
+- form: пустила
+  lemma: пустити
+  translation: a lăsa, a da voie
+questions:
+- question: Зашто сат није радио?
+  choices: [Био је стар и покварен., Неко га је намерно зауставио., Деца су га разбила лоптом.]
+  answer: Неко га је намерно зауставио.
+  explanation: „Овај сат није покварен. Неко га је зауставио.” (Cineva l-a oprit înadins.)
+- question: Шта значи очева порука?
+  choices: ['Волео их је, али то није умео да покаже.', Жалио је што је купио сат., Тражио је да сат продају.]
+  answer: Волео их је, али то није умео да покаже.
+  explanation: „Имао сам времена за вас, само нисам умео да га покажем.” (Îi iubea, dar nu știa să o arate.)
+- question: Зашто приповедачица није поново покренула сат?
+  choices: [Поправка је била прескупа., Чува га као успомену на оца., Часовничар није имао алат.]
+  answer: Чува га као успомену на оца.
+  explanation: Папирић је вратила тамо где је био. (Ceasul oprit a devenit o amintire; textul nu o spune direct.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

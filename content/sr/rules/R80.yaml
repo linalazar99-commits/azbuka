@@ -1,0 +1,92 @@
+id: R80
+title: 'Cuvinte: relații, păreri și neînțelegeri'
+level: B1
+order: 63
+kind: vocabulaire
+prerequisites: [R30]
+review_status: a_relire
+glossary_terms: [reflexiv]
+explanation: |
+  Când ești de acord: **Слажем се.** (Sunt de acord.) **У праву си.** (Ai dreptate.) Când nu ești: **Не слажем се** sau, mai blând, **Нисам сигурна у то** (Nu sunt sigură de asta).
+
+  **Једно другом** înseamnă „unul altuia” pentru un bărbat și o femeie: **Помажемо једно другом.** Două femei spun **једна другој**, doi bărbați **један другом**. Multe verbe cu **се** au și ele acest sens: **Волимо се.** (Ne iubim.) **Чујемо се.** (Ne auzim.)
+forms_table:
+  caption: Relații
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['упознати, упознам', a face cunoștință cu]
+  - ['дружити се, дружим се', 'a fi prieten, a petrece timp cu']
+  - ['заљубити се, заљубим се', a se îndrăgosti]
+  - ['забављати се, забављам се', 'a se distra, a avea o relație']
+  - ['раскинути, раскинем', a se despărți]
+  - ['помирити се, помиримо се', a se împăca]
+  - ['поверити се, поверим се', a se destăinui]
+  - ['посвађати се, посвађамо се', a se certa]
+  - ['опростити, опростим', a ierta]
+  - ['подржати, подржим', a susține]
+more_tables:
+- caption: Păreri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [мишљење, părere]
+  - [став, 'atitudine, poziție']
+  - ['слагати се, слажем се', a fi de acord]
+  - ['сматрати, сматрам', a considera]
+  - ['тврдити, тврдим', a afirma]
+  - ['сумњати, сумњам', a se îndoi]
+  - ['убедити, убедим', a convinge]
+  - [у праву си, ai dreptate]
+  - ['грешити, грешим', a greși]
+  - [с једне стране, pe de o parte]
+  - [с друге стране, pe de altă parte]
+  - [зависи од, depinde de]
+- caption: Neînțelegeri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [свађа, ceartă]
+  - [неспоразум, neînțelegere]
+  - [кривица, vină]
+  - ['крив, крива', 'vinovat, vinovată']
+  - [извињење, scuză]
+  - [обећање, promisiune]
+  - [лаж, minciună (f.)]
+  - [истина, adevăr]
+  - [савет, sfat]
+  - [компромис, compromis]
+  - [разлог, motiv]
+- caption: Verbe utile
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['извинити се, извиним се', a-și cere scuze]
+  - ['обећати, обећам', a promite]
+  - ['лагати, лажем', a minți]
+  - ['саветовати, саветујем', a sfătui]
+  - ['веровати, верујем', 'a crede, a avea încredere']
+  - ['објаснити, објасним', a explica]
+  - ['прекинути, прекинем', a întrerupe]
+  - ['разумети се, разумемо се', a se înțelege]
+exceptions:
+- '**Веровати** cere dativul: **Верујем ти.** (Te cred.)'
+- '**Лагати** are forma **лажем**; nu o confunda cu **слажем се** (sunt de acord).'
+typical_errors:
+- wrong: Верујем те.
+  right: Верујем ти.
+  why: Веровати cere dativul.
+- wrong: Ја сам се слажем.
+  right: Слажем се.
+  why: Prezentul nu are nevoie de сам.
+examples:
+- target: Не слажем се с тобом, али те разумем.
+  translation: Nu sunt de acord cu tine, dar te înțeleg.
+- target: Посвађали смо се, па смо се помирили.
+  translation: Ne-am certat, apoi ne-am împăcat.
+- target: Извини, био сам само делимично у праву.
+  translation: Scuze, am avut dreptate doar parțial.
+- target: С једне стране је скупо, а с друге је корисно.
+  translation: Pe de o parte este scump, pe de altă parte este util.
+- target: Обећала ми је да ће ми рећи истину.
+  translation: Mi-a promis că îmi va spune adevărul.

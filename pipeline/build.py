@@ -23,7 +23,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from schemas_util import ROOT, errors  # noqa: E402
 
-BUNDLE_SCHEMA_VERSION = 3
+BUNDLE_SCHEMA_VERSION = 4
 CONTENT_ROOT = ROOT / "content"
 OUT_DIR = ROOT / "app" / "public" / "content"
 
@@ -55,10 +55,11 @@ def load_content(course_dir: Path) -> dict:
     exercises = []
     for p in sorted((course_dir / "exercises").glob("*.yaml")):
         exercises.extend(load_yaml(p) or [])
+    texts = [load_yaml(p) for p in sorted((course_dir / "texts").glob("*.yaml"))]
     registry_path = course_dir / "registre_ids.json"
     registry = json.loads(registry_path.read_text(encoding="utf-8")) if registry_path.exists() else None
     return {"course": course, "dir": course_dir.name, "rules": rules, "words": words, "glossary": glossary,
-            "exercises": exercises, "registry": registry}
+            "exercises": exercises, "texts": texts, "registry": registry}
 
 
 def check_registry(content: dict) -> list[str]:
@@ -67,7 +68,7 @@ def check_registry(content: dict) -> list[str]:
     if reg is None:
         return [f"content/{content.get('dir', '?')}/registre_ids.json introuvable"]
     problems = []
-    for key in ("rules", "words", "exercises"):
+    for key in ("rules", "words", "exercises", "texts"):
         known = set(reg.get(key, []))
         for item in content[key]:
             if item.get("id") not in known:
@@ -87,7 +88,7 @@ def check(content: dict) -> list[str]:
     problems += [f"langue.yaml : {m}" for m in errors("course", course)]
     if content.get("dir") and course.get("language") != content["dir"]:
         problems.append(f"langue.yaml : language « {course.get('language')} » ≠ nom du dossier « {content['dir']} »")
-    kinds = {"rules": "rule", "words": "word", "glossary": "glossary", "exercises": "exercise"}
+    kinds = {"rules": "rule", "words": "word", "glossary": "glossary", "exercises": "exercise", "texts": "text"}
     for key, schema in kinds.items():
         seen = set()
         for item in content[key]:
@@ -106,19 +107,16 @@ def check(content: dict) -> list[str]:
 
 
 def make_bundle(content: dict, now: datetime | None = None) -> dict:
-    exercises = []
-    for ex in content["exercises"]:
-        if ex["status"] != "valide":
-            continue
-        ex = copy.deepcopy(ex)
-        ex.pop("review", None)
-        exercises.append(ex)
+    def published(items: list[dict]) -> list[dict]:
+        return [{k: copy.deepcopy(v) for k, v in item.items() if k != "review"} for item in items if item["status"] == "valide"]
+
     course = content["course"]
     body = {
         "course": course,
         "rules": sorted(content["rules"], key=lambda r: r["order"]),
         "words": content["words"],
-        "exercises": exercises,
+        "exercises": published(content["exercises"]),
+        "texts": sorted(published(content["texts"]), key=lambda t: t["order"]),
         "glossary": content["glossary"],
     }
     retired = (content.get("registry") or {}).get("retired_exercise_ids", [])

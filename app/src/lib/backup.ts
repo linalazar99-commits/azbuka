@@ -28,9 +28,11 @@ function requireFields(items: unknown[], kind: string, fields: string[]) {
 /**
  * Migrations successives. Version 1 → 2 : les réponses peuvent porter `review_of` et les cartes
  * `rule_id` ; une sauvegarde v1 n'en a pas, et les cartes sont de toute façon recalculées à l'import.
+ * Version 2 → 3 : textes à lire (`readings`), vide dans une sauvegarde plus ancienne.
  */
 const MIGRATIONS: Record<number, (d: Record<string, unknown>) => Record<string, unknown>> = {
   1: (d) => ({ ...d, schema_version: 2 }),
+  2: (d) => ({ ...d, schema_version: 3, readings: [] }),
 };
 
 /** Lit et vérifie un fichier de sauvegarde ; lève une BackupError au message lisible. */
@@ -60,6 +62,7 @@ export function parseExport(text: string): ProgressExport {
   requireFields(requireArray(d, 'profiles'), 'profil', ['id', 'name', 'created_at']);
   requireFields(requireArray(d, 'answers'), 'réponse', ['id', 'profile_id', 'language', 'date', 'exercise_id', 'rule_id', 'correct']);
   requireFields(requireArray(d, 'flags'), 'signalement', ['id', 'profile_id', 'language', 'date', 'exercise_id', 'kind']);
+  requireFields(requireArray(d, 'readings'), 'texte', ['id', 'profile_id', 'language', 'date', 'text_id']);
   requireArray(d, 'cards');
   return d as unknown as ProgressExport;
 }

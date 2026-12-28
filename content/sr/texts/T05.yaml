@@ -1,0 +1,89 @@
+id: T05
+level: A1
+order: 5
+title: Викенд код баке
+title_translation: Weekend la bunica
+rules: [R14, R55]
+paragraphs:
+- - target: Прошлог викенда смо били код баке на селу.
+    translation: Weekendul trecut am fost la bunica, la țară.
+  - target: Путовали смо аутом два сата.
+    translation: Am călătorit cu mașina două ore.
+  - target: Бака нас је чекала испред куће.
+    translation: Bunica ne aștepta în fața casei.
+  - target: 'Рекла је: „Деца су порасла, а ја сам остала мала!”'
+    translation: 'A spus: „Copiii au crescut, iar eu am rămas mică!”'
+- - target: У суботу смо радили у башти.
+    translation: Sâmbătă am lucrat în grădină.
+  - target: Ја сам брала јабуке, а деда је поправљао столицу.
+    translation: Eu culegeam mere, iar bunicul repara un scaun.
+  - target: Деца су се играла са мачком.
+    translation: Copiii s-au jucat cu pisica.
+  - target: После ручка је падала киша, па смо били у кући.
+    translation: După prânz a plouat, așa că am stat în casă.
+  - target: Бака је причала старе приче.
+    translation: Bunica a spus povești vechi.
+- - target: У недељу смо јели питу од јабука.
+    translation: Duminică am mâncat plăcintă cu mere.
+  - target: Кући смо се вратили касно, уморни и срећни.
+    translation: Ne-am întors acasă târziu, obosiți și fericiți.
+  - target: У ауту је било пет кила јабука и једна мала мачка!
+    translation: În mașină erau cinci kile de mere și o pisică mică!
+words:
+- form: прошлог
+  lemma: прошли
+  translation: trecut
+- form: селу
+  lemma: село
+  translation: sat
+- form: чекала
+  lemma: чекати
+  translation: a aștepta
+- form: порасла
+  lemma: порасти
+  translation: a crește
+- form: остала
+  lemma: остати
+  translation: a rămâne
+- form: брала
+  lemma: брати
+  translation: a culege
+- form: поправљао
+  lemma: поправљати
+  translation: a repara
+- form: столицу
+  lemma: столица
+  translation: scaun
+- form: приче
+  lemma: прича
+  translation: poveste
+- form: питу
+  lemma: пита
+  translation: plăcintă
+- form: касно
+  lemma: касно
+  translation: târziu
+- form: уморни
+  lemma: уморан
+  translation: obosit
+- form: срећни
+  lemma: срећан
+  translation: fericit
+questions:
+- question: Ce făcea bunicul sâmbătă?
+  choices: [Se juca cu pisica., Repara un scaun., Culegea mere.]
+  answer: Repara un scaun.
+  explanation: Деда је поправљао столицу.
+- question: De ce au stat în casă după prânz?
+  choices: [A plouat., Erau obosiți., Era târziu.]
+  answer: A plouat.
+  explanation: После ручка је падала киша.
+- question: Ce au adus acasă?
+  choices: [Cărți vechi, Mere și o pisică, O plăcintă și un scaun]
+  answer: Mere și o pisică
+  explanation: У ауту је било пет кила јабука и једна мала мачка.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

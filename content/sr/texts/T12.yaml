@@ -1,0 +1,117 @@
+id: T12
+level: B1
+order: 12
+title: Жалба агенцији
+title_translation: O reclamație la agenție
+rules: [R79, R28]
+paragraphs:
+- - target: 'Предмет: жалба на летовање у јулу'
+    translation: 'Subiect: reclamație privind vacanța din iulie'
+  - target: Поштовани, обраћам вам се у вези са летовањем које сам код вас платила у мају.
+    translation: Stimați domni, vă scriu în legătură cu vacanța de vară pe care am plătit-o la dumneavoastră în mai.
+  - target: Нажалост, многе ствари нису биле онакве какве сте обећали.
+    translation: Din păcate, multe lucruri nu au fost așa cum ați promis.
+- - target: Као прво, у програму пише да је хотел сто метара од плаже.
+    translation: În primul rând, în program scrie că hotelul este la o sută de metri de plajă.
+  - target: У ствари, до мора смо пешачили двадесет пет минута.
+    translation: De fapt, până la mare am mers pe jos douăzeci și cinci de minute.
+  - target: Као друго, клима у соби није радила прва три дана, иако је напољу било тридесет осам степени.
+    translation: În al doilea rând, aerul condiționat din cameră nu a funcționat în primele trei zile, deși afară erau treizeci și opt de grade.
+  - target: Сваки пут кад сам звала рецепцију, говорили су ми да мајстор само што није стигао.
+    translation: De fiecare dată când sunam la recepție, îmi spuneau că meșterul trebuie să sosească dintr-o clipă în alta.
+- - target: Уз то, излет бродом, који смо посебно платили, отказан је без објашњења.
+    translation: În plus, excursia cu vaporul, pe care am plătit-o separat, a fost anulată fără explicații.
+  - target: Ваш представник нам је обећао да ћемо добити новац назад, али до данас нисмо добили ништа.
+    translation: Reprezentantul dumneavoastră ne-a promis că vom primi banii înapoi, dar până astăzi nu am primit nimic.
+- - target: Морам да кажем да је особље у ресторану било веома љубазно и да је храна била добра.
+    translation: Trebuie să spun că personalul din restaurant a fost foarte amabil și că mâncarea a fost bună.
+  - target: Ипак, сматрам да имам право на повраћај новца за излет и на умањење цене због климе која није радила.
+    translation: Totuși, consider că am dreptul la restituirea banilor pentru excursie și la o reducere a prețului, pentru că aerul condiționat nu a funcționat.
+  - target: У прилогу шаљем рачун и фотографије.
+    translation: Atașez factura și fotografiile.
+  - target: Молим вас да ми одговорите у року од петнаест дана.
+    translation: Vă rog să îmi răspundeți în termen de cincisprezece zile.
+  - target: С поштовањем, Гордана Илић
+    translation: Cu stimă, Gordana Ilić
+words:
+- form: жалба
+  lemma: жалба
+  translation: reclamație, plângere
+- form: летовање
+  lemma: летовање
+  translation: vacanță de vară
+- form: обраћам
+  lemma: обраћати се
+  translation: a se adresa
+- form: обећали
+  lemma: обећати
+  translation: a promite
+- form: пешачили
+  lemma: пешачити
+  translation: a merge pe jos
+- form: клима
+  lemma: клима
+  translation: aer condiționat, climă
+- form: напољу
+  lemma: напољу
+  translation: afară
+- form: степени
+  lemma: степен
+  translation: grad
+- form: мајстор
+  lemma: мајстор
+  translation: meșter
+- form: излет
+  lemma: излет
+  translation: excursie
+- form: бродом
+  lemma: брод
+  translation: vapor
+- form: отказан
+  lemma: отказати
+  translation: a anula
+- form: објашњења
+  lemma: објашњење
+  translation: explicație
+- form: представник
+  lemma: представник
+  translation: reprezentant
+- form: особље
+  lemma: особље
+  translation: personal
+- form: ипак
+  lemma: ипак
+  translation: totuși
+- form: сматрам
+  lemma: сматрати
+  translation: a considera
+- form: повраћај
+  lemma: повраћај
+  translation: restituire
+- form: умањење
+  lemma: умањење
+  translation: reducere, micșorare
+- form: у прилогу
+  lemma: у прилогу
+  translation: atașat, în anexă
+- form: у року од
+  lemma: у року од
+  translation: în termen de
+questions:
+- question: Шта није радило прва три дана?
+  choices: [клима, ресторан, рецепција]
+  answer: клима
+  explanation: Клима у соби није радила прва три дана. (Aerul condiționat nu a funcționat.)
+- question: Шта Гордана хвали?
+  choices: [хотел и плажу, излет бродом, особље и храну]
+  answer: особље и храну
+  explanation: Особље у ресторану било је веома љубазно, а храна добра. (Laudă personalul și mâncarea.)
+- question: Шта она тражи?
+  choices: [повраћај новца и умањење цене, ново летовање, нову собу]
+  answer: повраћај новца и умањење цене
+  explanation: Имам право на повраћај новца за излет и на умањење цене. (Cere banii înapoi și o reducere.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

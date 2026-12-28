@@ -1,0 +1,98 @@
+id: R68
+title: 'Cuvinte: la restaurant și în bucătărie'
+level: A2
+order: 45
+kind: vocabulaire
+prerequisites: [R19]
+review_status: a_relire
+glossary_terms: [infinitiv]
+explanation: |
+  La restaurant: **Да ли можемо да добијемо јеловник?** (Putem primi meniul?) **Шта препоручујете?** (Ce recomandați?)
+
+  Mâncărurile pe care le întâlnești peste tot în Serbia sunt **ћевапи** (un fel de mititei), **пљескавица** (chiftea mare la grătar), **бурек** (plăcintă cu carne sau brânză), **сарма** (sarmale) și **ајвар** (zacuscă de ardei copți).
+
+  Rețetele folosesc imperativul sau **треба** + infinitiv: **Треба додати со.** (Trebuie adăugată sare.)
+forms_table:
+  caption: La restaurant
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [предјело, aperitiv]
+  - [главно јело, fel principal]
+  - [прилог, garnitură]
+  - [дезерт, desert]
+  - [јеловник, meniu]
+  - [пиће, băutură]
+  - ['резервисати, резервишем', a rezerva]
+  - ['наручити, наручим', a comanda]
+  - ['препоручити, препоручим', a recomanda]
+  - [напојница, bacșiș]
+  - [сто за двоје, masă pentru doi]
+  - [укључено, inclus]
+more_tables:
+- caption: Mâncare sârbească
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [ћевапи, 'mici, ćevapi (pl.)']
+  - [пљескавица, chiftea la grătar]
+  - [бурек, 'burek, plăcintă']
+  - [сарма, 'sarma, sarmale']
+  - [ајвар, 'ajvar, zacuscă de ardei']
+  - [кајмак, 'smântână groasă, kajmak']
+  - [роштиљ, grătar]
+  - [пасуљ, fasole]
+  - [гибаница, plăcintă cu brânză]
+  - [ракија, rachiu]
+- caption: Ingrediente
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [брашно, făină]
+  - [уље, ulei]
+  - [путер, unt]
+  - [павлака, smântână]
+  - [квасац, drojdie]
+  - [бели лук, usturoi]
+  - [шаргарепа, morcov]
+  - [купус, varză]
+  - [сирће, oțet]
+  - [мед, miere]
+  - [орах, nucă]
+  - [зачин, condiment]
+- caption: Cum se gătește
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['кувати, кувам', 'a fierbe, a găti']
+  - ['пржити, пржим', a prăji]
+  - ['пећи, печем', a coace]
+  - ['сећи, сечем', a tăia]
+  - ['мешати, мешам', a amesteca]
+  - ['додати, додам', a adăuga]
+  - ['љут, љута', iute]
+  - ['слан, слана', 'sărat, sărată']
+  - ['сладак, слатка', dulce]
+  - ['кисео, кисела', 'acru, acră']
+  - ['свеж, свежа', 'proaspăt, proaspătă']
+exceptions:
+- '**Љут** înseamnă „iute” la mâncare, dar „supărat” la oameni: **Љут сам.** (Sunt supărat.)'
+- '**Лук** este ceapa, iar **бели лук** este usturoiul.'
+typical_errors:
+- wrong: Желим да наручити супу.
+  right: Желим да наручим супу.
+  why: După да vine prezentul, nu infinitivul.
+- wrong: Супа је слан.
+  right: Супа је слана.
+  why: Супа este feminin.
+examples:
+- target: Имамо резервацију за четири особе.
+  translation: Avem o rezervare pentru patru persoane.
+- target: За предјело ћу узети ајвар и сир.
+  translation: La aperitiv voi lua ajvar și brânză.
+- target: Да ли је ово јело љуто?
+  translation: Mâncarea aceasta este iute?
+- target: Исеци лук и пржи га пет минута.
+  translation: Taie ceapa și prăjește-o cinci minute.
+- target: Све је било укусно, хвала!
+  translation: Totul a fost gustos, mulțumim!

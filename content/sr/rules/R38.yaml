@@ -1,9 +1,9 @@
 id: R38
 title: 'Timpurile povestirii: био је отишао, дошао би, беше'
 level: C1
-order: 38
+order: 82
 prerequisites: [R14, R27, R37]
-review_status: a_relire
+review_status: valide
 glossary_terms: [mai_mult_ca_perfect, imperfect, aorist]
 explanation: |
   Un povestitor sârb nu folosește un singur trecut. El schimbă timpul ca să schimbe **ritmul**.

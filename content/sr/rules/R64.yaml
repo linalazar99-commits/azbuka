@@ -1,0 +1,105 @@
+id: R64
+title: 'Cuvinte: vremea, natura și animalele'
+level: A2
+order: 41
+kind: vocabulaire
+prerequisites: [R22]
+review_status: a_relire
+glossary_terms: [comparativ]
+explanation: |
+  Prognoza meteo folosește mult viitorul: **Сутра ће бити облачно.** (Mâine va fi înnorat.) Cuvintele despre vreme în **-о** nu se schimbă: **ветровито је**, **сунчано је**.
+
+  Temperatura se spune cu **степен**: **један степен**, **два степена**, **двадесет степени**. „Minus” este **минус**.
+
+  Comparația ajută des aici: **топлије него јуче** (mai cald decât ieri).
+forms_table:
+  caption: Prognoza
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [временска прогноза, prognoza meteo]
+  - [сунчано, însorit]
+  - [облачно, înnorat]
+  - [ветровито, cu vânt]
+  - [кишовито, ploios]
+  - [влажно, umed]
+  - [магла, ceață]
+  - [олуја, furtună]
+  - [муња, fulger]
+  - [гром, 'trăsnet, tunet']
+  - [лед, gheață]
+  - [степен, grad]
+  - [мраз, ger]
+  - [врућина, 'caniculă, căldură']
+  - [поплава, inundație]
+more_tables:
+- caption: Natură
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [природа, natură]
+  - ['дрво, дрвеће', 'copac, copaci']
+  - ['лист, лишће', 'frunză, frunze']
+  - ['цвет, цвеће', 'floare, flori']
+  - [трава, iarbă]
+  - [шума, pădure]
+  - [поље, câmp]
+  - [брдо, deal]
+  - [планина, munte]
+  - [камен, piatră]
+  - [обала, 'mal, țărm']
+  - [небо, cer]
+  - [звезда, stea]
+  - [месец, lună]
+  - [ваздух, aer]
+- caption: Animale
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [животиња, animal]
+  - ['пас, пси', 'câine, câini']
+  - [мачка, pisică]
+  - [птица, pasăre]
+  - [крава, vacă]
+  - [овца, oaie]
+  - [свиња, porc]
+  - [кокошка, găină]
+  - [коњ, cal]
+  - [зец, iepure]
+  - [вук, lup]
+  - [медвед, urs]
+  - [змија, șarpe]
+  - [пчела, albină]
+  - [комарац, țânțar]
+  - [кућни љубимац, animal de companie]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['дувати, дува', a bate (vântul)]
+  - ['падати, пада', a cădea]
+  - ['расти, расте', a crește]
+  - ['чувати, чувам', 'a păzi, a avea grijă de']
+  - ['хранити, храним', a hrăni]
+  - ['шетати пса, шетам пса', a plimba câinele]
+exceptions:
+- '**Дрвеће**, **лишће** și **цвеће** sunt la singular, deși înseamnă mai multe: **Цвеће је лепо.**'
+- '**Месец** înseamnă și „lună” din calendar, și „luna” de pe cer.'
+typical_errors:
+- wrong: Цвеће су лепа.
+  right: Цвеће је лепо.
+  why: Цвеће este un cuvânt la singular.
+- wrong: Два степени.
+  right: Два степена.
+  why: După 2, 3, 4 pui степена, iar după 5 степени.
+examples:
+- target: Сутра ће бити сунчано и топло.
+  translation: Mâine va fi însorit și cald.
+- target: Напољу је минус пет степени.
+  translation: Afară sunt minus cinci grade.
+- target: Дува јак ветар.
+  translation: Bate un vânt puternic.
+- target: Имамо пса и две мачке.
+  translation: Avem un câine și două pisici.
+- target: У јесен лишће постаје жуто и црвено.
+  translation: Toamna frunzele devin galbene și roșii.

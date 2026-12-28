@@ -1,0 +1,572 @@
+# Exercices de la règle R11.
+- id: E00420
+  rule_id: R11
+  word_ids: [W0134, W0152, W0034]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Столови су нови.
+  translation: Mesele sunt noi.
+  prompt: Столови су ___.
+  choices: [нов, нове, нови]
+  accepted_answers: [нови]
+  explanation: 'Столови este masculin la plural: нови.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00421
+  rule_id: R11
+  word_ids: [W0073, W0063]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Жене раде.
+  translation: Femeile lucrează.
+  prompt: ___ раде.
+  choices: [Жену, Жена, Жене]
+  accepted_answers: [Жене]
+  explanation: 'Verbul раде este la plural, deci și subiectul: жене.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00422
+  rule_id: R11
+  word_ids: [W0251, W0199]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Студенти уче.
+  translation: Studenții învață.
+  prompt: ___ уче.
+  choices: [Студенте, Студент, Студенти]
+  accepted_answers: [Студенти]
+  explanation: 'Pluralul masculin se termină în -и: студенти.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00423
+  rule_id: R11
+  word_ids: [W0254, W0152, W0256]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Врата су отворена.
+  translation: Ușa este deschisă.
+  prompt: Врата су ___.
+  choices: [отворени, отворен, отворена]
+  accepted_answers: [отворена]
+  explanation: 'Врата este neutru și are doar plural: отворена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00424
+  rule_id: R11
+  word_ids: [W0056, W0152, W0060]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Деца су мала.
+  translation: Copiii sunt mici.
+  prompt: Деца су ___.
+  choices: [мали, мале, мала]
+  accepted_answers: [мала]
+  explanation: Cu деца, adjectivul se termină în -а, iar verbul este la plural.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00425
+  rule_id: R11
+  word_ids: [W0234, W0240]
+  type: choix_multiple
+  instruction: Alege forma pentru „mai multe”.
+  target: Купујем јабуке.
+  translation: Cumpăr mere.
+  prompt: Купујем ___.
+  choices: [јабуку, јабука, јабуке]
+  accepted_answers: [јабуке]
+  explanation: 'Pluralul femininului se termină în -е: јабуке.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00426
+  rule_id: R11
+  word_ids: [W0252, W0100]
+  type: phrase_a_trou
+  instruction: Pune ученик la plural.
+  target: Ученици читају.
+  translation: Elevii citesc.
+  prompt: ___ читају.
+  accepted_answers: [Ученици]
+  explanation: 'Înainte de -и, к devine ц: ученици.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00427
+  rule_id: R11
+  word_ids: [W0065, W0152, W0253]
+  type: phrase_a_trou
+  instruction: Pune кључ la plural.
+  target: Где су кључеви?
+  translation: Unde sunt cheile?
+  prompt: Где су ___?
+  accepted_answers: [кључеви]
+  explanation: 'Multe cuvinte scurte la masculin primesc -еви sau -ови: кључеви.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00428
+  rule_id: R11
+  word_ids: [W0124, W0152, W0009, W0137]
+  type: phrase_a_trou
+  instruction: Pune син la plural.
+  target: Ово су моји синови.
+  translation: Aceștia sunt fiii mei.
+  prompt: Ово су моји ___.
+  accepted_answers: [синови]
+  explanation: 'Cuvintele scurte la masculin primesc adesea -ови: синови.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00429
+  rule_id: R11
+  word_ids: [W0255, W0152, W0059]
+  type: phrase_a_trou
+  instruction: Completează cu леп la forma potrivită.
+  target: Панталоне су лепе.
+  translation: Pantalonii sunt frumoși.
+  prompt: Панталоне су ___.
+  accepted_answers: [лепе]
+  explanation: 'Панталоне este feminin la plural: лепе.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00430
+  rule_id: R11
+  word_ids: [W0067, W0152, W0061]
+  type: phrase_a_trou
+  instruction: Pune град la plural.
+  target: Градови су велики.
+  translation: Orașele sunt mari.
+  prompt: ___ су велики.
+  accepted_answers: [Градови]
+  explanation: 'Cuvintele scurte la masculin primesc adesea -ови: градови.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00431
+  rule_id: R11
+  word_ids: [W0009, W0028, W0198, W0036]
+  type: phrase_a_trou
+  instruction: Pune сестра la plural.
+  target: Моје сестре живе ту.
+  translation: Surorile mele locuiesc aici.
+  prompt: Моје ___ живе ту.
+  accepted_answers: [сестре]
+  explanation: 'Pluralul femininului se termină în -е: сестре.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00432
+  rule_id: R11
+  word_ids: [W0114, W0235]
+  type: phrase_a_trou
+  instruction: Pune пријатељ la plural.
+  target: Пријатељи чекају.
+  translation: Prietenii așteaptă.
+  prompt: ___ чекају.
+  accepted_answers: [Пријатељи]
+  explanation: 'Pluralul masculin se termină în -и: пријатељи.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00433
+  rule_id: R11
+  word_ids: [W0125, W0253, W0152, W0036]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Cheile tale sunt aici”.
+  target: Твоји кључеви су ту.
+  translation: Cheile tale sunt aici.
+  tokens: [Твоји, кључеви, су, ту]
+  accepted_answers: [Твоји кључеви су ту., Ту су твоји кључеви.]
+  explanation: 'Кључ este masculin în sârbă: твоји кључеви.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00434
+  rule_id: R11
+  word_ids: [W0251, W0199, W0171]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Studenții învață sârba”.
+  target: Студенти уче српски.
+  translation: Studenții învață sârba.
+  tokens: [Студенти, уче, српски]
+  accepted_answers: [Студенти уче српски., Српски уче студенти.]
+  explanation: Subiectul este la plural, deci verbul este уче.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00435
+  rule_id: R11
+  word_ids: [W0009, W0056, W0197, W0241]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Copiilor mei le place înghețata”.
+  target: Моја деца воле сладолед.
+  translation: Copiilor mei le place înghețata.
+  tokens: [Моја, деца, воле, сладолед]
+  accepted_answers: [Моја деца воле сладолед., Сладолед воле моја деца.]
+  explanation: 'Деца cere моја, dar verbul este la plural: воле.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00436
+  rule_id: R11
+  word_ids: [W0040, W0158, W0152, W0254, W0256]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Este deschisă ușa?”.
+  target: Да ли су врата отворена?
+  translation: Este deschisă ușa?
+  tokens: [Да, ли, су, врата, отворена]
+  accepted_answers: ['Да ли су врата отворена?', 'Да ли су отворена врата?']
+  explanation: 'Врата are doar plural: врата су.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00437
+  rule_id: R11
+  word_ids: [W0117, W0152, W0034]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Књиге су нове.
+  translation: Cărțile sunt noi.
+  accepted_answers: [Књиге су нове., Нове су књиге.]
+  explanation: 'Feminin plural: књиге, нове.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00438
+  rule_id: R11
+  word_ids: [W0232, W0180, W0028]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Имам две сестре.
+  translation: Am două surori.
+  accepted_answers: [Имам две сестре., Ја имам две сестре.]
+  explanation: 'La feminin, „două” se spune две: две сестре.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00439
+  rule_id: R11
+  word_ids: [W0065, W0152, W0056]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Где су деца?
+  translation: Unde sunt copiii?
+  accepted_answers: ['Где су деца?']
+  explanation: 'Cu деца, verbul este la plural: су.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00440
+  rule_id: R11
+  word_ids: [W0252, W0152, W0036]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ученици нису ту.
+  translation: Elevii nu sunt aici.
+  accepted_answers: [Ученици нису ту., Ученици нису овде., Ђаци нису ту., Ђаци нису овде.]
+  explanation: 'Plural: ученици, нису.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00441
+  rule_id: R11
+  word_ids: [W0234, W0255]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Купујем панталоне.
+  translation: Cumpăr pantaloni.
+  accepted_answers: [Купујем панталоне., Ја купујем панталоне.]
+  explanation: Панталоне are doar plural.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00442
+  rule_id: R11
+  word_ids: [W0094, W0235]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Људи чекају.
+  translation: Oamenii așteaptă.
+  accepted_answers: [Oamenii așteaptă., Lumea așteaptă.]
+  explanation: Људи este pluralul lui човек.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00443
+  rule_id: R11
+  word_ids: [W0125, W0014, W0152, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Твоје очи су лепе.
+  translation: Ochii tăi sunt frumoși.
+  accepted_answers: [Ochii tăi sunt frumoși.]
+  explanation: 'Очи este pluralul lui око și se poartă ca un feminin: твоје, лепе.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00444
+  rule_id: R11
+  word_ids: [W0009, W0142, W0152, W0159, W0107]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Моји родитељи су код куће.
+  translation: Părinții mei sunt acasă.
+  accepted_answers: [Părinții mei sunt acasă.]
+  explanation: Родитељи este pluralul lui родитељ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00445
+  rule_id: R11
+  word_ids: [W0125, W0028, W0232, W0097]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Твоје сестре имају мачке.
+  translation: Surorile tale au pisici.
+  accepted_answers: [Surorile tale au pisici.]
+  explanation: 'La plural, femininul are aceeași formă la nominativ și la acuzativ: мачке.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00446
+  rule_id: R11
+  word_ids: [W0107, W0152, W0035]
+  type: transformation
+  instruction: Pune propoziția la plural.
+  target: Куће су старе.
+  translation: Casele sunt vechi.
+  prompt: Кућа је стара.
+  accepted_answers: [Куће су старе.]
+  explanation: 'Se schimbă tot: куће, су, старе.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00447
+  rule_id: R11
+  word_ids: [W0251, W0152, W0161]
+  type: transformation
+  instruction: Pune propoziția la plural.
+  target: Студенти су уморни.
+  translation: Studenții sunt obosiți.
+  prompt: Студент је уморан.
+  accepted_answers: [Студенти су уморни.]
+  explanation: 'Se schimbă tot; а din уморан dispare: уморни.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00448
+  rule_id: R11
+  word_ids: [W0056, W0062]
+  type: transformation
+  instruction: Pune propoziția la plural.
+  target: Деца спавају.
+  translation: Copiii dorm.
+  prompt: Дете спава.
+  accepted_answers: [Деца спавају.]
+  explanation: 'Дете are un plural aparte: деца.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00449
+  rule_id: R11
+  word_ids: [W0253, W0152, W0060]
+  type: transformation
+  instruction: Pune propoziția la plural.
+  target: Кључеви су мали.
+  translation: Cheile sunt mici.
+  prompt: Кључ је мали.
+  accepted_answers: [Кључеви су мали.]
+  explanation: Кључ face pluralul кључеви; мали rămâne la fel.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00450
+  rule_id: R11
+  word_ids: [W0252, W0199]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Ученици уче.
+  translation: Elevii învață.
+  choices: [Ученици уче., Ученик учи., Студенти уче.]
+  accepted_answers: [Ученици уче.]
+  explanation: Ученици este pluralul lui ученик.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00451
+  rule_id: R11
+  word_ids: [W0253, W0152, W0036]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Кључеви су ту.
+  translation: Cheile sunt aici.
+  choices: [Кључ је ту., Кључеви су ту., Књиге су ту.]
+  accepted_answers: [Кључеви су ту.]
+  explanation: Кључеви este pluralul lui кључ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00452
+  rule_id: R11
+  word_ids: [W0255, W0152, W0034]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Панталоне су нове.
+  translation: Pantalonii sunt noi.
+  choices: [Панталоне су нове., Панталоне су старе., Јабуке су нове.]
+  accepted_answers: [Панталоне су нове.]
+  explanation: Панталоне are doar plural.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00453
+  rule_id: R11
+  word_ids: [W0254, W0152, W0256]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Врата су отворена.
+  translation: Ușa este deschisă.
+  accepted_answers: [Врата су отворена.]
+  explanation: 'Врата are doar plural: су отворена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00454
+  rule_id: R11
+  word_ids: [W0251, W0202, W0080]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Студенти пију кафу.
+  translation: Studenții beau cafea.
+  accepted_answers: [Студенти пију кафу.]
+  explanation: Пију este forma pentru „ei”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00455
+  rule_id: R11
+  word_ids: [W0009, W0028, W0063]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Моје сестре раде.
+  translation: Surorile mele lucrează.
+  choices: [Моји синови раде., Моја сестра ради., Моје сестре раде.]
+  accepted_answers: [Моје сестре раде.]
+  explanation: Pluralul lui моја сестра este моје сестре.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

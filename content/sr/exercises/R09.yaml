@@ -1,0 +1,587 @@
+# Exercices de la règle R09.
+- id: E00350
+  rule_id: R09
+  word_ids: [W0005, W0063, W0189]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ја радим данас.
+  translation: Eu lucrez astăzi.
+  prompt: Ја ___ данас.
+  choices: [радим, ради, радиш]
+  accepted_answers: [радим]
+  explanation: 'Cu ја, verbul se termină în -м: радим.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00351
+  rule_id: R09
+  word_ids: [W0154, W0199, W0171]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ми учимо српски.
+  translation: Noi învățăm sârba.
+  prompt: Ми ___ српски.
+  choices: [уче, учите, учимо]
+  accepted_answers: [учимо]
+  explanation: 'Cu ми, verbul se termină în -мо: учимо.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00352
+  rule_id: R09
+  word_ids: [W0156, W0202, W0093]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Они пију чај.
+  translation: Ei beau ceai.
+  prompt: Они ___ чај.
+  choices: [пију, пије, пијемо]
+  accepted_answers: [пију]
+  explanation: Пити are forma пију la „ei”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00353
+  rule_id: R09
+  word_ids: [W0040, W0158, W0155, W0204]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Да ли ви разумете?
+  translation: Voi înțelegeți?
+  prompt: Да ли ви ___?
+  choices: [разумемо, разумете, разумеју]
+  accepted_answers: [разумете]
+  explanation: 'Cu ви, verbul se termină în -те: разумете.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00354
+  rule_id: R09
+  word_ids: [W0001, W0041, W0002, W0062]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Мама и тата спавају.
+  translation: Mama și tata dorm.
+  prompt: Мама и тата ___.
+  choices: [спава, спавају, спаваш]
+  accepted_answers: [спавају]
+  explanation: 'Sunt două persoane: спавају.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00355
+  rule_id: R09
+  word_ids: [W0153, W0200, W0173]
+  type: phrase_a_trou
+  instruction: Completează cu говорити la „tu”.
+  target: Ти говориш енглески.
+  translation: Tu vorbești engleza.
+  prompt: Ти ___ енглески.
+  accepted_answers: [говориш]
+  explanation: 'Cu ти, verbul se termină în -ш: говориш.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00356
+  rule_id: R09
+  word_ids: [W0005, W0039, W0206, W0031]
+  type: phrase_a_trou
+  instruction: Completează cu моћи la „eu”.
+  target: Ја не могу сутра.
+  translation: Eu nu pot mâine.
+  prompt: Ја не ___ сутра.
+  accepted_answers: [могу]
+  explanation: 'Моћи este neregulat: ја могу, ти можеш.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00357
+  rule_id: R09
+  word_ids: [W0065, W0155, W0198]
+  type: phrase_a_trou
+  instruction: Completează cu живети la „voi”.
+  target: Где ви живите?
+  translation: Unde locuiți voi?
+  prompt: Где ви ___?
+  accepted_answers: [живите]
+  explanation: 'Cu ви, verbul se termină în -те: живите.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00358
+  rule_id: R09
+  word_ids: [W0156, W0203, W0110]
+  type: phrase_a_trou
+  instruction: Completează cu јести la „ei”.
+  target: Они једу воће.
+  translation: Ei mănâncă fructe.
+  prompt: Они ___ воће.
+  accepted_answers: [једу]
+  explanation: 'La prezent: ја једем. La „ei”, finalul este -у: они једу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00359
+  rule_id: R09
+  word_ids: [W0177, W0197, W0052]
+  type: phrase_a_trou
+  instruction: Completează cu волети la „el”.
+  target: Марко воли млеко.
+  translation: Lui Marko îi place laptele.
+  prompt: Марко ___ млеко.
+  accepted_answers: [воли]
+  explanation: 'La „el”, verbul nu primește nicio terminație: воли.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00360
+  rule_id: R09
+  word_ids: [W0207, W0202, W0023]
+  type: phrase_a_trou
+  instruction: Completează cu пити la „eu”.
+  target: Ујутру пијем сок.
+  translation: Dimineața beau suc.
+  prompt: Ујутру ___ сок.
+  accepted_answers: [пијем]
+  explanation: 'Пити are la prezent rădăcina пије-: ја пијем.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00361
+  rule_id: R09
+  word_ids: [W0154, W0201, W0031]
+  type: phrase_a_trou
+  instruction: Completează cu ићи la „noi”.
+  target: Ми идемо сутра.
+  translation: Noi mergem mâine.
+  prompt: Ми ___ сутра.
+  accepted_answers: [идемо]
+  explanation: 'Ићи are la prezent rădăcina иде-: ми идемо.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00362
+  rule_id: R09
+  word_ids: [W0005, W0039, W0204, W0171]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Eu nu înțeleg sârba”.
+  target: Ја не разумем српски.
+  translation: Eu nu înțeleg sârba.
+  tokens: [Ја, не, разумем, српски]
+  accepted_answers: [Ја не разумем српски., Српски ја не разумем., Не разумем ја српски., Ја српски не разумем.]
+  explanation: Не stă imediat înaintea verbului.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00363
+  rule_id: R09
+  word_ids: [W0040, W0158, W0196, W0065, W0008, W0165]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Știi unde este Ana?”.
+  target: Да ли знаш где је Ана?
+  translation: Știi unde este Ana?
+  tokens: [Да, ли, знаш, где, је, Ана]
+  accepted_answers: ['Да ли знаш где је Ана?']
+  explanation: Forma scurtă је vine imediat după где.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00364
+  rule_id: R09
+  word_ids: [W0009, W0138, W0199, W0173]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Fiica mea învață engleza”.
+  target: Моја ћерка учи енглески.
+  translation: Fiica mea învață engleza.
+  tokens: [Моја, ћерка, учи, енглески]
+  accepted_answers: [Моја ћерка учи енглески., Енглески учи моја ћерка., Моја ћерка енглески учи.]
+  explanation: La „ea”, verbul este учи.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00365
+  rule_id: R09
+  word_ids: [W0165, W0041, W0177, W0199, W0171]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Ana și Marko învață sârba”.
+  target: Ана и Марко уче српски.
+  translation: Ana și Marko învață sârba.
+  tokens: [Ана, и, Марко, уче, српски]
+  accepted_answers: [Ана и Марко уче српски., Марко и Ана уче српски., Српски уче Ана и Марко., Српски уче Марко и Ана., Ана и Марко српски уче., Марко и Ана српски уче.]
+  explanation: 'Sunt două persoane: уче.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00366
+  rule_id: R09
+  word_ids: [W0200, W0172]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Говорим румунски.
+  translation: Vorbesc românește.
+  accepted_answers: [Говорим румунски., Ја говорим румунски.]
+  explanation: Finalul -м arată „eu”, deci ја nu este obligatoriu.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00367
+  rule_id: R09
+  word_ids: [W0039, W0203, W0024]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Не једем месо.
+  translation: Nu mănânc carne.
+  accepted_answers: [Не једем месо., Ја не једем месо., Месо не једем.]
+  explanation: Не stă înaintea verbului.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00368
+  rule_id: R09
+  word_ids: [W0085, W0063, W0031]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Шта радиш сутра?
+  translation: Ce faci mâine?
+  accepted_answers: ['Шта радиш сутра?', 'Шта ти радиш сутра?', 'Шта сутра радиш?']
+  explanation: Радити înseamnă și „a lucra”, și „a face”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00369
+  rule_id: R09
+  word_ids: [W0156, W0063, W0189]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Они раде данас.
+  translation: Ei lucrează astăzi.
+  accepted_answers: [Они раде данас., Раде данас., Данас раде., Они данас раде., Данас они раде.]
+  explanation: La „ei”, радити devine раде.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00370
+  rule_id: R09
+  word_ids: [W0197, W0051, W0041, W0053]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Волим хлеб и сир.
+  translation: Îmi plac pâinea și brânza.
+  accepted_answers: [Волим хлеб и сир., Ја волим хлеб и сир., Волим сир и хлеб., Ја волим сир и хлеб.]
+  explanation: 'Волети are ca subiect persoana: волим înseamnă „îmi place”.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00371
+  rule_id: R09
+  word_ids: [W0065, W0198]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Где живиш?
+  translation: Unde locuiești?
+  accepted_answers: ['Unde locuiești?', 'Unde trăiești?', 'Unde locuiești tu?', 'Unde stai?', 'Tu unde locuiești?', 'Unde trăiești tu?', 'Unde stai tu?']
+  explanation: Finalul -ш arată „tu”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00372
+  rule_id: R09
+  word_ids: [W0009, W0056, W0039, W0062, W0207]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Моје дете не спава ујутру.
+  translation: Copilul meu nu doarme dimineața.
+  accepted_answers: [Copilul meu nu doarme dimineața., Dimineața copilul meu nu doarme., Copilul meu dimineața nu doarme.]
+  explanation: Не stă înaintea verbului.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00373
+  rule_id: R09
+  word_ids: [W0039, W0196, W0006, W0008, W0007]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Не знам ко је то.
+  translation: Nu știu cine este acela.
+  accepted_answers: [Nu știu cine este acela., Nu știu cine e acela., Nu știu cine este., Nu știu cine e., Nu știu cine este aceea., Nu știu cine e aceea., Nu știu cine este acesta., Nu știu cine e acesta.,
+    Nu știu cine este ăsta., Nu știu cine e ăsta., Nu știu cine este aceasta., Nu știu cine e aceasta., Nu știu cine este asta., Nu știu cine e asta.]
+  explanation: То rămâne la fel pentru orice persoană.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00374
+  rule_id: R09
+  word_ids: [W0037, W0205, W0160, W0038, W0100]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Он пише, а она чита.
+  translation: El scrie, iar ea citește.
+  accepted_answers: ['El scrie, iar ea citește.', 'El scrie, dar ea citește.', El scrie și ea citește.]
+  explanation: Писати are la prezent пише.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00375
+  rule_id: R09
+  word_ids: [W0154, W0205]
+  type: transformation
+  instruction: Schimbă persoana.
+  target: Ми пишемо.
+  translation: Noi scriem.
+  prompt: Ја пишем. (ми)
+  accepted_answers: [Ми пишемо., Пишемо.]
+  explanation: Cu ми, verbul se termină în -мо.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00376
+  rule_id: R09
+  word_ids: [W0156, W0196]
+  type: transformation
+  instruction: Schimbă persoana.
+  target: Они знају.
+  translation: Ei știu.
+  prompt: Она зна. (они)
+  accepted_answers: [Они знају., Знају.]
+  explanation: 'Verbele în -а- primesc la „ei” finalul -ају: знају.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00377
+  rule_id: R09
+  word_ids: [W0155, W0203, W0051]
+  type: transformation
+  instruction: Schimbă persoana.
+  target: Ви једете хлеб.
+  translation: Voi mâncați pâine.
+  prompt: Ти једеш хлеб. (ви)
+  accepted_answers: [Ви једете хлеб., Једете хлеб.]
+  explanation: Cu ви, verbul se termină în -те.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00378
+  rule_id: R09
+  word_ids: [W0207, W0202, W0093]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Ујутру пијем чај.
+  translation: Dimineața beau ceai.
+  choices: [Ујутру пијеш чај., Ујутру једем хлеб., Ујутру пијем чај.]
+  accepted_answers: [Ујутру пијем чај.]
+  explanation: Пијем este „eu”, пијеш este „tu”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00379
+  rule_id: R09
+  word_ids: [W0038, W0205, W0041, W0199]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Она пише и учи.
+  translation: Ea scrie și învață.
+  choices: [Она чита и учи., Она пише и учи., Он пише и ради.]
+  accepted_answers: [Она пише и учи.]
+  explanation: Пише vine de la писати.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00380
+  rule_id: R09
+  word_ids: [W0206, W0031]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Могу сутра.
+  translation: Pot mâine.
+  choices: [Може сутра., Могу сутра., Идем сутра.]
+  accepted_answers: [Могу сутра.]
+  explanation: Могу este „eu pot”, може „el poate”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00381
+  rule_id: R09
+  word_ids: [W0065, W0201]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Где идеш?
+  translation: Unde mergi?
+  choices: ['Где радиш?', 'Где идеш?', 'Где живиш?']
+  accepted_answers: ['Где идеш?']
+  explanation: Идеш vine de la ићи (a merge). În limba îngrijită se spune și Куда идеш?
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00382
+  rule_id: R09
+  word_ids: [W0039, W0196, W0204]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Не знам, не разумем.
+  translation: Nu știu, nu înțeleg.
+  accepted_answers: ['Не знам, не разумем.']
+  explanation: Не se scrie separat de verb.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00383
+  rule_id: R09
+  word_ids: [W0200, W0171]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Говорим српски.
+  translation: Vorbesc sârbește.
+  accepted_answers: [Говорим српски.]
+  explanation: Numele limbii se scrie cu literă mică.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00384
+  rule_id: R09
+  word_ids: [W0203, W0013]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Једем јаје.
+  translation: Mănânc un ou.
+  accepted_answers: [Једем јаје.]
+  explanation: 'Sunetul „ie” se scrie cu ј și е: једем, јаје.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00385
+  rule_id: R09
+  word_ids: [W0198, W0036]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Живимо ту.
+  translation: Locuim aici.
+  choices: [Једемо ту., Живимо ту., Живите ту.]
+  accepted_answers: [Живимо ту.]
+  explanation: Finalul -мо arată „noi”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00386
+  rule_id: R09
+  word_ids: [W0038, W0197, W0110]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Она воли воће.
+  translation: Ei îi plac fructele.
+  choices: [Она једе воће., Она воли воће., Она воли вино.]
+  accepted_answers: [Она воли воће.]
+  explanation: Воли este „ei îi place”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

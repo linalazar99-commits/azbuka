@@ -1,5 +1,5 @@
 /** Données de progression (miroir de schemas/answer.schema.json et progress-export.schema.json). */
-import type { ErrorType, ExerciseId, RuleId } from '../content/types';
+import type { ErrorType, ExerciseId, RuleId, TextId } from '../content/types';
 
 export interface Profile {
   id: string;
@@ -45,6 +45,21 @@ export interface StoredCard {
   };
 }
 
+/** Travail sur un texte : les questions, ou une série de mots (un enregistrement à chaque fois). */
+export interface ReadingRecord {
+  id: string;
+  profile_id: string;
+  language: string;
+  date: string;
+  text_id: TextId;
+  /** Questions de compréhension : justes sur total. */
+  questions?: { right: number; total: number };
+  /** Mots (forme du dictionnaire) trouvés du premier coup. */
+  known?: string[];
+  /** Mots manqués, à revoir en priorité. */
+  missed?: string[];
+}
+
 /** Fichier de sauvegarde (schemas/progress-export.schema.json). */
 export interface ProgressExport {
   format: 'freelingo-progress';
@@ -56,6 +71,7 @@ export interface ProgressExport {
   answers: AnswerRecord[];
   cards: StoredCard[];
   flags: FlagRecord[];
+  readings: ReadingRecord[];
 }
 
 /** Ce qu'un import a changé. */
@@ -88,7 +104,7 @@ export interface ProgressStore {
   /** Premier profil existant, ou un profil créé s'il n'y en a aucun. */
   ensureProfile(defaultName: string): Promise<Profile>;
   renameProfile(id: string, name: string): Promise<void>;
-  /** Supprime le profil et toute sa progression (réponses, cartes, signalements). */
+  /** Supprime le profil et toute sa progression (réponses, cartes, signalements, textes). */
   deleteProfile(id: string): Promise<void>;
 
   recordAnswer(answer: AnswerRecord): Promise<void>;
@@ -101,12 +117,16 @@ export interface ProgressStore {
   addFlag(flag: FlagRecord): Promise<void>;
   listFlags(profileId: string, language: string): Promise<FlagRecord[]>;
 
+  /** Travail sur les textes à lire. */
+  addReading(reading: ReadingRecord): Promise<void>;
+  listReadings(profileId: string, language: string): Promise<ReadingRecord[]>;
+
   /** Toute la progression de l'appareil (tous les profils, toutes les langues). */
   exportAll(meta?: { app_version?: string; content_version?: string }): Promise<ProgressExport>;
   /** Note la date du dernier export sur ces profils. */
   markExported(profileIds: string[], date: string): Promise<void>;
   /**
-   * Fusionne une sauvegarde : profils, réponses et signalements sont ajoutés ou remplacés par id,
+   * Fusionne une sauvegarde : profils, réponses, signalements et textes sont ajoutés ou remplacés par id,
    * puis les cartes des profils concernés sont recalculées. Rien d'autre n'est effacé.
    */
   importAll(data: ProgressExport): Promise<ImportSummary>;

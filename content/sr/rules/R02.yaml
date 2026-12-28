@@ -2,6 +2,7 @@ id: R02
 title: "Alfabetul 2: В Н Р С У Х, literele-capcană"
 level: A1
 order: 2
+kind: alphabet
 prerequisites: [R01]
 review_status: valide
 letters: [В, Н, Р, С, У, Х]

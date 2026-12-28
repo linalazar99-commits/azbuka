@@ -99,6 +99,8 @@ describe('progression, version 2 (cartes FSRS)', () => {
     await s.recordAnswer(ans(p.id, 'E00002', '2026-12-02T10:00:00Z', false));
     await s.recordAnswer(ans(p.id, 'E00009', '2026-12-04T10:00:00Z', true, { review_of: 'E00001', hint_used: true }));
     await s.addFlag({ id: 'f1', profile_id: p.id, language: 'ro', date: '2026-12-02T10:01:00Z', exercise_id: 'E00002', kind: 'contestation', answer: 'x' });
+    await s.addReading({ id: 't1', profile_id: p.id, language: 'ro', date: '2026-12-02T11:00:00Z', text_id: 'T01', questions: { right: 2, total: 3 } });
+    await s.addReading({ id: 't2', profile_id: p.id, language: 'ro', date: '2026-12-02T11:05:00Z', text_id: 'T01', known: ['муж'], missed: ['син'] });
     await s.markExported([p.id], '2026-12-05T10:00:00Z');
     const data = await s.exportAll({ content_version: 'abc' });
 
@@ -116,6 +118,9 @@ describe('progression, version 2 (cartes FSRS)', () => {
     const twice = await other.importAll(parseExport(JSON.stringify(data)));
     expect(twice.newAnswers).toBe(0);
     expect(await other.listAnswers(p.id, 'ro')).toHaveLength(3);
+    expect((await other.listReadings(p.id, 'ro')).map((r) => r.id)).toEqual(['t1', 't2']);
+    await other.deleteProfile(p.id);
+    expect(await other.listReadings(p.id, 'ro')).toEqual([]);
   });
 
   it('fusionne une sauvegarde avec la progression déjà présente', async () => {
@@ -144,7 +149,7 @@ describe('date de dernière sauvegarde', () => {
 });
 
 describe('fichier de sauvegarde', () => {
-  const v1: Omit<ProgressExport, 'schema_version'> & { schema_version: number } = {
+  const v1: Omit<ProgressExport, 'schema_version' | 'readings'> & { schema_version: number } = {
     format: 'freelingo-progress', schema_version: 1, exported_at: '2026-12-01T10:00:00Z',
     profiles: [{ id: 'p1', name: 'Moi', created_at: '2026-11-01T10:00:00Z' }],
     answers: [ans('p1', 'E00001', '2026-11-02T10:00:00Z')],
@@ -154,7 +159,8 @@ describe('fichier de sauvegarde', () => {
 
   it('migre une sauvegarde version 1', () => {
     const d = parseExport(JSON.stringify(v1));
-    expect(d.schema_version).toBe(2);
+    expect(d.schema_version).toBe(EXPORT_SCHEMA_VERSION);
+    expect(d.readings).toEqual([]);
     expect(d.answers).toHaveLength(1);
   });
 

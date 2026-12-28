@@ -1,0 +1,93 @@
+id: R92
+title: 'Cuvinte: drept și justiție'
+level: C1
+order: 94
+kind: vocabulaire
+prerequisites: [R44]
+review_status: a_relire
+glossary_terms: [registru]
+explanation: |
+  Limba juridică este precisă și rece. **Кривица** (vină), **кривично дело** (infracțiune) și **кривични поступак** (proces penal) vin din aceeași rădăcină. **Правда** este dreptatea, iar **право** este dreptul ca știință sau ca permisiune.
+
+  În presă, cineva nejudecat încă este **осумњичени** (suspectul) sau **оптужени** (acuzatul), nu **кривац** (vinovatul).
+forms_table:
+  caption: Oameni
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [судија, judecător]
+  - [тужилац, 'procuror, reclamant']
+  - [адвокат, avocat]
+  - [оптужени, acuzat]
+  - [осумњичени, suspect]
+  - [тужени, pârât]
+  - [сведок, martor]
+  - [вештак, expert (la tribunal)]
+  - [жртва, victimă]
+  - [јавни бележник, notar public]
+more_tables:
+- caption: Proces
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [суд, tribunal]
+  - [суђење, proces (la tribunal)]
+  - [тужба, 'plângere, acțiune în justiție']
+  - [оптужница, act de acuzare]
+  - [доказ, dovadă]
+  - [сведочење, depoziție]
+  - [пресуда, 'sentință, hotărâre']
+  - [жалба, 'apel, contestație']
+  - ['правоснажан, правоснажна', 'definitiv, definitivă (în drept)']
+  - [поравнање, înțelegere între părți]
+  - [вештачење, expertiză]
+- caption: Fapte
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [кривично дело, infracțiune]
+  - [прекршај, contravenție]
+  - [крађа, furt]
+  - [превара, 'fraudă, înșelătorie']
+  - [мито, mită]
+  - [клевета, calomnie]
+  - [кривица, vină]
+  - [злочин, crimă]
+  - ['починити, починим', a comite]
+  - ['осудити, осудим', a condamna]
+  - ['ослободити, ослободим', 'a achita, a elibera']
+- caption: Norme
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [правда, dreptate]
+  - [правило, regulă]
+  - [пропис, reglementare]
+  - [члан закона, articol de lege]
+  - [поштовање закона, respectarea legii]
+  - [забрана, interdicție]
+  - [изузетак, excepție]
+  - [надлежност, 'competență, jurisdicție (f.)']
+  - [накнада штете, despăgubire]
+  - [застаревање, prescripție]
+exceptions:
+- '**Судија** este masculin, deși se termină în -а: **строги судија**. Se folosește și despre o femeie: **Она је судија.**'
+- '**Члан** înseamnă și „membru”, și „articol de lege”.'
+typical_errors:
+- wrong: Суд га је осудио од две године.
+  right: Суд га је осудио на две године.
+  why: Осудити на + acuzativ.
+- wrong: Тражимо право! (vrem dreptate)
+  right: Тражимо правду!
+  why: „Dreptatea” este правда; право este „dreptul”.
+examples:
+- target: Оптужени је ослобођен због недостатка доказа.
+  translation: Acuzatul a fost achitat din lipsă de probe.
+- target: Пресуда још није правоснажна.
+  translation: Sentința nu este încă definitivă.
+- target: Странке су се поравнале пре суђења.
+  translation: Părțile au ajuns la o înțelegere înainte de proces.
+- target: Суд је досудио накнаду штете.
+  translation: Tribunalul a acordat despăgubiri.
+- target: Нико није изнад закона.
+  translation: Nimeni nu este mai presus de lege.

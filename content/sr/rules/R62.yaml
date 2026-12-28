@@ -1,0 +1,99 @@
+id: R62
+title: 'Cuvinte: la medic și la farmacie'
+level: A2
+order: 44
+kind: vocabulaire
+prerequisites: [R18]
+review_status: a_relire
+glossary_terms: [acuzativ, enclitic]
+explanation: |
+  „Mă doare” se construiește ca în română: ceea ce doare este subiectul, iar persoana stă la acuzativ: **Боли ме глава.** (Mă doare capul.) **Боле ме леђа.** (Mă doare spatele; **леђа** este la plural.)
+
+  „Sunt bolnav” este **Болестан сам** (el) sau **Болесна сам** (ea). „Sunt răcit” este **Прехлађен сам** sau **Прехлађена сам**.
+
+  La urgențe suni la **194**: **хитна помоћ** (ambulanța).
+forms_table:
+  caption: Ce simți
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [болест, boală (f.)]
+  - [бол, durere]
+  - [боли ме глава, mă doare capul]
+  - [боли ме грло, mă doare gâtul]
+  - [температура, 'febră, temperatură']
+  - [кашаљ, tuse]
+  - [прехлада, răceală]
+  - [грип, gripă]
+  - [алергија, alergie]
+  - [мучнина, greață]
+  - [вртоглавица, amețeală]
+  - [повреда, 'rănire, accidentare']
+more_tables:
+- caption: Tratament
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [лек, medicament]
+  - [рецепт, rețetă]
+  - [таблета, pastilă]
+  - [сируп, sirop]
+  - [маст, alifie (f.)]
+  - [завој, bandaj]
+  - [фластер, plasture]
+  - [инјекција, injecție]
+  - [дијета, regim]
+  - [мировање, repaus]
+  - ['пити лекове, пијем лекове', a lua medicamente]
+- caption: Oameni și locuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [лекар опште праксе, medic de familie]
+  - [зубар, dentist]
+  - [специјалиста, specialist]
+  - ['пацијент, пацијенткиња', 'pacient, pacientă']
+  - [чекаоница, sală de așteptare]
+  - [ординација, cabinet]
+  - [дом здравља, policlinică]
+  - [хитна помоћ, ambulanță]
+  - [апотека, farmacie]
+  - ['заказати, закажем', a face o programare]
+  - [преглед, consultație]
+- caption: Corpul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [грло, gât (pe dinăuntru)]
+  - [врат, gât (pe dinafară)]
+  - [раме, umăr]
+  - [лакат, cot]
+  - [колено, genunchi]
+  - [стопало, 'talpă, laba piciorului']
+  - [кожа, piele]
+  - [крв, sânge (f.)]
+  - [кост, os (f.)]
+  - [плућа, plămâni (pl.)]
+  - [желудац, stomac]
+exceptions:
+- '**Лек** înseamnă medicament, iar **лекар** este medicul.'
+- Dorești cuiva sănătate cu **Брзо оздрави!** (Însănătoșire grabnică!) Când cineva strănută, spui **Наздравље!**
+- '**Бол** este de obicei masculin când e o durere fizică: **јак бол**.'
+typical_errors:
+- wrong: Боли ми глава.
+  right: Боли ме глава.
+  why: Persoana stă la acuzativ (ме), nu la dativ.
+- wrong: Боли ме леђа.
+  right: Боле ме леђа.
+  why: Леђа are doar plural, deci verbul este боле.
+examples:
+- target: Боли ме грло и имам температуру.
+  translation: Mă doare gâtul și am febră.
+- target: Од када сте болесни?
+  translation: De când sunteți bolnav?
+- target: Узимајте ове таблете три пута дневно.
+  translation: Luați aceste pastile de trei ori pe zi.
+- target: Желим да закажем преглед.
+  translation: Doresc să fac o programare.
+- target: Алергичан сам на пеницилин.
+  translation: Sunt alergic la penicilină.

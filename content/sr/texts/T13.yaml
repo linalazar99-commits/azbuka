@@ -1,0 +1,119 @@
+id: T13
+level: B1
+order: 13
+title: Месец дана без друштвених мрежа
+title_translation: O lună fără rețele sociale
+rules: [R25, R77]
+paragraphs:
+- - target: Прошле јесени сам приметила да гледам телефон и док кувам и док разговарам са ћерком.
+    translation: Toamna trecută am observat că mă uit la telefon și când gătesc, și când vorbesc cu fiica mea.
+  - target: 'Телефон ми је показао бројку које сам се застидела: четири сата дневно.'
+    translation: 'Telefonul mi-a arătat o cifră de care mi-a fost rușine: patru ore pe zi.'
+  - target: Одлучила сам да на месец дана обришем све апликације друштвених мрежа.
+    translation: Am hotărât să șterg pentru o lună toate aplicațiile de rețele sociale.
+- - target: Прве недеље сам стално узимала телефон, а да нисам знала зашто.
+    translation: În prima săptămână luam mereu telefonul, fără să știu de ce.
+  - target: На аутобуској станици осећала сам се као да ми нешто недостаје.
+    translation: În stația de autobuz mă simțeam de parcă îmi lipsea ceva.
+  - target: Досада ми је у почетку тешко падала.
+    translation: La început, suportam greu plictiseala.
+- - target: Онда се нешто променило.
+    translation: Apoi ceva s-a schimbat.
+  - target: Ставила сам у торбу малу књигу и речник.
+    translation: Mi-am pus în geantă o carte mică și un dicționar.
+  - target: Уместо да гледам туђе фотографије, почела сам да читам натписе на зградама и да учим по пет речи дневно.
+    translation: În loc să mă uit la fotografiile altora, am început să citesc inscripțiile de pe clădiri și să învăț câte cinci cuvinte pe zi.
+  - target: Спавала сам боље и чешће сам звала пријатеље.
+    translation: Dormeam mai bine și îmi sunam prietenii mai des.
+  - target: Једна другарица ми је рекла да је први пут после много година заиста слушам.
+    translation: O prietenă mi-a spus că, pentru prima dată după mulți ani, o ascult cu adevărat.
+- - target: Када је месец прошао, вратила сам само једну апликацију, и то двадесет минута дневно.
+    translation: Când a trecut luna, am pus la loc o singură aplicație, și aceea douăzeci de minute pe zi.
+  - target: Не мислим да су друштвене мреже зло.
+    translation: Nu cred că rețelele sociale sunt un rău.
+  - target: Само више не желим да оне одлучују како проводим вечери.
+    translation: Doar că nu mai vreau ca ele să hotărască cum îmi petrec serile.
+  - target: Ако вам месец дана делује предуго, пробајте један дан.
+    translation: Dacă o lună vi se pare prea mult, încercați o zi.
+words:
+- form: друштвених мрежа
+  lemma: друштвена мрежа
+  translation: rețea socială
+- form: приметила
+  lemma: приметити
+  translation: a observa
+- form: бројку
+  lemma: бројка
+  translation: cifră
+- form: застидела
+  lemma: застидети се
+  translation: a se rușina
+- form: одлучила
+  lemma: одлучити
+  translation: a hotărî
+- form: обришем
+  lemma: обрисати
+  translation: a șterge
+- form: стално
+  lemma: стално
+  translation: mereu
+- form: недостаје
+  lemma: недостајати
+  translation: a lipsi
+- form: досада
+  lemma: досада
+  translation: plictiseală
+- form: променило
+  lemma: променити се
+  translation: a se schimba
+- form: торбу
+  lemma: торба
+  translation: geantă
+- form: речник
+  lemma: речник
+  translation: dicționar
+- form: уместо
+  lemma: уместо
+  translation: în loc
+- form: туђе
+  lemma: туђ
+  translation: al altcuiva
+- form: натписе
+  lemma: натпис
+  translation: inscripție
+- form: чешће
+  lemma: често
+  translation: 'des (чешће: mai des)'
+- form: заиста
+  lemma: заиста
+  translation: cu adevărat
+- form: проводим
+  lemma: проводити
+  translation: a petrece (timp)
+- form: делује
+  lemma: деловати
+  translation: a părea, a acționa
+- form: предуго
+  lemma: предуго
+  translation: prea mult (timp)
+- form: пробајте
+  lemma: пробати
+  translation: a încerca
+questions:
+- question: Колико је ауторка гледала телефон пре него што је обрисала апликације?
+  choices: [четири сата дневно, један сат дневно, двадесет минута дневно]
+  answer: четири сата дневно
+  explanation: 'Телефон ми је показао: четири сата дневно. (Patru ore pe zi.)'
+- question: Шта је ставила у торбу?
+  choices: [књигу и речник, фотографије, други телефон]
+  answer: књигу и речник
+  explanation: Ставила сам у торбу малу књигу и речник. (O carte și un dicționar.)
+- question: Шта она мисли о мрежама на крају?
+  choices: [Треба их забранити., 'Нису зло, али не треба да одлучују уместо ње.', Не може без њих.]
+  answer: Нису зло, али не треба да одлучују уместо ње.
+  explanation: Не мислим да су друштвене мреже зло. (Nu sunt un rău, dar vrea să hotărască ea.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

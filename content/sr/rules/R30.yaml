@@ -1,9 +1,9 @@
 id: R30
 title: 'Al său, pe sine: свој, себе, се'
 level: B1
-order: 30
+order: 60
 prerequisites: [R24]
-review_status: a_relire
+review_status: valide
 glossary_terms: [reflexiv, subiect]
 explanation: |
   **Свој** înseamnă „al meu, al tău, al său…”, dar numai când lucrul aparține **subiectului** propoziției. El evită confuzia:

@@ -1,0 +1,572 @@
+# Exercices de la règle R14.
+- id: E00531
+  rule_id: R14
+  word_ids: [W0165, W0008, W0211, W0083]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ана је гледала филм.
+  translation: Ana s-a uitat la un film.
+  prompt: Ана је ___ филм.
+  choices: [гледала, гледао, гледало]
+  accepted_answers: [гледала]
+  explanation: 'Ana este o femeie: participiul se termină în -ла.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00532
+  rule_id: R14
+  word_ids: [W0177, W0008, W0063, W0280, W0194]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Марко је радио у суботу.
+  translation: Marko a lucrat sâmbătă.
+  prompt: Марко је ___ у суботу.
+  choices: [радио, радила, радили]
+  accepted_answers: [радио]
+  explanation: 'Marko este bărbat: participiul se termină în -о.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00533
+  rule_id: R14
+  word_ids: [W0154, W0152, W0332, W0223]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ми смо дошли касно.
+  translation: Noi am venit târziu.
+  prompt: Ми смо ___ касно.
+  choices: [дошли, дошао, дошла]
+  accepted_answers: [дошли]
+  explanation: 'Sunt mai mulți: participiul se termină în -ли.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00534
+  rule_id: R14
+  word_ids: [W0085, W0152, W0333]
+  type: choix_multiple
+  instruction: Alege forma lui бити.
+  target: Шта си рекао?
+  translation: Ce ai spus? (către un bărbat)
+  prompt: Шта ___ рекао?
+  choices: [је, си, сам]
+  accepted_answers: [си]
+  explanation: Pentru „tu” folosești си.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00535
+  rule_id: R14
+  word_ids: [W0156, W0152, W0198, W0280, W0068]
+  type: choix_multiple
+  instruction: Alege forma lui бити.
+  target: Они су живели у Београду.
+  translation: Ei au locuit la Belgrad.
+  prompt: Они ___ живели у Београду.
+  choices: [смо, су, је]
+  accepted_answers: [су]
+  explanation: Pentru „ei” folosești су.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00536
+  rule_id: R14
+  word_ids: [W0056, W0008, W0062]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Дете је спавало.
+  translation: Copilul a dormit.
+  prompt: Дете је ___.
+  choices: [спавала, спавао, спавало]
+  accepted_answers: [спавало]
+  explanation: 'Дете este neutru: participiul se termină în -ло.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00537
+  rule_id: R14
+  word_ids: [W0190, W0152, W0281, W0133]
+  type: phrase_a_trou
+  instruction: Completează cu participiul lui бити.
+  target: Јуче сам био на послу.
+  translation: Ieri am fost la serviciu. (spune un bărbat)
+  prompt: Јуче сам ___ на послу.
+  accepted_answers: [био]
+  explanation: 'Vorbește un bărbat: био.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00538
+  rule_id: R14
+  word_ids: [W0165, W0335, W0334, W0107, W0283]
+  type: phrase_a_trou
+  instruction: Completează cu participiul lui вратити.
+  target: Ана се вратила кући.
+  translation: Ana s-a întors acasă.
+  prompt: Ана се ___ кући.
+  accepted_answers: [вратила]
+  explanation: 'Ana este o femeie: вратила. După се, је cade de obicei.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00539
+  rule_id: R14
+  word_ids: [W0336, W0152, W0214, W0280, W0032]
+  type: phrase_a_trou
+  instruction: Completează cu participiul lui вечерати.
+  target: Синоћ смо вечерали у ресторану.
+  translation: Aseară am luat cina la restaurant.
+  prompt: Синоћ смо ___ у ресторану.
+  accepted_answers: [вечерали, вечерале]
+  explanation: 'Смо arată „noi”, deci plural: вечерали.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00540
+  rule_id: R14
+  word_ids: [W0152, W0236, W0177]
+  type: phrase_a_trou
+  instruction: Completează cu forma negativă a lui бити.
+  target: Нисам видела Марка.
+  translation: Nu l-am văzut pe Marko. (spune o femeie)
+  prompt: ___ видела Марка.
+  accepted_answers: [Нисам]
+  explanation: 'La trecut, negația stă pe бити: нисам видела.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00541
+  rule_id: R14
+  word_ids: [W0056, W0152, W0203, W0241]
+  type: phrase_a_trou
+  instruction: Completează cu participiul lui јести.
+  target: Деца су јела сладолед.
+  translation: Copiii au mâncat înghețată.
+  prompt: Деца су ___ сладолед.
+  accepted_answers: [јела]
+  explanation: Cu деца, participiul se termină în -ла, dar verbul este су.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00542
+  rule_id: R14
+  word_ids: [W0009, W0142, W0152, W0332, W0190]
+  type: phrase_a_trou
+  instruction: Completează cu participiul lui доћи.
+  target: Моји родитељи су дошли јуче.
+  translation: Părinții mei au venit ieri.
+  prompt: Моји родитељи су ___ јуче.
+  accepted_answers: [дошли]
+  explanation: 'Sunt mai mulți: дошли.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00543
+  rule_id: R14
+  word_ids: [W0040, W0158, W0152, W0235, W0293]
+  type: phrase_a_trou
+  instruction: Completează cu participiul lui чекати.
+  target: Да ли сте чекали аутобус?
+  translation: Ați așteptat autobuzul?
+  prompt: Да ли сте ___ аутобус?
+  accepted_answers: [чекали, чекале]
+  explanation: 'Cu сте, participiul este la plural: чекали.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00544
+  rule_id: R14
+  word_ids: [W0336, W0008, W0326, W0320]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Aseară a plouat”.
+  target: Синоћ је падала киша.
+  translation: Aseară a plouat.
+  tokens: [Синоћ, је, падала, киша]
+  accepted_answers: [Синоћ је падала киша., Киша је падала синоћ., Синоћ је киша падала., Падала је киша синоћ., Киша је синоћ падала., Падала је синоћ киша.]
+  explanation: Је vine imediat după primul cuvânt.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00545
+  rule_id: R14
+  word_ids: [W0190, W0152, W0199, W0171]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Ieri am învățat sârba. (spune o femeie)”.
+  target: Јуче сам учила српски.
+  translation: Ieri am învățat sârba. (spune o femeie)
+  tokens: [Јуче, сам, учила, српски]
+  accepted_answers: [Јуче сам учила српски., Учила сам јуче српски., Учила сам српски јуче., Српски сам учила јуче., Јуче сам српски учила., Српски сам јуче учила.]
+  explanation: Сам vine imediat după primul cuvânt.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00546
+  rule_id: R14
+  word_ids: [W0038, W0152, W0332, W0281, W0133]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Ea nu a venit la serviciu”.
+  target: Она није дошла на посао.
+  translation: Ea nu a venit la serviciu.
+  tokens: [Она, није, дошла, на, посао]
+  accepted_answers: [Она није дошла на посао., На посао није дошла она., Она на посао није дошла., На посао она није дошла.]
+  explanation: 'La trecut, negația stă pe бити: није дошла.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00547
+  rule_id: R14
+  word_ids: [W0225, W0152, W0335, W0334]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Când v-ați întors?”.
+  target: Када сте се вратили?
+  translation: Când v-ați întors?
+  tokens: [Када, сте, се, вратили]
+  accepted_answers: ['Када сте се вратили?']
+  explanation: Întâi сте, apoi се, imediat după cuvântul de întrebare.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00548
+  rule_id: R14
+  word_ids: [W0152, W0159, W0313, W0107]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Била сам код куће.
+  translation: Am fost acasă. (spune o femeie)
+  accepted_answers: [Била сам код куће., Ја сам била код куће., Код куће сам била.]
+  explanation: 'Fără ја, participiul trece primul: била сам.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00549
+  rule_id: R14
+  word_ids: [W0085, W0008, W0333, W0165]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Шта је рекла Ана?
+  translation: Ce a spus Ana?
+  accepted_answers: ['Шта је рекла Ана?', 'Шта је Ана рекла?']
+  explanation: 'Ana este o femeie: рекла.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00550
+  rule_id: R14
+  word_ids: [W0154, W0152, W0204]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ми нисмо разумели.
+  translation: Noi nu am înțeles.
+  accepted_answers: [Ми нисмо разумели., Нисмо разумели., Ми нисмо разумеле., Нисмо разумеле.]
+  explanation: 'Нисмо și participiul la plural: разумели.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00551
+  rule_id: R14
+  word_ids: [W0177, W0008, W0332, W0336]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Марко је дошао синоћ.
+  translation: Marko a venit aseară.
+  accepted_answers: [Марко је дошао синоћ., Синоћ је дошао Марко., Синоћ је Марко дошао., Дошао је Марко синоћ., Марко је синоћ дошао.]
+  explanation: Доћи are participiul дошао, дошла.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00552
+  rule_id: R14
+  word_ids: [W0156, W0152, W0335, W0334, W0190]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Они су се вратили јуче.
+  translation: Ei s-au întors ieri.
+  accepted_answers: [Они су се вратили јуче., Вратили су се јуче., Јуче су се вратили., Они су се јуче вратили., Јуче су се они вратили.]
+  explanation: 'Ordinea formelor scurte: су, apoi се.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00553
+  rule_id: R14
+  word_ids: [W0152, W0062, W0042, W0043]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Нисам спавала добро.
+  translation: Nu am dormit bine.
+  accepted_answers: [Nu am dormit bine., N-am dormit bine., Eu nu am dormit bine., Eu n-am dormit bine.]
+  explanation: Finalul -ла arată că vorbește o femeie.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00554
+  rule_id: R14
+  word_ids: [W0190, W0008, W0152, W0265, W0331]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Јуче је било топло.
+  translation: Ieri a fost cald.
+  accepted_answers: [Ieri a fost cald., Ieri era cald.]
+  explanation: 'Fără subiect, participiul este neutru: било.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00555
+  rule_id: R14
+  word_ids: [W0065, W0152, W0280, W0115]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Где сте били у недељу?
+  translation: Unde ați fost duminică?
+  accepted_answers: ['Unde ați fost duminică?', 'Unde ați fost voi duminică?', 'Unde erați duminică?']
+  explanation: У недељу înseamnă „duminică”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00556
+  rule_id: R14
+  word_ids: [W0334, W0335, W0223]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Вратила се касно.
+  translation: S-a întors târziu.
+  accepted_answers: [S-a întors târziu., Ea s-a întors târziu.]
+  explanation: Finalul -ла arată că este vorba de o femeie.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00557
+  rule_id: R14
+  word_ids: [W0165, W0008, W0063]
+  type: transformation
+  instruction: Pune propoziția la trecut.
+  target: Ана је радила.
+  translation: Ana a lucrat.
+  prompt: Ана ради.
+  accepted_answers: [Ана је радила., Радила је Ана.]
+  explanation: 'Је și participiul la feminin: радила.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00558
+  rule_id: R14
+  word_ids: [W0156, W0152, W0202, W0080]
+  type: transformation
+  instruction: Pune propoziția la trecut.
+  target: Они су пили кафу.
+  translation: Ei au băut cafea.
+  prompt: Они пију кафу.
+  accepted_answers: [Они су пили кафу., Пили су кафу.]
+  explanation: 'Су și participiul la plural: пили.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00559
+  rule_id: R14
+  word_ids: [W0165, W0008, W0332]
+  type: transformation
+  instruction: Schimbă persoana.
+  target: Ана је дошла.
+  translation: Ana a venit.
+  prompt: Марко је дошао. (Ана)
+  accepted_answers: [Ана је дошла., Дошла је Ана.]
+  explanation: Дошао devine дошла la feminin.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00560
+  rule_id: R14
+  word_ids: [W0152, W0332]
+  type: transformation
+  instruction: Pune propoziția la forma negativă.
+  target: Нисам дошла.
+  translation: Nu am venit.
+  prompt: Дошла сам.
+  accepted_answers: [Нисам дошла., Ја нисам дошла.]
+  explanation: Сам devine нисам și trece înainte.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00561
+  rule_id: R14
+  word_ids: [W0336, W0152, W0100]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Синоћ сам читала.
+  translation: Aseară am citit.
+  choices: [Синоћ сам читала., Јуче сам читала., Синоћ сам читао.]
+  accepted_answers: [Синоћ сам читала.]
+  explanation: Читала spune o femeie, читао un bărbat.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00562
+  rule_id: R14
+  word_ids: [W0038, W0008, W0333, W0039]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Она је рекла не.
+  translation: Ea a spus nu.
+  choices: [Она је рекла да., Он је рекао не., Она је рекла не.]
+  accepted_answers: [Она је рекла не.]
+  explanation: Рећи are participiul рекао, рекла.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00563
+  rule_id: R14
+  word_ids: [W0332, W0152, W0223]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Дошли смо касно.
+  translation: Am venit târziu.
+  choices: [Дошли смо касно., Дошли су касно., Дошла сам касно.]
+  accepted_answers: [Дошли смо касно.]
+  explanation: Смо arată „noi”, су „ei”, сам „eu”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00564
+  rule_id: R14
+  word_ids: [W0334, W0152, W0335, W0107, W0283]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Вратили смо се кући.
+  translation: Ne-am întors acasă.
+  accepted_answers: [Вратили смо се кући.]
+  explanation: 'Ordinea formelor scurte: смо, apoi се.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00565
+  rule_id: R14
+  word_ids: [W0085, W0152, W0333]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Шта си рекла?
+  translation: Ce ai spus? (către o femeie)
+  accepted_answers: ['Шта си рекла?']
+  explanation: Рекла se spune despre o femeie.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00566
+  rule_id: R14
+  word_ids: [W0336, W0008, W0332, W0141]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Синоћ је дошао деда.
+  translation: Aseară a venit bunicul.
+  choices: [Јуче је дошао деда., Синоћ је дошао деда., Синоћ је дошла бака.]
+  accepted_answers: [Синоћ је дошао деда.]
+  explanation: Синоћ este „aseară”, јуче „ieri”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

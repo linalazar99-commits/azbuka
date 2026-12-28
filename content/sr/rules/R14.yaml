@@ -1,9 +1,9 @@
 id: R14
 title: 'Trecutul: радио сам, радила сам'
 level: A1
-order: 14
+order: 25
 prerequisites: [R08, R09]
-review_status: a_relire
+review_status: valide
 glossary_terms: [participiu_activ, enclitic]
 explanation: |
   Trecutul se face ca „**am** lucrat”: cu forma scurtă a lui „a fi” (**сам, си, је…**) și un **participiu**.

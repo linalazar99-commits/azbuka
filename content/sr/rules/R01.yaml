@@ -2,6 +2,7 @@ id: R01
 title: "Alfabetul 1: А Е Ј К М О Т, litere pe care le știi deja"
 level: A1
 order: 1
+kind: alphabet
 prerequisites: []
 review_status: valide
 letters: [А, Е, Ј, К, М, О, Т]

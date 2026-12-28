@@ -1,0 +1,94 @@
+id: R86
+title: 'Cuvinte: studii și carieră'
+level: B2
+order: 75
+kind: vocabulaire
+prerequisites: [R34]
+review_status: a_relire
+glossary_terms: [gerunziu]
+explanation: |
+  Într-un CV sau la un interviu descrii ce știi și ce ai făcut: **стекла сам искуство** (am dobândit experiență), **усавршила сам се** (m-am perfecționat), **водила сам тим** (am condus o echipă).
+
+  Gerunziile leagă frumos ideile: **Радећи у школи, научила сам да будем стрпљива.** (Lucrând la școală, am învățat să fiu răbdătoare.)
+forms_table:
+  caption: Studii
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [образовање, 'educație, învățământ']
+  - [основне студије, studii de licență]
+  - [мастер, master]
+  - [докторат, doctorat]
+  - [стипендија, bursă]
+  - [предавање, 'curs, prelegere']
+  - [предавач, lector]
+  - [семинарски рад, lucrare de seminar]
+  - ['уписати, упишем', 'a înscrie, a se înscrie la']
+  - ['одустати, одустанем', a renunța]
+  - [усавршавање, perfecționare]
+  - ['стручан, стручна', 'de specialitate, calificat, calificată']
+more_tables:
+- caption: Abilități
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [вештина, abilitate]
+  - [способност, capacitate (f.)]
+  - [знање, cunoștințe]
+  - [искуство, experiență]
+  - ['самосталан, самостална', 'independent, independentă']
+  - [тимски рад, lucru în echipă]
+  - [одговорност, responsabilitate (f.)]
+  - ['прилагодљив, прилагодљива', 'adaptabil, adaptabilă']
+  - ['организован, организована', 'organizat, organizată']
+  - ['амбициозан, амбициозна', 'ambițios, ambițioasă']
+- caption: Cariera
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [каријера, carieră]
+  - [занимање, profesie]
+  - [радно место, 'post, loc de muncă']
+  - [конкурс, concurs]
+  - ['пријавити се, пријавим се', 'a se înscrie, a aplica']
+  - [препорука, recomandare]
+  - [пробни рад, perioadă de probă]
+  - [унапређење, promovare]
+  - [сталан посао, serviciu stabil]
+  - [хонораран посао, colaborare plătită (fără angajare)]
+  - ['приправник, приправница', 'stagiar, stagiară']
+- caption: Acțiuni
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['стећи, стекнем', a dobândi]
+  - ['постићи, постигнем', 'a realiza, a atinge (un scop)']
+  - ['напредовати, напредујем', a progresa]
+  - ['усавршити се, усавршим се', a se perfecționa]
+  - ['бринути о, бринем о', a avea grijă de]
+  - ['водити тим, водим тим', a conduce o echipă]
+  - ['суочити се са, суочим се са', a se confrunta cu]
+  - [циљ, scop]
+  - [успех, succes]
+  - [неуспех, eșec]
+exceptions:
+- '**Уписати** se folosește direct: **уписала сам факултет** (m-am înscris la facultate).'
+- '**Стручњак** este un specialist, iar **стручан** este adjectivul.'
+typical_errors:
+- wrong: Пријавила сам за посао.
+  right: Пријавила сам се за посао.
+  why: „A aplica” este пријавити се, cu се.
+- wrong: Имам велики искуство.
+  right: Имам велико искуство.
+  why: Искуство este neutru.
+examples:
+- target: Стекла сам искуство радећи с децом.
+  translation: Am dobândit experiență lucrând cu copii.
+- target: Пријавио се на конкурс за стипендију.
+  translation: S-a înscris la concursul pentru bursă.
+- target: После пробног рада добила је сталан посао.
+  translation: După perioada de probă a primit un serviciu stabil.
+- target: Које су ваше најјаче стране?
+  translation: Care sunt punctele dumneavoastră forte?
+- target: Не плаши се неуспеха, из њега се учи.
+  translation: Nu te teme de eșec, din el se învață.

@@ -1,0 +1,172 @@
+id: T24
+level: C1
+order: 24
+title: Како настаје навика
+title_translation: Cum se naște un obicei
+rules: [R42, R43, R93]
+paragraphs:
+- - target: Дуго се веровало да је за стицање нове навике довољан двадесет један дан.
+    translation: Multă vreme s-a crezut că pentru dobândirea unui obicei nou sunt de ajuns douăzeci și una de zile.
+  - target: Та бројка, толико пута поновљена да је почела да делује као природни закон, заправо нема озбиљног упоришта у истраживањима.
+    translation: Această cifră, repetată de atâtea ori încât a început să pară o lege a naturii, nu are de fapt un temei serios în cercetări.
+- - target: Један од најчешће навођених радова на ову тему објавили су истраживачи једног лондонског универзитета.
+    translation: Una dintre cele mai citate lucrări pe această temă a fost publicată de cercetători de la o universitate din Londra.
+  - target: Деведесет шест учесника изабрало је по једну једноставну радњу, попут чаше воде уз ручак, и свакодневно бележило у којој мери је изводе без размишљања.
+    translation: Nouăzeci și șase de participanți au ales câte o acțiune simplă, precum un pahar de apă la prânz, și au notat zilnic în ce măsură o fac fără să se gândească.
+  - target: У просеку је било потребно шездесет шест дана да радња постане готово аутоматска.
+    translation: În medie a fost nevoie de șaizeci și șase de zile pentru ca acțiunea să devină aproape automată.
+  - target: 'Још је занимљивији, међутим, распон: некоме је било довољно осамнаест дана, а код појединих је процена премашила двеста педесет.'
+    translation: 'Și mai interesant este însă intervalul: unuia i-au ajuns optsprezece zile, iar la alții estimarea a depășit două sute cincizeci.'
+- - target: Из тога се може извући неколико закључака.
+    translation: De aici se pot trage câteva concluzii.
+  - target: Прво, сложеније радње захтевају више времена, те је бесмислено очекивати да ће се редовно вежбање усталити једнако брзо као чаша воде.
+    translation: În primul rând, acțiunile mai complexe cer mai mult timp, așa că nu are sens să ne așteptăm ca exercițiile fizice regulate să intre în obișnuință la fel de repede ca un pahar de apă.
+  - target: Друго, један пропуштени дан није битно успорио процес.
+    translation: În al doilea rând, o singură zi sărită nu a încetinit semnificativ procesul.
+  - target: Другим речима, навику не уништава прекид, већ уверење да је због прекида све пропало.
+    translation: Cu alte cuvinte, un obicei nu este distrus de o întrerupere, ci de convingerea că din cauza întreruperii totul s-a pierdut.
+- - target: 'Навика се, поједностављено речено, ослања на три елемента: окидач, радњу и награду.'
+    translation: 'Obiceiul se sprijină, spus simplu, pe trei elemente: declanșatorul, acțiunea și recompensa.'
+  - target: Окидач је елемент који најчешће занемарујемо.
+    translation: Declanșatorul este elementul pe care îl neglijăm cel mai des.
+  - target: Одлука „вежбаћу више” ретко преживи прву кишну недељу, док одлука „после јутарње кафе читам једну страницу” већ има своје место у дану.
+    translation: Hotărârea „voi face mai multă mișcare” supraviețuiește rareori primei săptămâni ploioase, în timp ce hotărârea „după cafeaua de dimineață citesc o pagină” își are deja locul ei în zi.
+- - target: Исти механизам објашњава и зашто нам телефон тако лако прогута цело вече.
+    translation: Același mecanism explică și de ce telefonul ne înghite atât de ușor o seară întreagă.
+  - target: Досада је окидач, покрет прста је радња, а награда је неизвесна, што је чини још примамљивијом.
+    translation: Plictiseala este declanșatorul, mișcarea degetului este acțiunea, iar recompensa este incertă, ceea ce o face și mai ademenitoare.
+  - target: Сама воља против тога слабо помаже; далеко је делотворније променити окружење.
+    translation: Voința singură ajută prea puțin împotriva acestui lucru; este mult mai eficient să schimbi mediul din jur.
+  - target: Телефон у другој соби и књига на јастуку учиниће више него десет чврстих обећања.
+    translation: Un telefon în altă cameră și o carte pe pernă vor face mai mult decât zece promisiuni ferme.
+- - target: Ваља, ипак, бити опрезан.
+    translation: Trebuie totuși să fim prudenți.
+  - target: Учесници су сами бирали радње и сами извештавали о њима, а људи су, показало се безброј пута, лоши сведоци сопственог понашања.
+    translation: Participanții și-au ales singuri acțiunile și tot ei au raportat despre ele, iar oamenii sunt, s-a dovedit de nenumărate ori, martori nesiguri ai propriului comportament.
+  - target: Осим тога, пратиле су се навике које желимо да стекнемо, а не оне којих бисмо желели да се отарасимо; њих, по свој прилици, не бришемо, већ их само прекривамо новим.
+    translation: În plus, au fost urmărite obiceiurile pe care vrem să le dobândim, nu cele de care am vrea să scăpăm; pe acestea, după toate probabilitățile, nu le ștergem, ci doar le acoperim cu altele
+      noi.
+  - target: 'Отуда и искуство многих бивших пушача: довољни су мирис кафе и позната столица, па да се рука, годинама касније, сама маши за џеп.'
+    translation: 'De aici și experiența multor foști fumători: sunt de ajuns mirosul cafelei și scaunul cunoscut pentru ca mâna, ani mai târziu, să se ducă singură spre buzunar.'
+- - target: Наука, дакле, не нуди магичан број.
+    translation: Știința nu oferă, așadar, un număr magic.
+  - target: 'Нуди нешто скромније, али поузданије: малу радњу, увек на истом месту, и право на понеки лош дан.'
+    translation: 'Oferă ceva mai modest, dar mai de încredere: o acțiune mică, mereu în același loc, și dreptul la câte o zi proastă.'
+words:
+- form: стицање
+  lemma: стицање
+  translation: dobândire
+- form: заправо
+  lemma: заправо
+  translation: de fapt
+- form: упоришта
+  lemma: упориште
+  translation: temei, sprijin
+- form: навођених
+  lemma: навођен
+  translation: citat
+- form: радњу
+  lemma: радња
+  translation: acțiune, prăvălie
+- form: попут
+  lemma: попут
+  translation: precum
+- form: бележило
+  lemma: бележити
+  translation: a nota
+- form: просеку
+  lemma: просек
+  translation: medie
+- form: распон
+  lemma: распон
+  translation: interval
+- form: процена
+  lemma: процена
+  translation: estimare
+- form: премашила
+  lemma: премашити
+  translation: a depăși
+- form: захтевају
+  lemma: захтевати
+  translation: a cere, a necesita
+- form: усталити
+  lemma: усталити се
+  translation: a se statornici
+- form: пропуштени
+  lemma: пропуштен
+  translation: ratat, sărit
+- form: успорио
+  lemma: успорити
+  translation: a încetini
+- form: прекид
+  lemma: прекид
+  translation: întrerupere
+- form: уверење
+  lemma: уверење
+  translation: convingere
+- form: ослања
+  lemma: ослањати се
+  translation: a se sprijini
+- form: окидач
+  lemma: окидач
+  translation: declanșator, trăgaci
+- form: занемарујемо
+  lemma: занемаривати
+  translation: a neglija
+- form: преживи
+  lemma: преживети
+  translation: a supraviețui
+- form: прогута
+  lemma: прогутати
+  translation: a înghiți
+- form: неизвесна
+  lemma: неизвестан
+  translation: incert
+- form: примамљивијом
+  lemma: примамљив
+  translation: ademenitor
+- form: воља
+  lemma: воља
+  translation: voință
+- form: делотворније
+  lemma: делотворан
+  translation: eficient
+- form: окружење
+  lemma: окружење
+  translation: mediu, anturaj
+- form: јастуку
+  lemma: јастук
+  translation: pernă
+- form: магичан
+  lemma: магичан
+  translation: magic
+- form: опрезан
+  lemma: опрезан
+  translation: prudent
+- form: сопственог
+  lemma: сопствен
+  translation: propriu
+- form: отарасимо
+  lemma: отарасити се
+  translation: a scăpa de
+- form: прекривамо
+  lemma: прекривати
+  translation: a acoperi
+questions:
+- question: Колико је дана у просеку било потребно?
+  choices: [осамнаест, двадесет један, шездесет шест]
+  answer: шездесет шест
+  explanation: У просеку је било потребно шездесет шест дана. (Șaizeci și șase de zile, în medie.)
+- question: Шта заиста уништава навику?
+  choices: [прејак окидач, уверење да је због прекида све пропало, један пропуштени дан]
+  answer: уверење да је због прекида све пропало
+  explanation: Навику не уништава прекид, већ уверење да је све пропало. (Convingerea că totul s-a pierdut.)
+- question: Шта је, према тексту, делотворније од воље?
+  choices: [чекати магичан број, променити окружење, дати чврсто обећање]
+  answer: променити окружење
+  explanation: Далеко је делотворније променити окружење. (Să schimbi mediul din jur.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

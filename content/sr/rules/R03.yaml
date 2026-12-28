@@ -2,6 +2,7 @@ id: R03
 title: "Alfabetul 3: Б Д И Л П, primele conversații"
 level: A1
 order: 3
+kind: alphabet
 prerequisites: [R02]
 review_status: valide
 letters: [Б, Д, И, Л, П]

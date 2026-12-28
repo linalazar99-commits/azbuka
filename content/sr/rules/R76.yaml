@@ -1,0 +1,97 @@
+id: R76
+title: 'Cuvinte: cărți, filme, muzică și știri'
+level: B1
+order: 57
+kind: vocabulaire
+prerequisites: [R28]
+review_status: a_relire
+glossary_terms: [relativa]
+explanation: |
+  Ca să povestești un film sau o carte, folosești prezentul: **Филм говори о девојци која тражи брата.** (Filmul este despre o fată care își caută fratele.) **Радња се дешава у Београду.** (Acțiunea se petrece la Belgrad.)
+
+  Părerea ta poate începe cu **По мом мишљењу** (după părerea mea), **Мислим да** sau **Чини ми се да** (mi se pare că).
+forms_table:
+  caption: Cărți
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [роман, roman]
+  - [прича, 'povestire, poveste']
+  - [приповетка, 'povestire, nuvelă']
+  - [песма, 'poezie, cântec']
+  - ['писац, списатељица', 'scriitor, scriitoare']
+  - ['песник, песникиња', 'poet, poetă']
+  - [лик, personaj]
+  - [радња, acțiune]
+  - [поглавље, capitol]
+  - [издавач, 'editor, editură']
+  - [превод, traducere]
+  - [библиотека, bibliotecă]
+more_tables:
+- caption: Film și teatru
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['глумац, глумица', 'actor, actriță']
+  - ['редитељ, редитељка', 'regizor, regizoare']
+  - [улога, rol]
+  - [главна улога, rolul principal]
+  - [сцена, scenă]
+  - [представа, spectacol de teatru]
+  - [позориште, teatru]
+  - [публика, public]
+  - [серија, serial]
+  - [титл, subtitrare]
+  - [наставак, 'continuare, episod următor']
+  - [награда, premiu]
+- caption: Muzică
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['певач, певачица', 'cântăreț, cântăreață']
+  - [песма, cântec]
+  - [албум, album]
+  - [бенд, formație]
+  - [инструмент, instrument]
+  - [труба, trompetă]
+  - [хармоника, acordeon]
+  - [виолина, vioară]
+  - [оркестар, orchestră]
+  - [коло, horă]
+  - [глас, voce]
+- caption: Știri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['вест, вести', 'știre, știri (f.)']
+  - [новине, ziar (pl.)]
+  - [чланак, articol]
+  - [наслов, titlu]
+  - [новинар, jurnalist]
+  - ['водитељ, водитељка', 'prezentator, prezentatoare']
+  - [емисија, emisiune]
+  - [канал, canal]
+  - [оглас, anunț]
+  - [друштвене мреже, rețele de socializare]
+  - ['преносити уживо, преносим уживо', a transmite în direct]
+exceptions:
+- '**Новине** (ziar) are doar plural: **Новине су на столу.**'
+- '**Песма** înseamnă și „cântec”, și „poezie”; contextul arată care.'
+typical_errors:
+- wrong: Филм говори за девојку.
+  right: Филм говори о девојци.
+  why: 'Despre: о + locativ.'
+- wrong: Новине је стара.
+  right: Новине су старе.
+  why: Новине are doar plural.
+examples:
+- target: Радња романа се дешава у малом месту.
+  translation: Acțiunea romanului se petrece într-o localitate mică.
+- target: Она игра главну улогу у новој серији.
+  translation: Ea joacă rolul principal în noul serial.
+- target: По мом мишљењу, крај је слаб.
+  translation: După părerea mea, finalul este slab.
+- target: Прочитала сам занимљив чланак о Дунаву.
+  translation: Am citit un articol interesant despre Dunăre.
+- target: Представа почиње у осам, карте су распродате.
+  translation: Spectacolul începe la opt, biletele s-au vândut toate.

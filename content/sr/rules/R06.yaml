@@ -2,6 +2,7 @@ id: R06
 title: "Alfabetul 6: Ђ Ћ Љ Њ Џ, literele moi și Џ"
 level: A1
 order: 6
+kind: alphabet
 prerequisites: [R05]
 review_status: valide
 letters: [Ђ, Ћ, Љ, Њ, Џ]

@@ -1,0 +1,109 @@
+id: T07
+level: A2
+order: 7
+title: Код лекара
+title_translation: La medic
+rules: [R18, R23, R62]
+paragraphs:
+- - target: — Добар дан, изволите! Шта вас мучи?
+    translation: — Bună ziua, poftiți! Ce vă supără?
+  - target: — Добар дан. Већ три дана ме боли грло и имам температуру.
+    translation: — Bună ziua. De trei zile mă doare gâtul și am febră.
+  - target: — Да ли кашљете?
+    translation: — Tușiți?
+  - target: — Да, нарочито ноћу. Ноћас сам врло лоше спавала.
+    translation: — Da, mai ales noaptea. Azi-noapte am dormit foarte prost.
+  - target: — Отворите уста, молим вас. Сада дубоко дишите.
+    translation: — Deschideți gura, vă rog. Acum respirați adânc.
+- - target: — Грло је црвено, али плућа су чиста.
+    translation: — Gâtul este roșu, dar plămânii sunt curați.
+  - target: — Да ли је то грип?
+    translation: — Este gripă?
+  - target: — Није, то је обична прехлада.
+    translation: — Nu, este o răceală obișnuită.
+  - target: — Узимајте овај сируп три пута дневно, после јела.
+    translation: — Luați siropul acesta de trei ori pe zi, după mese.
+  - target: — Пијте много топлог чаја и одморите се неколико дана.
+    translation: — Beți mult ceai cald și odihniți-vă câteva zile.
+- - target: — Могу ли да идем на посао?
+    translation: — Pot să merg la serviciu?
+  - target: — Боље не. Останите код куће до петка, написаћу вам потврду.
+    translation: — Mai bine nu. Rămâneți acasă până vineri, vă voi scrie o adeverință.
+  - target: — А ако ми ни у петак не буде боље?
+    translation: — Și dacă nici vineri nu îmi va fi mai bine?
+  - target: — Онда дођите поново у понедељак. Не морате да заказујете.
+    translation: — Atunci veniți din nou luni. Nu trebuie să faceți programare.
+  - target: — Хвала вам, докторка.
+    translation: — Vă mulțumesc, doamnă doctor.
+  - target: — Нема на чему. Брзо оздравите!
+    translation: — Pentru puțin. Însănătoșire grabnică!
+words:
+- form: мучи
+  lemma: мучити
+  translation: a chinui, a supăra
+- form: грло
+  lemma: грло
+  translation: gât
+- form: температуру
+  lemma: температура
+  translation: febră, temperatură
+- form: кашљете
+  lemma: кашљати
+  translation: a tuși
+- form: нарочито
+  lemma: нарочито
+  translation: mai ales
+- form: дубоко
+  lemma: дубоко
+  translation: adânc
+- form: дишите
+  lemma: дисати
+  translation: a respira
+- form: плућа
+  lemma: плућа
+  translation: plămâni
+- form: обична
+  lemma: обичан
+  translation: obișnuit
+- form: прехлада
+  lemma: прехлада
+  translation: răceală
+- form: узимајте
+  lemma: узимати
+  translation: a lua
+- form: дневно
+  lemma: дневно
+  translation: pe zi
+- form: одморите се
+  lemma: одморити се
+  translation: a se odihni
+- form: потврду
+  lemma: потврда
+  translation: adeverință
+- form: поново
+  lemma: поново
+  translation: din nou
+- form: заказујете
+  lemma: заказивати
+  translation: a face programare
+- form: оздравите
+  lemma: оздравити
+  translation: a se însănătoși
+questions:
+- question: De ce a dormit prost pacienta?
+  choices: [O dor plămânii., Bea mult ceai., Tușește noaptea.]
+  answer: Tușește noaptea.
+  explanation: Да ли кашљете? Да, нарочито ноћу.
+- question: Ce are pacienta?
+  choices: [O alergie, O răceală obișnuită, Gripă]
+  answer: O răceală obișnuită
+  explanation: То је обична прехлада.
+- question: Pacienta nu poate merge la serviciu. Ce face doctorița?
+  choices: [Îi scrie o adeverință., Îi telefonează șefului., Îi face o programare pentru luni.]
+  answer: Îi scrie o adeverință.
+  explanation: Останите код куће до петка, написаћу вам потврду.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

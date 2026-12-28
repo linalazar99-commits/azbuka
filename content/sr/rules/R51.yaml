@@ -1,0 +1,92 @@
+id: R51
+title: 'Cuvinte: casa și lucrurile din ea'
+level: A1
+order: 20
+kind: vocabulaire
+prerequisites: [R11]
+review_status: a_relire
+glossary_terms: [plural]
+explanation: |
+  **Кућа** este o casă, iar **стан** este un apartament. **Соба** este o cameră de zi sau de dormit, nu bucătăria sau baia.
+
+  Pentru a spune ce este într-un loc, folosești **има** (este, sunt), care nu se schimbă: **У соби има један кревет и две столице.** (În cameră sunt un pat și două scaune.) Deocamdată folosește **има** cu un număr; pluralul fără număr cere o formă pe care o înveți mai târziu.
+
+  Uită-te și la plural, fiindcă multe obiecte apar mai multe odată: **столица**, **столице**.
+forms_table:
+  caption: Încăperi
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [кућа, casă]
+  - [стан, apartament]
+  - [соба, cameră]
+  - [спаваћа соба, dormitor]
+  - [дневна соба, sufragerie]
+  - [кухиња, bucătărie]
+  - [купатило, baie]
+  - [тераса, 'balcon, terasă']
+  - [двориште, curte]
+  - [спрат, etaj]
+  - [лифт, lift]
+more_tables:
+- caption: Mobilă
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['сто, столови', 'masă, mese']
+  - ['столица, столице', 'scaun, scaune']
+  - ['кревет, кревети', 'pat, paturi']
+  - ['орман, ормани', 'dulap, dulapuri']
+  - [кауч, canapea]
+  - [полица, raft]
+  - [лампа, lampă]
+  - [огледало, oglindă]
+  - [тепих, covor]
+- caption: Lucruri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [врата, ușă (pl.)]
+  - [прозор, fereastră]
+  - ['кључ, кључеви', 'cheie, chei']
+  - [фрижидер, frigider]
+  - [шпорет, aragaz]
+  - [машина за веш, mașină de spălat]
+  - [телевизор, televizor]
+  - [рачунар, calculator]
+  - [телефон, telefon]
+  - [пешкир, prosop]
+  - [сапун, săpun]
+- caption: Cum este
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['велики, велика', mare]
+  - ['мали, мала', 'mic, mică']
+  - ['чист, чиста', 'curat, curată']
+  - ['прљав, прљава', 'murdar, murdară']
+  - ['топао, топла', 'cald, caldă']
+  - ['хладан, хладна', rece]
+  - ['светао, светла', 'luminos, luminoasă']
+  - ['удобан, удобна', 'confortabil, confortabilă']
+exceptions:
+- '**Врата** este mereu la plural: **Врата су отворена.** (Ușa este deschisă.)'
+- '**Сто** (masă) își recapătă un **л**: **на столу**, plural **столови**. Numărul 100 se scrie la fel: **сто**.'
+typical_errors:
+- wrong: Врата је отворена.
+  right: Врата су отворена.
+  why: Врата are doar plural.
+- wrong: моја велика стан
+  right: мој велики стан
+  why: Стан este masculin.
+examples:
+- target: Наш стан је мали, али светао.
+  translation: Apartamentul nostru este mic, dar luminos.
+- target: Кључеви су на столу.
+  translation: Cheile sunt pe masă.
+- target: Где је купатило, молим вас?
+  translation: Unde este baia, vă rog?
+- target: Кухиња има велики прозор.
+  translation: Bucătăria are o fereastră mare.
+- target: Столице су нове.
+  translation: Scaunele sunt noi.

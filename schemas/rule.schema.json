@@ -38,6 +38,14 @@
       "minimum": 1,
       "description": "Ordre d'introduction dans le programme."
     },
+    "kind": {
+      "enum": [
+        "alphabet",
+        "grammaire",
+        "vocabulaire"
+      ],
+      "description": "Sorte de leçon. Absent : grammaire. L'accueil l'affiche et la progression compte séparément grammaire et vocabulaire."
+    },
     "prerequisites": {
       "type": "array",
       "uniqueItems": true,

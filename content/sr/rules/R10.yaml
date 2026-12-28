@@ -1,9 +1,9 @@
 id: R10
 title: 'Acuzativul: Имам сестру, читам књигу'
 level: A1
-order: 10
+order: 13
 prerequisites: [R09]
-review_status: a_relire
+review_status: valide
 glossary_terms: [caz, nominativ, acuzativ, insufletit]
 explanation: |
   În sârbă, substantivul își schimbă finalul după rolul lui în propoziție. Fiecare rol are un **caz**. Până acum ai folosit **nominativul**: cine face acțiunea.
@@ -49,6 +49,7 @@ exceptions:
 - 'Cuvintele masculine în **-а** se schimbă ca femininele: **тата** → **Волим тату.** Posesivul rămâne însă la masculin: **Видим твог тату.**'
 - 'După **за** (pentru) vine acuzativul: **за маму**, **за брата**.'
 - 'Animalele sunt ființe: **пас** → **Имам пса.** Aici vocala а dispare.'
+- '„Vă rog” se spune **молим вас**: **вас** este acuzativul lui **ви**. **Једну кафу, молим вас.**'
 typical_errors:
 - wrong: Имам сестра.
   right: Имам сестру.

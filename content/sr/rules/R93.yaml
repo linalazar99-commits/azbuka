@@ -1,0 +1,89 @@
+id: R93
+title: 'Cuvinte: cercetare și scris academic'
+level: C1
+order: 91
+kind: vocabulaire
+prerequisites: [R42]
+review_status: a_relire
+glossary_terms: [conector, registru]
+explanation: |
+  Într-un text academic, autorul se retrage în spatele formulelor impersonale: **може се закључити** (se poate conchide), **уочава се** (se observă), **показало се да** (s-a dovedit că).
+
+  Structura obișnuită: **увод** (introducere), **методе**, **резултати**, **расправа** sau **дискусија** (discuție), **закључак** (concluzie).
+forms_table:
+  caption: Lucrarea
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [истраживање, cercetare]
+  - [увод, introducere]
+  - [расправа, 'discuție, dezbatere']
+  - [закључак, concluzie]
+  - [сажетак, rezumat]
+  - [фуснота, notă de subsol]
+  - [навод, 'citat, afirmație citată']
+  - [извор, sursă]
+  - [литература, bibliografie]
+  - [рукопис, manuscris]
+  - [часопис, revistă de specialitate]
+more_tables:
+- caption: Metoda
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [узорак, eșantion]
+  - [упитник, chestionar]
+  - ['испитаник, испитаница', 'participant, participantă la studiu']
+  - [мерење, măsurare]
+  - [претпоставка, 'ipoteză, presupunere']
+  - [поређење, comparație]
+  - [променљива, variabilă]
+  - ['поуздан, поуздана', 'fiabil, fiabilă']
+  - ['сразмеран, сразмерна', 'proporțional, proporțională']
+  - [узрочна веза, legătură cauzală]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['испитати, испитам', 'a examina, a studia']
+  - ['утврдити, утврдим', 'a stabili, a constata']
+  - ['указати на, укажем на', a indica]
+  - ['потврдити, потврдим', a confirma]
+  - ['проистећи, проистекне', a rezulta]
+  - ['обухватити, обухватим', a cuprinde]
+  - ['навести, наведем', 'a cita, a menționa']
+  - ['допринети, допринесем', a contribui]
+  - ['одступати, одступам', a se abate]
+- caption: Formule
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [на основу, pe baza]
+  - [у складу са, în conformitate cu]
+  - [за разлику од, spre deosebire de]
+  - [с обзиром на, având în vedere]
+  - [према подацима, conform datelor]
+  - [у оквиру, în cadrul]
+  - [у односу на, 'față de, în raport cu']
+  - [како се чини, după cât se pare]
+exceptions:
+- '**У складу са** cere instrumentalul: **у складу са законом**. **На основу** cere genitivul: **на основу резултата**.'
+- '**Допринети** cere dativul: **допринети развоју** (a contribui la dezvoltare).'
+typical_errors:
+- wrong: у складу са закона
+  right: у складу са законом
+  why: Aici са cere instrumentalul.
+- wrong: То доприноси на успех.
+  right: То доприноси успеху.
+  why: Допринети cere dativul, fără на.
+examples:
+- target: Резултати указују на значајне разлике.
+  translation: Rezultatele indică diferențe semnificative.
+- target: На основу узорка не може се донети општи закључак.
+  translation: Pe baza eșantionului nu se poate trage o concluzie generală.
+- target: За разлику од ранијих истраживања, ово обухвата и села.
+  translation: Spre deosebire de cercetările anterioare, aceasta cuprinde și satele.
+- target: Показало се да је претпоставка била погрешна.
+  translation: S-a dovedit că ipoteza era greșită.
+- target: Овај рад доприноси бољем разумевању проблема.
+  translation: Lucrarea aceasta contribuie la o mai bună înțelegere a problemei.

@@ -1,0 +1,108 @@
+id: T06
+level: A2
+order: 6
+title: Огласи за станове
+title_translation: Anunțuri de închiriere
+rules: [R60, R66]
+paragraphs:
+- - target: Издајем једнособан стан у центру, на другом спрату.
+    translation: Dau în chirie un apartament cu o cameră în centru, la etajul al doilea.
+  - target: Стан је намештен, има нову кухињу и мали балкон.
+    translation: Apartamentul este mobilat, are o bucătărie nouă și un balcon mic.
+  - target: Кирија је триста евра месечно, а рачуни се плаћају посебно.
+    translation: Chiria este de trei sute de euro pe lună, iar facturile se plătesc separat.
+  - target: Близу су аутобуска станица и пијаца.
+    translation: Stația de autobuz și piața sunt aproape.
+  - target: Кућни љубимци нису дозвољени.
+    translation: Animalele de companie nu sunt permise.
+- - target: Тражим цимерку за велики, светао стан близу факултета.
+    translation: Caut o colegă de apartament pentru un apartament mare și luminos, aproape de facultate.
+  - target: Имаш своју собу, а купатило и кухињу делимо.
+    translation: Ai camera ta, iar baia și bucătăria le împărțim.
+  - target: Не пушим и волим тишину, посебно пред испите.
+    translation: Nu fumez și îmi place liniștea, mai ales înaintea examenelor.
+  - target: Имам старог, мирног мачка који се зове Тоша.
+    translation: Am un motan bătrân și liniștit, pe care îl cheamă Toša.
+  - target: Ако волиш животиње, јави се!
+    translation: Dacă îți plac animalele, scrie-mi!
+- - target: Породица са двоје деце тражи кућу са двориштем на дуже време.
+    translation: O familie cu doi copii caută o casă cu curte pe termen lung.
+  - target: Може и на крају града, ако има школа у близини.
+    translation: Se poate și la marginea orașului, dacă este o școală în apropiere.
+  - target: Можемо сами да окречимо и да средимо двориште.
+    translation: Putem să zugrăvim singuri și să aranjăm curtea.
+  - target: Плаћамо редовно и чувамо туђе ствари.
+    translation: Plătim la timp și avem grijă de lucrurile altora.
+- - target: Ана је студенткиња, има малог пса и мало новца.
+    translation: Ana este studentă, are un câine mic și puțini bani.
+  - target: Пажљиво чита огласе.
+    translation: Citește anunțurile cu atenție.
+  - target: Шта мислиш, коме треба да се јави?
+    translation: Ce crezi, cui trebuie să îi scrie?
+words:
+- form: огласи
+  lemma: оглас
+  translation: anunț
+- form: издајем
+  lemma: издавати
+  translation: a da în chirie
+- form: једнособан
+  lemma: једнособан
+  translation: cu o cameră
+- form: намештен
+  lemma: намештен
+  translation: mobilat
+- form: кирија
+  lemma: кирија
+  translation: chirie
+- form: рачуни
+  lemma: рачун
+  translation: factură
+- form: посебно
+  lemma: посебно
+  translation: separat, mai ales
+- form: кућни љубимци
+  lemma: кућни љубимац
+  translation: animal de companie
+- form: дозвољени
+  lemma: дозвољен
+  translation: permis
+- form: цимерку
+  lemma: цимерка
+  translation: colegă de cameră sau de apartament
+- form: делимо
+  lemma: делити
+  translation: a împărți
+- form: тишину
+  lemma: тишина
+  translation: liniște
+- form: испите
+  lemma: испит
+  translation: examen
+- form: окречимо
+  lemma: окречити
+  translation: a zugrăvi
+- form: редовно
+  lemma: редовно
+  translation: regulat, la timp
+- form: туђе
+  lemma: туђ
+  translation: al altcuiva
+questions:
+- question: Ce nu este permis în apartamentul din centru?
+  choices: [Copiii, Animalele de companie, Fumatul]
+  answer: Animalele de companie
+  explanation: Кућни љубимци нису дозвољени.
+- question: Ce propune familia cu doi copii?
+  choices: [Să plătească mai mult, Să zugrăvească singură, Să cumpere casa]
+  answer: Să zugrăvească singură
+  explanation: Можемо сами да окречимо и да средимо двориште.
+- question: Cui ar fi bine să îi scrie Ana?
+  choices: [Studentei cu motanul Toša, Proprietarului din centru, Familiei cu doi copii]
+  answer: Studentei cu motanul Toša
+  explanation: 'Ana are un câine, iar în apartamentul din centru animalele nu sunt permise. În al doilea anunț se caută o colegă căreia să îi placă animalele: Ако волиш животиње, јави се!'
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

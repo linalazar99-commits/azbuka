@@ -1,9 +1,9 @@
 id: R13
 title: 'Genitivul: кућа мог брата, без шећера, нема воде'
 level: A1
-order: 13
+order: 23
 prerequisites: [R12]
-review_status: a_relire
+review_status: valide
 glossary_terms: [caz, genitiv, prepozitie]
 explanation: |
   **Genitivul** este cazul cel mai folosit după prepoziții. Formele la singular:

@@ -1,0 +1,49 @@
+id: R71
+title: 'Cineva, oricine, fiecare: неко, било ко, свако'
+level: B1
+order: 64
+kind: grammaire
+prerequisites: [R58]
+review_status: a_relire
+glossary_terms: [caz]
+explanation: |
+  Știi deja **неко** (cineva) și **нико** (nimeni). Mai sunt trei familii utile:
+
+  - **било ко** = oricine, indiferent cine: **Питај било кога.**
+  - **ико** = cineva, în întrebări și după „fără” sau „dacă”: **Да ли је ико звао?** (A sunat cineva?)
+  - **свако** = fiecare: **Свако има свој проблем.**
+
+  **Сав** (tot) și **сви** (toți) se schimbă după gen și număr: **сав новац** (toți banii), **сва храна** (toată mâncarea), **све време** (tot timpul), **сви људи** (toți oamenii).
+forms_table:
+  caption: Familii de cuvinte
+  target_columns: [0, 1, 2, 3]
+  headers: [cineva, oricine, vreunul (în întrebări), fiecare sau tot]
+  rows:
+  - [неко, било ко, ико, свако]
+  - [нешто, било шта, ишта, све]
+  - [негде, било где, игде, свуда]
+  - [некад, било када, икад, увек]
+  - [неки, било који, иједан, сваки]
+  - [некакав, било какав, икакав, свакакав]
+exceptions:
+- '**Било** nu se schimbă, dar cuvântul de după el, da: **било кога**, **било коме**, **с било ким** sau **било с ким**.'
+- '**Свако** (fiecare om) stă singur; **сваки** (fiecare) stă lângă un substantiv: **сваки дан**.'
+- '**Неки** înseamnă și „unii”: **Неки воле кафу, неки чај.**'
+typical_errors:
+- wrong: Свако дан вежбам.
+  right: Сваки дан вежбам.
+  why: Lângă substantiv pui сваки.
+- wrong: Питај било ко.
+  right: Питај било кога.
+  why: Било nu se schimbă, dar ко trece la acuzativ.
+examples:
+- target: Можеш да дођеш било када.
+  translation: Poți veni oricând.
+- target: Да ли си икад била на Копаонику?
+  translation: Ai fost vreodată pe Kopaonik?
+- target: Свако греши.
+  translation: Fiecare greșește.
+- target: Сви су дошли осим Ане.
+  translation: Au venit toți, în afară de Ana.
+- target: Отишао је без икаквог објашњења.
+  translation: A plecat fără nicio explicație.

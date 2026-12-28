@@ -1,0 +1,80 @@
+id: R91
+title: 'Cuvinte: gândire, dezbatere și nuanțe de opinie'
+level: C1
+order: 90
+kind: vocabulaire
+prerequisites: [R42]
+review_status: a_relire
+glossary_terms: [conector]
+explanation: |
+  Aici alegi exact cât de sigur ești. **Тврдим** (susțin) este tare, **сматрам** (consider) este neutru, **претпостављам** (presupun) este prudent, iar **чини ми се** (mi se pare) lasă loc de îndoială.
+
+  Pentru a răspunde politicos unei păreri: **Делимично се слажем** (Sunt parțial de acord), **То је спорно** (Asta este discutabil), **Не бих рекла** (Nu aș zice).
+forms_table:
+  caption: A gândi
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['расуђивати, расуђујем', 'a judeca, a raționa']
+  - ['претпоставити, претпоставим', a presupune]
+  - ['закључити, закључим', a conchide]
+  - ['подразумевати, подразумевам', 'a subînțelege, a implica']
+  - ['наслутити, наслутим', 'a bănui, a intui']
+  - ['преиспитати, преиспитам', a reexamina]
+  - ['схватити, схватим', 'a înțelege, a pricepe']
+  - ['разликовати, разликујем', a deosebi]
+  - [процена, evaluare]
+  - [увид, 'perspectivă, înțelegere']
+  - [здрав разум, judecată sănătoasă]
+more_tables:
+- caption: A dezbate
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [тврдња, afirmație]
+  - ['поткрепити, поткрепим', a susține cu dovezi]
+  - ['оспорити, оспорим', a contesta]
+  - ['оповргнути, оповргнем', a infirma]
+  - ['заступати став, заступам став', a susține o poziție]
+  - [приговор, obiecție]
+  - [противречност, contradicție (f.)]
+  - [предрасуда, prejudecată]
+  - [полазна тачка, punct de plecare]
+  - [сагласност, 'acord, consens (f.)']
+  - [сучељавање, confruntare]
+- caption: Nuanțe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [вероватно, probabil]
+  - [очигледно, evident]
+  - [наводно, 'chipurile, se pare că']
+  - [донекле, într-o oarecare măsură]
+  - [углавном, 'în general, mai ales']
+  - [искључиво, exclusiv]
+  - ['суштински, суштинска', 'esențial, esențială']
+  - ['неоспоран, неоспорна', 'incontestabil, incontestabilă']
+  - ['двосмислен, двосмислена', 'ambiguu, ambiguă']
+  - ['споран, спорна', 'discutabil, discutabilă']
+  - ['пресудан, пресудна', 'decisiv, decisivă']
+exceptions:
+- '**Наводно** arată că informația nu este verificată: **Наводно је дао отказ.** (Se zice că și-a dat demisia.)'
+- '**Подразумева се** înseamnă „se înțelege de la sine”.'
+typical_errors:
+- wrong: Он оспорава на то.
+  right: Он то оспорава.
+  why: Оспорити cere direct acuzativul.
+- wrong: Сагласност је постигнут.
+  right: Сагласност је постигнута.
+  why: Noțiunile formate cu -ост sunt feminine.
+examples:
+- target: Та тврдња није ничим поткрепљена.
+  translation: Acea afirmație nu este susținută de nimic.
+- target: Донекле се слажем, али бих додала један приговор.
+  translation: Sunt de acord într-o oarecare măsură, dar aș adăuga o obiecție.
+- target: Подразумева се да ћемо поделити трошкове.
+  translation: Se înțelege de la sine că vom împărți cheltuielile.
+- target: Његов одговор је био намерно двосмислен.
+  translation: Răspunsul lui a fost intenționat ambiguu.
+- target: Време је било пресудно.
+  translation: Timpul a fost decisiv.

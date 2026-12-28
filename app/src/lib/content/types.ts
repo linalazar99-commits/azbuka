@@ -17,6 +17,8 @@ export interface Rule {
   title: string;
   level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
   order: number;
+  /** Sorte de leçon ; absent : grammaire. */
+  kind?: 'alphabet' | 'grammaire' | 'vocabulaire';
   prerequisites: RuleId[];
   explanation: string;
   forms_table: Table;
@@ -77,6 +79,42 @@ export interface Exercise {
   status: 'valide';
 }
 
+export type TextId = string; // T01
+
+export interface Sentence {
+  target: string;
+  translation: string;
+}
+
+/** Mot à apprendre avec un texte : la forme écrite dans le texte, et celle du dictionnaire. */
+export interface TextWord {
+  form: string;
+  lemma: string;
+  translation: string;
+}
+
+export interface TextQuestion {
+  question: string;
+  choices: string[];
+  answer: string;
+  explanation: string;
+}
+
+/** Texte à lire (schemas/text.schema.json). */
+export interface ReadingText {
+  id: TextId;
+  level: Rule['level'];
+  order: number;
+  title: string;
+  title_translation: string;
+  /** Leçons que le texte met en pratique. */
+  rules: RuleId[];
+  paragraphs: Sentence[][];
+  words: TextWord[];
+  questions: TextQuestion[];
+  status: 'valide';
+}
+
 export interface GlossaryEntry {
   id: string;
   term: string;
@@ -120,6 +158,8 @@ export interface ContentBundle {
   words: Word[];
   exercises: Exercise[];
   glossary: GlossaryEntry[];
+  /** Textes à lire (depuis la version 4 du format). */
+  texts: ReadingText[];
   retired_exercise_ids?: ExerciseId[];
 }
 

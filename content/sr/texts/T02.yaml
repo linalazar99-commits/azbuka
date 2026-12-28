@@ -1,0 +1,90 @@
+id: T02
+level: A1
+order: 2
+title: Поруке на фрижидеру
+title_translation: Mesaje pe frigider
+rules: [R12, R13, R50]
+paragraphs:
+- - target: Сара, ручак је на столу.
+    translation: Sara, prânzul este pe masă.
+  - target: Супа је у фрижидеру, а хлеб је у кухињи.
+    translation: Supa este în frigider, iar pâinea este în bucătărie.
+  - target: Ја сам на послу до пет.
+    translation: Eu sunt la serviciu până la cinci.
+  - target: Твоја мама
+    translation: Mama ta
+- - target: Мама, идем код Милице.
+    translation: Mamă, merg la Milica.
+  - target: Учимо заједно за школу.
+    translation: Învățăm împreună pentru școală.
+  - target: Враћам се у седам.
+    translation: Mă întorc la șapte.
+  - target: Телефон је код мене! Сара
+    translation: Telefonul este la mine! Sara
+- - target: Драге моје, у кући нема млека и нема јаја.
+    translation: Dragele mele, în casă nu este lapte și nu sunt ouă.
+  - target: Ја купујем хлеб и воће.
+    translation: Eu cumpăr pâine și fructe.
+  - target: Ко купује млеко?
+    translation: Cine cumpără lapte?
+  - target: Вечерас гледамо филм, зато не касните! Тата
+    translation: Diseară ne uităm la un film, așa că nu întârziați! Tata
+- - target: 'Лука не зна да пише, али ту је његов цртеж: један велики пас.'
+    translation: 'Luka nu știe să scrie, dar iată desenul lui: un câine mare.'
+  - target: 'Испод цртежа Сара пише: „Лука жели пса!”'
+    translation: 'Sub desen, Sara scrie: „Luka vrea un câine!”'
+words:
+- form: поруке
+  lemma: порука
+  translation: mesaj
+- form: фрижидеру
+  lemma: фрижидер
+  translation: frigider
+- form: ручак
+  lemma: ручак
+  translation: prânz
+- form: столу
+  lemma: сто
+  translation: masă
+- form: заједно
+  lemma: заједно
+  translation: împreună
+- form: враћам се
+  lemma: враћати се
+  translation: a se întoarce
+- form: купујем
+  lemma: куповати
+  translation: a cumpăra
+- form: вечерас
+  lemma: вечерас
+  translation: diseară
+- form: касните
+  lemma: каснити
+  translation: a întârzia
+- form: цртеж
+  lemma: цртеж
+  translation: desen
+- form: испод
+  lemma: испод
+  translation: sub
+- form: жели
+  lemma: желети
+  translation: a dori, a vrea
+questions:
+- question: Unde este supa?
+  choices: [Pe masă, În frigider, La serviciu]
+  answer: În frigider
+  explanation: Супа је у фрижидеру.
+- question: Unde merge Sara?
+  choices: [La serviciu, La Milica, La cinematograf]
+  answer: La Milica
+  explanation: Идем код Милице.
+- question: Ce scrie tata că nu este în casă?
+  choices: [Lapte și ouă, Pâine și fructe, Supă]
+  answer: Lapte și ouă
+  explanation: У кући нема млека и нема јаја.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

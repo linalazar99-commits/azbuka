@@ -2,6 +2,7 @@ id: R04
 title: "Alfabetul 4: Г Ж З Ф, prin oraș"
 level: A1
 order: 4
+kind: alphabet
 prerequisites: [R03]
 review_status: valide
 letters: [Г, Ж, З, Ф]

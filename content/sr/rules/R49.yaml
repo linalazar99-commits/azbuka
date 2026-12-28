@@ -1,0 +1,128 @@
+id: R49
+title: 'Numerele, ora și zilele: Колико је сати?'
+level: A1
+order: 11
+kind: grammaire
+prerequisites: [R46]
+review_status: a_relire
+explanation: |
+  De la 11 la 19, numerele se termină în **-наест**: **дванаест**, **петнаест**. Zecile se termină în **-десет**: **педесет**. Între zeci și unități poți pune **и**: **двадесет (и) пет**.
+
+  **1** și **2** își schimbă forma: **један сат**, **једна кафа**, **једно пиво**; **два сата**, **две кафе**, **два пива**.
+
+  După numere, substantivul se schimbă. Pentru oră ai nevoie doar de trei forme:
+
+  - 1 → **сат**: **један сат**;
+  - 2, 3, 4 → **сата**: **два сата**;
+  - de la 5 la 20 → **сати**: **пет сати**.
+
+  **Atenție la jumătate:** **пола осам** înseamnă 7:30, adică jumătate din ora a opta. La fel este în germană.
+forms_table:
+  caption: De la 0 la 10
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [нула, '0']
+  - ['један, једна, једно', '1']
+  - ['два, две', '2']
+  - [три, '3']
+  - [четири, '4']
+  - [пет, '5']
+  - [шест, '6']
+  - [седам, '7']
+  - [осам, '8']
+  - [девет, '9']
+  - [десет, '10']
+more_tables:
+- caption: De la 11 la 1000
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [једанаест, '11']
+  - [дванаест, '12']
+  - [тринаест, '13']
+  - [четрнаест, '14']
+  - [петнаест, '15']
+  - [шеснаест, '16']
+  - [седамнаест, '17']
+  - [осамнаест, '18']
+  - [деветнаест, '19']
+  - [двадесет, '20']
+  - [двадесет један, '21']
+  - [тридесет, '30']
+  - [четрдесет, '40']
+  - [педесет, '50']
+  - [шездесет, '60']
+  - [седамдесет, '70']
+  - [осамдесет, '80']
+  - [деведесет, '90']
+  - [сто, '100']
+  - [двеста, '200']
+  - [хиљаду, '1000']
+- caption: Ora
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['Колико је сати?', 'Cât este ceasul?']
+  - [Један је сат., Este ora unu.]
+  - [Два су сата., Este ora două.]
+  - [Пет је сати., Este ora cinci.]
+  - [пола осам, șapte și jumătate]
+  - [седам и петнаест, șapte și un sfert]
+  - [десет до осам, opt fără zece]
+  - [у осам, la opt]
+  - [подне, amiază]
+  - [поноћ, miezul nopții (f.)]
+- caption: Zilele
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [понедељак, luni]
+  - [уторак, marți]
+  - [среда, miercuri]
+  - [четвртак, joi]
+  - [петак, vineri]
+  - [субота, sâmbătă]
+  - [недеља, 'duminică, săptămână']
+  - [данас, astăzi]
+  - [сутра, mâine]
+  - [јуче, ieri]
+  - [викенд, weekend]
+- caption: Lunile
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [јануар, ianuarie]
+  - [фебруар, februarie]
+  - [март, martie]
+  - [април, aprilie]
+  - [мај, mai]
+  - [јун, iunie]
+  - [јул, iulie]
+  - [август, august]
+  - [септембар, septembrie]
+  - [октобар, octombrie]
+  - [новембар, noiembrie]
+  - [децембар, decembrie]
+exceptions:
+- '„Luni” (când?) se spune cu **у**: **у понедељак**, **у среду**, **у суботу**.'
+- Zilele și lunile se scriu cu literă mică.
+- În vorbirea rapidă, numerele se scurtează mult. În scris folosești formele întregi.
+typical_errors:
+- wrong: Осам и по је пола осам.
+  right: Седам и по је пола осам.
+  why: Пола осам este 7:30, nu 8:30.
+- wrong: две сата
+  right: два сата
+  why: 'Сат este masculin: два. Две merge cu femininul: две кафе.'
+examples:
+- target: Колико је сати? Пола осам.
+  translation: Cât este ceasul? Șapte și jumătate.
+- target: Видимо се у петак у шест.
+  translation: Ne vedem vineri la șase.
+- target: Имам двадесет пет година.
+  translation: Am douăzeci și cinci de ani.
+- target: Данас је среда, а сутра је четвртак.
+  translation: Astăzi este miercuri, iar mâine este joi.
+- target: Колико кошта кафа? Двеста динара.
+  translation: Cât costă cafeaua? Două sute de dinari.

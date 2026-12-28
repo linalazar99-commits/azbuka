@@ -1,9 +1,9 @@
 id: R15
 title: 'Viitorul: радићу, сутра ћу радити'
 level: A2
-order: 15
+order: 26
 prerequisites: [R14]
-review_status: a_relire
+review_status: valide
 glossary_terms: [infinitiv, enclitic]
 explanation: |
   Viitorul se face cu formele scurte **ћу, ћеш, ће, ћемо, ћете, ће** și infinitivul. Seamănă cu „**voi** lucra”.

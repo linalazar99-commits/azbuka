@@ -1,0 +1,95 @@
+id: R84
+title: 'Cuvinte: bani și economie'
+level: B2
+order: 70
+kind: vocabulaire
+prerequisites: [R32]
+review_status: a_relire
+glossary_terms: [genitiv]
+explanation: |
+  În economie se vorbește despre creșteri și scăderi: **Цене расту.** (Prețurile cresc.) **Извоз је порастао за пет одсто.** (Exportul a crescut cu cinci la sută.)
+
+  „La sută” se spune **одсто** sau **посто**, iar diferența se arată cu **за** + acuzativ: **порасти за десет одсто**.
+forms_table:
+  caption: Bani personali
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [рачун, 'cont, factură']
+  - [штедња, 'economii, economisire']
+  - [кредит, 'credit, împrumut']
+  - [дуг, datorie]
+  - [рата, rată]
+  - [камата, dobândă]
+  - ['зарадити, зарадим', a câștiga (bani)]
+  - ['уштедети, уштедим', a economisi (o sumă)]
+  - ['позајмити, позајмим', a împrumuta]
+  - ['дуговати, дугујем', a datora]
+  - ['подићи новац, подигнем новац', a retrage bani]
+  - [трошкови, cheltuieli (pl.)]
+more_tables:
+- caption: Economia
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [привреда, economie]
+  - [тржиште, piață]
+  - [инфлација, inflație]
+  - [криза, criză]
+  - [раст, creștere]
+  - [пад, scădere]
+  - [добит, profit (f.)]
+  - [губитак, pierdere]
+  - [улагање, investiție]
+  - ['улагати, улажем', a investi]
+  - [извоз, export]
+  - [увоз, import]
+  - [роба, marfă]
+  - [порез, impozit]
+- caption: Oameni și firme
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['предузетник, предузетница', 'întreprinzător, întreprinzătoare']
+  - [потрошач, consumator]
+  - [произвођач, producător]
+  - [радна снага, forță de muncă]
+  - [банкрот, faliment]
+  - [берза, bursă]
+  - [акција, 'acțiune, ofertă specială']
+  - [осигурање, asigurare]
+  - [наследство, moștenire]
+- caption: Mișcări
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['порасти, порасте', a crește]
+  - ['опасти, опадне', a scădea]
+  - ['поскупети, поскупи', a se scumpi]
+  - ['појефтинити, појефтини', a se ieftini]
+  - ['удвостручити, удвостручим', a dubla]
+  - [одсто, la sută]
+  - ['просечан, просечна', 'mediu, medie']
+  - ['укупан, укупна', 'total, totală']
+  - [буџет, buget]
+exceptions:
+- '**Рачун** are multe sensuri: cont la bancă, factură, bon, dar și calcul.'
+- '**На акцији** într-un magazin înseamnă „la ofertă”.'
+typical_errors:
+- wrong: Цене су порасле од десет одсто.
+  right: Цене су порасле за десет одсто.
+  why: Diferența se arată cu за.
+- wrong: Позајмио сам њега новац.
+  right: Позајмио сам му новац.
+  why: Cui? Dativ.
+examples:
+- target: Струја је поскупела за осам одсто.
+  translation: Curentul s-a scumpit cu opt la sută.
+- target: Отплаћујемо кредит већ десет година.
+  translation: De zece ani plătim rate la credit.
+- target: Фирма послује с губитком.
+  translation: Firma lucrează în pierdere.
+- target: Просечна плата је мања него у суседним земљама.
+  translation: Salariul mediu este mai mic decât în țările vecine.
+- target: Уложио је све што је уштедео.
+  translation: A investit tot ce a economisit.

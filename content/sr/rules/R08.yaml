@@ -1,9 +1,9 @@
 id: R08
 title: 'A fi: сам, си, је, și negația нисам'
 level: A1
-order: 8
+order: 9
 prerequisites: [R07]
-review_status: a_relire
+review_status: valide
 glossary_terms: [infinitiv, enclitic, persoana]
 explanation: |
   Verbul **бити** (a fi) are forme **scurte**, fără accent. Ele nu pot sta niciodată primele în propoziție. De obicei vin pe locul al doilea: **Ја сам Ана.** sau **Уморна сам.**
@@ -28,6 +28,7 @@ exceptions:
 - 'Cu o persoană căreia îi vorbești politicos folosești **ви сте**, la plural: **Да ли сте уморни?** În scris, Ви se scrie adesea cu literă mare.'
 - 'Adjectivul ține cont de persoana despre care vorbești: un bărbat spune despre el **Уморан сам**, o femeie spune **Уморна сам**.'
 - 'Mai există o formă de întrebare, cu forma lungă și **ли**: **Јеси ли уморан?** Înseamnă același lucru. La „el, ea” se spune **Је ли**: **Је ли уморан?** Este singurul loc în care **је** stă primul.'
+- 'Pentru „medic” există două cuvinte, amândouă masculine: **лекар**, cuvântul obișnuit pentru meserie, și **доктор**, mai ales în vorbire.'
 typical_errors:
 - wrong: Сам уморан.
   right: Уморан сам.

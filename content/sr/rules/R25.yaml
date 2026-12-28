@@ -1,9 +1,9 @@
 id: R25
 title: 'Cazurile la plural: са пријатељима, много људи'
 level: B1
-order: 25
+order: 50
 prerequisites: [R11, R21, R24]
-review_status: a_relire
+review_status: valide
 glossary_terms: [caz, plural, genitiv]
 explanation: |
   La plural, trei cazuri au **aceeași formă**: dativ, instrumental și locativ.

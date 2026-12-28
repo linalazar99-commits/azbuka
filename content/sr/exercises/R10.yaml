@@ -1,0 +1,555 @@
+# Exercices de la règle R10.
+- id: E00387
+  rule_id: R10
+  word_ids: [W0202, W0080]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Пијем кафу.
+  translation: Beau cafea.
+  prompt: Пијем ___.
+  choices: [кафа, кафи, кафу]
+  accepted_answers: [кафу]
+  explanation: 'Ce beau? Femininul în -а trece la -у: кафу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00388
+  rule_id: R10
+  word_ids: [W0232, W0028]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Имам сестру.
+  translation: Am o soră.
+  prompt: Имам ___.
+  choices: [сестру, сестра, сестри]
+  accepted_answers: [сестру]
+  explanation: 'Pe cine am? Femininul în -а trece la -у: сестру.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00389
+  rule_id: R10
+  word_ids: [W0235, W0055]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Чекам брата.
+  translation: Îl aștept pe fratele meu.
+  prompt: Чекам ___.
+  choices: [брат, брату, брата]
+  accepted_answers: [брата]
+  explanation: 'O persoană la masculin primește -а: брата.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00390
+  rule_id: R10
+  word_ids: [W0236, W0034, W0101]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Видим нову школу.
+  translation: Văd o școală nouă.
+  prompt: Видим ___ школу.
+  choices: [нова, нови, нову]
+  accepted_answers: [нову]
+  explanation: 'Adjectivul se schimbă odată cu substantivul: нову школу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00391
+  rule_id: R10
+  word_ids: [W0165, W0234, W0117, W0237, W0009, W0055]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ана купује књигу за мог брата.
+  translation: Ana cumpără o carte pentru fratele meu.
+  prompt: Ана купује књигу за ___ брата.
+  choices: [моја, мој, мог]
+  accepted_answers: [мог]
+  explanation: 'За cere acuzativul: за мог брата.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00392
+  rule_id: R10
+  word_ids: [W0100, W0117]
+  type: phrase_a_trou
+  instruction: Pune књига la forma potrivită.
+  target: Читам књигу.
+  translation: Citesc o carte.
+  prompt: Читам ___.
+  accepted_answers: [књигу]
+  explanation: 'Ce citesc? Acuzativ: књигу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00393
+  rule_id: R10
+  word_ids: [W0165, W0232, W0107]
+  type: phrase_a_trou
+  instruction: Pune кућа la forma potrivită.
+  target: Ана има кућу.
+  translation: Ana are o casă.
+  prompt: Ана има ___.
+  accepted_answers: [кућу]
+  explanation: 'Ce are? Acuzativ: кућу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00394
+  rule_id: R10
+  word_ids: [W0235, W0114]
+  type: phrase_a_trou
+  instruction: Pune пријатељ la forma potrivită.
+  target: Чекамо пријатеља.
+  translation: Așteptăm un prieten.
+  prompt: Чекамо ___.
+  accepted_answers: [пријатеља]
+  explanation: 'O persoană la masculin primește -а: пријатеља.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00395
+  rule_id: R10
+  word_ids: [W0177, W0197, W0096]
+  type: phrase_a_trou
+  instruction: Pune чоколада la forma potrivită.
+  target: Марко воли чоколаду.
+  translation: Lui Marko îi place ciocolata.
+  prompt: Марко воли ___.
+  accepted_answers: [чоколаду]
+  explanation: 'După волети vine acuzativul: чоколаду.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00396
+  rule_id: R10
+  word_ids: [W0040, W0158, W0236, W0097]
+  type: phrase_a_trou
+  instruction: Pune мачка la forma potrivită.
+  target: Да ли видиш мачку?
+  translation: Vezi pisica?
+  prompt: Да ли видиш ___?
+  accepted_answers: [мачку]
+  explanation: 'Ce vezi? Acuzativ: мачку.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00397
+  rule_id: R10
+  word_ids: [W0233, W0058]
+  type: phrase_a_trou
+  instruction: Pune пас la forma potrivită.
+  target: Немам пса.
+  translation: Nu am câine.
+  prompt: Немам ___.
+  accepted_answers: [пса]
+  explanation: 'Un animal se comportă ca o persoană, iar а din пас dispare: пса.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00398
+  rule_id: R10
+  word_ids: [W0009, W0136, W0100, W0034, W0117]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Tatăl meu citește o carte nouă”.
+  target: Мој отац чита нову књигу.
+  translation: Tatăl meu citește o carte nouă.
+  tokens: [Мој, отац, чита, нову, књигу]
+  accepted_answers: [Мој отац чита нову књигу., Нову књигу чита мој отац., Мој отац нову књигу чита.]
+  explanation: Subiectul este la nominativ, obiectul la acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00399
+  rule_id: R10
+  word_ids: [W0232, W0060, W0107]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Avem o casă mică”.
+  target: Имамо малу кућу.
+  translation: Avem o casă mică.
+  tokens: [Имамо, малу, кућу]
+  accepted_answers: [Имамо малу кућу., Малу кућу имамо.]
+  explanation: Adjectivul și substantivul sunt amândouă la acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00400
+  rule_id: R10
+  word_ids: [W0040, W0158, W0232, W0055, W0041, W0028]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Ai un frate și o soră?”.
+  target: Да ли имаш брата и сестру?
+  translation: Ai un frate și o soră?
+  tokens: [Да, ли, имаш, брата, и, сестру]
+  accepted_answers: ['Да ли имаш брата и сестру?', 'Да ли имаш сестру и брата?']
+  explanation: 'Amândoi sunt la acuzativ: брата, сестру.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00401
+  rule_id: R10
+  word_ids: [W0038, W0234, W0051, W0237, W0140]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Ea cumpără pâine pentru bunica”.
+  target: Она купује хлеб за баку.
+  translation: Ea cumpără pâine pentru bunica.
+  tokens: [Она, купује, хлеб, за, баку]
+  accepted_answers: [Она купује хлеб за баку., Она за баку купује хлеб., За баку она купује хлеб., Она купује за баку хлеб.]
+  explanation: Хлеб este un lucru, deci rămâne la fel; баку este acuzativ după за.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00402
+  rule_id: R10
+  word_ids: [W0232, W0138]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Имам ћерку.
+  translation: Am o fiică.
+  accepted_answers: [Имам ћерку., Ја имам ћерку., Имам једну ћерку., Ја имам једну ћерку.]
+  explanation: 'Ћерка trece la acuzativ: ћерку.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00403
+  rule_id: R10
+  word_ids: [W0202, W0048]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Пијем воду.
+  translation: Beau apă.
+  accepted_answers: [Пијем воду., Ја пијем воду.]
+  explanation: 'Ce beau? Acuzativ: воду.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00404
+  rule_id: R10
+  word_ids: [W0235, W0001]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Чекамо маму.
+  translation: O așteptăm pe mama.
+  accepted_answers: [Чекамо маму., Ми чекамо маму., Чекамо мајку., Ми чекамо мајку.]
+  explanation: 'Sârba nu are nevoie de „pe”: ajunge finalul -у.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00405
+  rule_id: R10
+  word_ids: [W0197, W0081]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Волим музику.
+  translation: Îmi place muzica.
+  accepted_answers: [Волим музику., Ја волим музику.]
+  explanation: După волети vine acuzativul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00406
+  rule_id: R10
+  word_ids: [W0178, W0080, W0047]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Једну кафу, молим.
+  translation: O cafea, vă rog.
+  accepted_answers: ['Једну кафу, молим.', Молим једну кафу., 'Једну кафу, молим вас.', 'Молим вас, једну кафу.', 'Кафу, молим.', 'Кафу, молим вас.']
+  explanation: Cu молим, ce ceri stă la acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00407
+  rule_id: R10
+  word_ids: [W0156, W0234, W0034, W0107]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Они купују нову кућу.
+  translation: Ei cumpără o casă nouă.
+  accepted_answers: [Ei cumpără o casă nouă., Ei își cumpără o casă nouă., Cumpără o casă nouă., Ei cumpără casa nouă., Cumpără casa nouă., Își cumpără o casă nouă.]
+  explanation: Нову кућу este obiectul, la acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00408
+  rule_id: R10
+  word_ids: [W0040, W0158, W0236, W0009, W0139]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Да ли видиш мог мужа?
+  translation: Îl vezi pe soțul meu?
+  accepted_answers: ['Îl vezi pe soțul meu?', 'Îl vezi pe bărbatul meu?']
+  explanation: Мог мужа este acuzativul de la мој муж.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00409
+  rule_id: R10
+  word_ids: [W0233, W0029]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Немамо ауто.
+  translation: Nu avem mașină.
+  accepted_answers: [Nu avem mașină., Noi nu avem mașină., Nu avem o mașină.]
+  explanation: 'Не și имати se contopesc: немамо.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00410
+  rule_id: R10
+  word_ids: [W0124, W0096, W0008, W0237, W0125, W0028]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ова чоколада је за твоју сестру.
+  translation: Ciocolata aceasta este pentru sora ta.
+  accepted_answers: [Ciocolata aceasta este pentru sora ta., Ciocolata aceasta e pentru sora ta., Ciocolata asta este pentru sora ta., Ciocolata asta e pentru sora ta., Această ciocolată este pentru sora
+      ta., Această ciocolată e pentru sora ta.]
+  explanation: 'За cere acuzativul: за твоју сестру.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00411
+  rule_id: R10
+  word_ids: [W0236, W0059, W0130]
+  type: transformation
+  instruction: Începe cu Видим.
+  target: Видим лепу собу.
+  translation: Văd o cameră frumoasă.
+  prompt: Ово је лепа соба. (Видим…)
+  accepted_answers: [Видим лепу собу.]
+  explanation: 'Obiectul trece la acuzativ: лепу собу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00412
+  rule_id: R10
+  word_ids: [W0235, W0125, W0072]
+  type: transformation
+  instruction: Începe cu Чекам.
+  target: Чекам твог друга.
+  translation: Îl aștept pe prietenul tău.
+  prompt: Ово је твој друг. (Чекам…)
+  accepted_answers: [Чекам твог друга., Чекам твојег друга.]
+  explanation: 'O persoană la masculin: твог друга.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00413
+  rule_id: R10
+  word_ids: [W0202, W0042, W0043, W0050]
+  type: transformation
+  instruction: Începe cu Пијем.
+  target: Пијем добро вино.
+  translation: Beau un vin bun.
+  prompt: Ово је добро вино. (Пијем…)
+  accepted_answers: [Пијем добро вино.]
+  explanation: Neutrul rămâne la fel la acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00414
+  rule_id: R10
+  word_ids: [W0232, W0055]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Имам брата.
+  translation: Am un frate.
+  choices: [Имам брата., Имам сестру., Немам брата.]
+  accepted_answers: [Имам брата.]
+  explanation: Имам înseamnă „am”, немам „nu am”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00415
+  rule_id: R10
+  word_ids: [W0235, W0028]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Чекам сестру.
+  translation: O aștept pe sora mea.
+  choices: [Видим сестру., Чекаш сестру., Чекам сестру.]
+  accepted_answers: [Чекам сестру.]
+  explanation: Чекам este „eu aștept”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00416
+  rule_id: R10
+  word_ids: [W0233, W0117]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Немам књигу.
+  translation: Nu am cartea.
+  choices: [Имам књигу., Немам књигу., Немам кућу.]
+  accepted_answers: [Немам књигу.]
+  explanation: Немам înseamnă „nu am”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00417
+  rule_id: R10
+  word_ids: [W0234, W0051, W0041, W0053]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Купујем хлеб и сир.
+  translation: Cumpăr pâine și brânză.
+  accepted_answers: [Купујем хлеб и сир.]
+  explanation: Lucrurile la masculin rămân la fel la acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00418
+  rule_id: R10
+  word_ids: [W0236, W0097]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Видим мачку.
+  translation: Văd o pisică.
+  accepted_answers: [Видим мачку.]
+  explanation: Acuzativul femininului se termină în -у.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00419
+  rule_id: R10
+  word_ids: [W0078, W0008, W0237, W0001]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Ружа је за маму.
+  translation: Trandafirul este pentru mama.
+  choices: [Кафа је за маму., Ружа је за жену., Ружа је за маму.]
+  accepted_answers: [Ружа је за маму.]
+  explanation: 'За cere acuzativul: за маму.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00569
+  rule_id: R10
+  word_ids: [W0178, W0080, W0047, W0337]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Једну кафу, молим вас.
+  translation: O cafea, vă rog.
+  choices: ['Једну кафу, молим вас.', 'Један сок, молим вас.', 'Једну воду, молим вас.']
+  accepted_answers: ['Једну кафу, молим вас.']
+  explanation: 'Кафа trece la acuzativ: једну кафу. Молим вас = vă rog; вас este acuzativul lui ви.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00570
+  rule_id: R10
+  word_ids: [W0178, W0093, W0047, W0337]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Један чај, молим вас.
+  translation: Un ceai, vă rog.
+  accepted_answers: ['Un ceai, vă rog.', 'Vă rog, un ceai.', 'Un ceai, vă rog frumos.', 'Vă rog frumos, un ceai.']
+  explanation: 'Чај este un lucru, la masculin: nu se schimbă la acuzativ. Молим вас = vă rog, pentru o persoană (politicos) sau pentru mai multe.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

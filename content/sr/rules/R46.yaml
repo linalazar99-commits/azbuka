@@ -1,0 +1,99 @@
+id: R46
+title: 'Cuvinte: saluturi și prezentare'
+level: A1
+order: 10
+kind: vocabulaire
+prerequisites: [R08]
+review_status: a_relire
+glossary_terms: [persoana]
+explanation: |
+  Cu **ти** (tu) vorbești cu prietenii, cu familia și cu copiii. Cu **ви** (dumneavoastră) vorbești cu oamenii pe care nu îi cunoști: **Како си?**, dar **Како сте?**
+
+  **Молим** are multe roluri: „te rog”, „cu plăcere” și, cu ton de întrebare, „poftim?”.
+
+  Numele limbii se scrie cu literă mică: **српски**. Numele locuitorilor se scrie cu literă mare: **Србин**, **Српкиња**.
+forms_table:
+  caption: Saluturi
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [здраво, salut]
+  - [ћао, 'salut, pa']
+  - [добро јутро, bună dimineața]
+  - [добар дан, bună ziua]
+  - [добро вече, bună seara]
+  - [лаку ноћ, noapte bună]
+  - [довиђења, la revedere]
+  - [видимо се, ne vedem]
+more_tables:
+- caption: Politețe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [молим, 'vă rog, cu plăcere']
+  - [хвала лепо, mulțumesc frumos]
+  - [нема на чему, n-ai pentru ce]
+  - [извини, scuză-mă]
+  - [извините, scuzați-mă]
+  - [изволите, poftiți]
+  - [наравно, desigur]
+  - [у реду, în regulă]
+- caption: Să ne cunoaștem
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['Како се зовеш?', 'Cum te cheamă?']
+  - [Зовем се Ана., Mă cheamă Ana.]
+  - [Драго ми је., Îmi pare bine.]
+  - ['Како си?', 'Ce mai faci?']
+  - ['Добро сам, хвала.', 'Sunt bine, mulțumesc.']
+  - ['Одакле си?', 'De unde ești?']
+  - [Из Румуније сам., Sunt din România.]
+  - [Говорим мало српски., Vorbesc puțin sârbește.]
+  - [Не разумем., Nu înțeleg.]
+- caption: Țări și oameni
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [Србија, Serbia]
+  - ['Србин, Српкиња', 'sârb, sârboaică']
+  - [Румунија, România]
+  - ['Румун, Румунка', 'român, româncă']
+  - [Немачка, Germania]
+  - ['Немац, Немица', 'german, germană']
+  - [Француска, Franța]
+  - ['Француз, Францускиња', 'francez, franțuzoaică']
+  - [Италија, Italia]
+  - [Енглеска, Anglia]
+- caption: Limbi
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [језик, limbă]
+  - [српски, sârba]
+  - [румунски, româna]
+  - [енглески, engleza]
+  - [немачки, germana]
+  - [француски, franceza]
+  - [италијански, italiana]
+exceptions:
+- La „mulțumesc” poți răspunde cu **молим** sau cu **нема на чему**.
+- '**Добро вече** se spune când te întâlnești cu cineva seara, iar **лаку ноћ** când pleci sau te culci.'
+typical_errors:
+- wrong: Добра дан!
+  right: Добар дан!
+  why: Дан este masculin.
+- wrong: Ја се зовем сам Ана.
+  right: Зовем се Ана.
+  why: „Mă cheamă” este зовем се, fără сам.
+examples:
+- target: Здраво, ја сам Марко. А ти?
+  translation: Salut, eu sunt Marko. Dar tu?
+- target: Добар дан, како сте?
+  translation: Bună ziua, ce mai faceți?
+- target: Зовем се Елена и ја сам Румунка.
+  translation: Mă cheamă Elena și sunt româncă.
+- target: Да ли говорите енглески?
+  translation: Vorbiți engleza?
+- target: Извините, не разумем.
+  translation: Scuzați-mă, nu înțeleg.

@@ -1,0 +1,99 @@
+id: R85
+title: 'Cuvinte: tehnologie și știință'
+level: B2
+order: 77
+kind: vocabulaire
+prerequisites: [R35]
+review_status: a_relire
+glossary_terms: [substantiv_verbal]
+explanation: |
+  Limbajul tehnic folosește multe substantive din verbe: **претраживање** (căutare), **преузимање** (descărcare), **коришћење** (folosire).
+
+  Pentru unele lucruri există două cuvinte: unul internațional și unul sârbesc: **компјутер** sau **рачунар**, **линк** sau **веза**.
+
+  În instrucțiuni găsești imperativul la plural: **Притисните дугме.** (Apăsați butonul.) **Унесите лозинку.** (Introduceți parola.)
+forms_table:
+  caption: Telefon și calculator
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [рачунар, calculator]
+  - [екран, ecran]
+  - [тастатура, tastatură]
+  - [дугме, 'buton, nasture']
+  - [лозинка, parolă]
+  - ['корисник, корисница', 'utilizator, utilizatoare']
+  - [апликација, aplicație]
+  - [датотека, fișier]
+  - [мрежа, rețea]
+  - [претраживач, 'motor de căutare, browser']
+  - [пуњач, încărcător]
+  - [батерија, baterie]
+  - [порука, mesaj]
+  - [подешавања, setări (pl.)]
+more_tables:
+- caption: Acțiuni
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['укључити, укључим', 'a porni, a include']
+  - ['искључити, искључим', 'a opri, a exclude']
+  - ['притиснути, притиснем', a apăsa]
+  - ['преузети, преузмем', 'a descărca, a prelua']
+  - ['послати, пошаљем', a trimite]
+  - ['сачувати, сачувам', a salva]
+  - ['обрисати, обришем', a șterge]
+  - ['унети, унесем', a introduce]
+  - ['повезати се, повежем се', a se conecta]
+  - ['ажурирати, ажурирам', a actualiza]
+- caption: Știință
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [наука, știință]
+  - ['научник, научница', om de știință]
+  - [истраживање, cercetare]
+  - [откриће, descoperire]
+  - [изум, invenție]
+  - [оглед, experiment]
+  - [доказ, dovadă]
+  - [теорија, teorie]
+  - [развој, dezvoltare]
+  - [напредак, progres]
+  - [свемир, 'univers, cosmos']
+  - [вештачка интелигенција, inteligență artificială]
+  - [подаци, date (pl.)]
+- caption: Avantaje și riscuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [предност, avantaj (f.)]
+  - [недостатак, 'dezavantaj, lipsă']
+  - [приватност, 'confidențialitate, viață privată (f.)']
+  - [зависност, dependență (f.)]
+  - [злоупотреба, abuz]
+  - [превара, înșelătorie]
+  - ['безбедан, безбедна', 'sigur, sigură']
+  - ['поуздан, поуздана', de încredere]
+  - ['застарео, застарела', 'învechit, învechită']
+exceptions:
+- '**Дугме** înseamnă „nasture” la haine și „buton” la un aparat.'
+- '**Податак** este o informație; pluralul **подаци** înseamnă „date”: **лични подаци** (date personale).'
+typical_errors:
+- wrong: Притисни на дугме.
+  right: Притисни дугме.
+  why: În limba îngrijită, verbul cere direct acuzativul. În vorbire se aude și cu на.
+- wrong: Личне подаци су заштићене.
+  right: Лични подаци су заштићени.
+  why: Податак este masculin.
+examples:
+- target: Унесите корисничко име и лозинку.
+  translation: Introduceți numele de utilizator și parola.
+- target: Батерија се брзо празни.
+  translation: Bateria se descarcă repede.
+- target: Истраживање је трајало пет година.
+  translation: Cercetarea a durat cinci ani.
+- target: Предности су веће од недостатака.
+  translation: Avantajele sunt mai mari decât dezavantajele.
+- target: Не остављајте личне податке на непознатим сајтовима.
+  translation: Nu lăsați date personale pe site-uri necunoscute.

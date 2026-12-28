@@ -82,26 +82,44 @@ let request = 0;
 /**
  * Fait entendre `text` : l'enregistrement livré avec l'appli s'il existe, sinon la voix de l'appareil.
  * Avec `auto` (lecture automatique), un avertissement ne s'affiche qu'une fois.
+ * `onEnd` est appelé quand le son est allé au bout (pas s'il est interrompu) : on peut enchaîner les phrases.
  */
 export function speak(
   text: string,
   synth: SpeechSynthesis | undefined = globalThis.speechSynthesis,
-  { auto = false }: { auto?: boolean } = {},
+  { auto = false, onEnd }: { auto?: boolean; onEnd?: () => void } = {},
 ): SpeakResult {
   const clip = recordingFor(cleanForSpeech(text));
   request += 1;
   if (clip && typeof Audio !== 'undefined') {
     synth?.cancel();
-    void playClip(clip, text, synth, auto, request);
+    void playClip(clip, text, synth, auto, request, onEnd);
     return 'ok';
   }
   player?.pause();
-  return speakWithDevice(text, synth, auto);
+  return speakWithDevice(text, synth, auto, onEnd);
 }
 
-async function playClip(clip: Clip, text: string, synth: SpeechSynthesis | undefined, auto: boolean, mine: number) {
+/** Arrête le son en cours (on quitte l'écran, ou on touche « Arrêter »). */
+export function stopSpeaking(synth: SpeechSynthesis | undefined = globalThis.speechSynthesis) {
+  request += 1;
+  player?.pause();
+  synth?.cancel();
+}
+
+async function playClip(
+  clip: Clip,
+  text: string,
+  synth: SpeechSynthesis | undefined,
+  auto: boolean,
+  mine: number,
+  onEnd?: () => void,
+) {
   player ??= new Audio();
   player.pause();
+  player.onended = () => {
+    if (mine === request) onEnd?.();
+  };
   try {
     const url = await soundUrl(clip);
     if (mine !== request) return; // un autre son a été demandé pendant le chargement
@@ -113,11 +131,11 @@ async function playClip(clip: Clip, text: string, synth: SpeechSynthesis | undef
     if (name === 'NotAllowedError' || name === 'AbortError' || mine !== request) return;
     // Son illisible ou pas encore téléchargé : la voix de l'appareil, sinon la lecture en lettres latines.
     forgetRecording(cleanForSpeech(text));
-    if (speakWithDevice(text, synth, auto) === 'non_disponible') speechNotice.text = noSoundHelp();
+    if (speakWithDevice(text, synth, auto, onEnd) === 'non_disponible') speechNotice.text = noSoundHelp();
   }
 }
 
-function speakWithDevice(text: string, synth: SpeechSynthesis | undefined, auto: boolean): SpeakResult {
+function speakWithDevice(text: string, synth: SpeechSynthesis | undefined, auto: boolean, onEnd?: () => void): SpeakResult {
   if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return 'non_disponible';
   const spoken = cleanForSpeech(text);
   if (!spoken) return 'ok';
@@ -139,7 +157,7 @@ function speakWithDevice(text: string, synth: SpeechSynthesis | undefined, auto:
     }
   }
   u.rate = 0.85; // un peu plus lent, pour des apprenants
-  watch(u, auto);
+  watch(u, auto, onEnd);
   synth.cancel();
   synth.speak(u);
   return 'ok';
@@ -148,7 +166,8 @@ function speakWithDevice(text: string, synth: SpeechSynthesis | undefined, auto:
 let timer: ReturnType<typeof setTimeout> | undefined;
 
 /** Une voix peut être annoncée par l'appareil sans être installée : rien ne sort, et rien ne le dit. On le repère. */
-function watch(u: SpeechSynthesisUtterance, auto: boolean) {
+function watch(u: SpeechSynthesisUtterance, auto: boolean, onEnd?: () => void) {
+  const mine = request;
   const silent = () => {
     device.mute = true;
     warn(auto);
@@ -159,7 +178,10 @@ function watch(u: SpeechSynthesisUtterance, auto: boolean) {
     clearTimeout(timer);
     device.mute = false;
   };
-  u.onend = () => clearTimeout(timer);
+  u.onend = () => {
+    clearTimeout(timer);
+    if (mine === request) onEnd?.();
+  };
   u.onerror = (e) => {
     clearTimeout(timer);
     // interrompue par une autre lecture, ou lecture automatique refusée : ce n'est pas une panne

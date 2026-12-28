@@ -1,0 +1,110 @@
+id: T09
+level: A2
+order: 9
+title: Палачинке
+title_translation: Clătite
+rules: [R23, R68]
+paragraphs:
+- - target: За десет палачинки треба вам пола литра млека, двеста педесет грама брашна, два јајета, мало соли и уље.
+    translation: Pentru zece clătite aveți nevoie de o jumătate de litru de lapte, două sute cincizeci de grame de făină, două ouă, puțină sare și ulei.
+- - target: Прво у великој посуди умутите јаја и со.
+    translation: Mai întâi bateți ouăle cu sarea într-un vas mare.
+  - target: Затим додајте половину млека и полако сипајте брашно.
+    translation: Apoi adăugați jumătate din lapte și turnați încet făina.
+  - target: Мешајте док смеса не буде глатка.
+    translation: Amestecați până când compoziția este netedă.
+  - target: На крају додајте остатак млека и оставите да стоји двадесет минута.
+    translation: La sfârșit adăugați restul de lapte și lăsați să stea douăzeci de minute.
+- - target: Загрејте тигањ и ставите кашику уља.
+    translation: Încingeți tigaia și puneți o lingură de ulei.
+  - target: Сипајте мало смесе и окрећите тигањ док се смеса не рашири.
+    translation: Turnați puțină compoziție și rotiți tigaia până când compoziția se întinde.
+  - target: Када доња страна добије златну боју, окрените палачинку.
+    translation: Când partea de jos capătă o culoare aurie, întoarceți clătita.
+  - target: Друга страна је готова за мање од минута.
+    translation: Cealaltă parte este gata în mai puțin de un minut.
+- - target: Прва палачинка никад није лепа, али је увек укусна.
+    translation: Prima clătită nu este niciodată frumoasă, dar este întotdeauna gustoasă.
+  - target: Деца их воле са џемом од кајсија, а ја са сиром.
+    translation: Copiilor le plac cu gem de caise, iar mie cu brânză.
+  - target: Једите их док су топле и не заборавите да позовете комшије!
+    translation: Mâncați-le cât sunt calde și nu uitați să-i chemați pe vecini!
+words:
+- form: палачинке
+  lemma: палачинка
+  translation: clătită
+- form: брашна
+  lemma: брашно
+  translation: făină
+- form: уље
+  lemma: уље
+  translation: ulei
+- form: посуди
+  lemma: посуда
+  translation: vas
+- form: умутите
+  lemma: умутити
+  translation: a bate (ouă)
+- form: додајте
+  lemma: додати
+  translation: a adăuga
+- form: половину
+  lemma: половина
+  translation: jumătate
+- form: сипајте
+  lemma: сипати
+  translation: a turna
+- form: мешајте
+  lemma: мешати
+  translation: a amesteca
+- form: смеса
+  lemma: смеса
+  translation: compoziție, amestec
+- form: глатка
+  lemma: гладак
+  translation: neted
+- form: остатак
+  lemma: остатак
+  translation: rest
+- form: загрејте
+  lemma: загрејати
+  translation: a încălzi
+- form: тигањ
+  lemma: тигањ
+  translation: tigaie
+- form: кашику
+  lemma: кашика
+  translation: lingură
+- form: доња
+  lemma: доњи
+  translation: de jos
+- form: златну
+  lemma: златан
+  translation: auriu, de aur
+- form: окрените
+  lemma: окренути
+  translation: a întoarce
+- form: укусна
+  lemma: укусан
+  translation: gustos
+- form: кајсија
+  lemma: кајсија
+  translation: caisă
+questions:
+- question: Cât trebuie să stea compoziția înainte de prăjit?
+  choices: [Douăzeci de minute, O oră, Un minut]
+  answer: Douăzeci de minute
+  explanation: Оставите да стоји двадесет минута.
+- question: Când întorci clătita?
+  choices: [Când partea de jos este aurie, După douăzeci de minute, Când uleiul este rece]
+  answer: Când partea de jos este aurie
+  explanation: Када доња страна добије златну боју.
+- question: Ce se spune despre prima clătită?
+  choices: ['Nu este frumoasă, dar este gustoasă.', Se aruncă., Este cea mai frumoasă.]
+  answer: Nu este frumoasă, dar este gustoasă.
+  explanation: Прва палачинка никад није лепа, али је увек укусна.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

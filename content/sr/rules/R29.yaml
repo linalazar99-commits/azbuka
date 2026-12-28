@@ -1,9 +1,9 @@
 id: R29
 title: 'Verbele de mișcare: доћи, отићи, ући, изаћи'
 level: B1
-order: 29
+order: 58
 prerequisites: [R20]
-review_status: a_relire
+review_status: valide
 glossary_terms: [aspect, perfectiv, imperfectiv]
 explanation: |
   Din **ићи** (a merge) se fac multe verbe, cu un prefix care arată **direcția**. Toate sunt perfective și au o pereche imperfectivă în **-лазити**:

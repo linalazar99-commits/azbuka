@@ -1,0 +1,93 @@
+id: R73
+title: 'Cuvinte: caracter și sentimente'
+level: B1
+order: 49
+kind: vocabulaire
+prerequisites: [R24]
+review_status: a_relire
+glossary_terms: [adjectiv]
+explanation: |
+  Pentru o stare folosești des **бити** + adjectiv: **Забринута сам.** (Sunt îngrijorată.) Pentru un sentiment care te cuprinde, folosești dativul: **Жао ми је.** (Îmi pare rău.) **Досадно ми је.** (Mă plictisesc.) **Криво ми је.** (Îmi pare rău, mi-e ciudă.)
+
+  Multe verbe de sentimente au **се** și o prepoziție proprie: **бојати се** + genitiv, **радовати се** + dativ, **љутити се на** + acuzativ.
+forms_table:
+  caption: Caracter
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['љубазан, љубазна', 'amabil, amabilă']
+  - ['искрен, искрена', 'sincer, sinceră']
+  - ['стрпљив, стрпљива', 'răbdător, răbdătoare']
+  - ['вредан, вредна', 'harnic, harnică']
+  - ['лењ, лења', 'leneș, leneșă']
+  - ['паметан, паметна', 'deștept, deșteaptă']
+  - ['тврдоглав, тврдоглава', 'încăpățânat, încăpățânată']
+  - ['стидљив, стидљива', 'timid, timidă']
+  - ['весео, весела', 'vesel, veselă']
+  - ['поуздан, поуздана', de încredere]
+  - ['себичан, себична', 'egoist, egoistă']
+  - ['великодушан, великодушна', 'generos, generoasă']
+  - ['радознао, радознала', 'curios, curioasă']
+more_tables:
+- caption: Stări
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['срећан, срећна', 'fericit, fericită']
+  - ['тужан, тужна', 'trist, tristă']
+  - ['љут, љута', 'supărat, supărată']
+  - ['забринут, забринута', 'îngrijorat, îngrijorată']
+  - ['узбуђен, узбуђена', 'emoționat, emoționată']
+  - ['разочаран, разочарана', 'dezamăgit, dezamăgită']
+  - ['изненађен, изненађена', 'surprins, surprinsă']
+  - ['поносан, поносна', 'mândru, mândră']
+  - ['љубоморан, љубоморна', 'gelos, geloasă']
+  - ['усамљен, усамљена', 'însingurat, însingurată']
+- caption: Sentimente
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [радост, bucurie (f.)]
+  - [туга, tristețe]
+  - [страх, frică]
+  - [бес, furie]
+  - [нада, speranță]
+  - [поверење, încredere]
+  - [стид, rușine]
+  - [захвалност, recunoștință (f.)]
+  - [чежња, dor]
+  - [брига, grijă]
+- caption: Verbe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['бојати се, бојим се', a se teme]
+  - ['радовати се, радујем се', a se bucura]
+  - ['љутити се, љутим се', a se supăra]
+  - ['бринути, бринем', a-și face griji]
+  - ['надати се, надам се', a spera]
+  - ['смејати се, смејем се', a râde]
+  - ['плакати, плачем', a plânge]
+  - ['недостајати, недостајеш ми', 'a lipsi, mi-e dor de tine']
+  - ['осећати се, осећам се', a se simți]
+exceptions:
+- '„Mi-e dor de tine” se spune **Недостајеш ми** (cuvânt cu cuvânt: îmi lipsești).'
+- '**Вредан** înseamnă „harnic” la oameni, dar „valoros” la lucruri.'
+typical_errors:
+- wrong: Бојим се пси.
+  right: Бојим се паса.
+  why: Бојати се cere genitivul.
+- wrong: Осећам добро.
+  right: Осећам се добро.
+  why: „Mă simt” are mereu се.
+examples:
+- target: Недостајеш ми.
+  translation: Mi-e dor de tine.
+- target: Радујем се твом доласку.
+  translation: Mă bucur că vii.
+- target: Она је стидљива, али врло искрена.
+  translation: Ea este timidă, dar foarte sinceră.
+- target: Не брини, све ће бити у реду.
+  translation: Nu-ți face griji, totul va fi bine.
+- target: Поносна сам на свог сина.
+  translation: Sunt mândră de fiul meu.

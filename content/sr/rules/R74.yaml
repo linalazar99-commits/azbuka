@@ -1,0 +1,91 @@
+id: R74
+title: 'Cuvinte: la serviciu și în afaceri'
+level: B1
+order: 54
+kind: vocabulaire
+prerequisites: [R27]
+review_status: a_relire
+glossary_terms: [conditional]
+explanation: |
+  La serviciu, cererile se fac cu condiționalul: **Да ли бисте могли да ми пошаљете уговор?** (Ați putea să-mi trimiteți contractul?)
+
+  Într-un e-mail începi cu **Поштовани,** (Stimate domn / Stimați domni) sau **Поштована госпођо Петровић,** și închei cu **Срдачан поздрав** sau **С поштовањем**.
+forms_table:
+  caption: Firma
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [предузеће, întreprindere]
+  - [послодавац, angajator]
+  - [запослени, 'angajat, angajați']
+  - [одељење, departament]
+  - ['директор, директорка', 'director, directoare']
+  - ['сарадник, сарадница', 'colaborator, colaboratoare']
+  - [купац, 'cumpărător, client']
+  - [клијент, client]
+  - [добављач, furnizor]
+  - [конкуренција, concurență]
+  - [понуда, ofertă]
+  - [потражња, cerere (pe piață)]
+more_tables:
+- caption: Activități
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['сарађивати, сарађујем', a colabora]
+  - ['преговарати, преговарам', a negocia]
+  - ['потписати, потпишем', a semna]
+  - ['организовати, организујем', a organiza]
+  - ['руководити, руководим', a conduce]
+  - ['предложити, предложим', a propune]
+  - ['одложити, одложим', a amâna]
+  - ['решити, решим', a rezolva]
+  - ['послати, пошаљем', a trimite]
+  - ['потврдити, потврдим', a confirma]
+- caption: Contractul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [уговор о раду, contract de muncă]
+  - [плата, salariu]
+  - [повишица, mărire de salariu]
+  - [прековремени рад, ore suplimentare]
+  - [боловање, concediu medical]
+  - [годишњи одмор, concediu de odihnă]
+  - [рок, termen]
+  - [услови, condiții]
+  - [порез, impozit]
+  - [рад од куће, lucru de acasă]
+- caption: E-mailul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [у прилогу, 'în anexă, atașat']
+  - [прилог, 'anexă, atașament']
+  - [поводом, în legătură cu]
+  - [захтев, cerere]
+  - [обавештење, 'anunț, înștiințare']
+  - [унапред хвала, mulțumesc anticipat]
+  - [срдачан поздрав, salutări cordiale]
+  - [с поштовањем, cu stimă]
+exceptions:
+- '**Запослени** este un adjectiv folosit ca substantiv: **један запослени**, **сви запослени**.'
+- '**Прилог** înseamnă și „garnitură” la restaurant, și „atașament” la e-mail.'
+typical_errors:
+- wrong: Шаљем вам уговор у прилог.
+  right: Шаљем вам уговор у прилогу.
+  why: 'Unde este contractul? Locativ: у прилогу.'
+- wrong: Пошаљи ми уговор! (către un client)
+  right: Да ли бисте могли да ми пошаљете уговор?
+  why: Cu un client folosești condiționalul și pluralul de politețe.
+examples:
+- target: Да ли бисмо могли да померимо састанак?
+  translation: Am putea muta ședința?
+- target: У прилогу вам шаљем понуду.
+  translation: Vă trimit atașat oferta.
+- target: Рок је петак, а посао још није завршен.
+  translation: Termenul este vineri, iar treaba încă nu este terminată.
+- target: Тражила је повишицу и добила ју је.
+  translation: A cerut o mărire de salariu și a primit-o.
+- target: Радим од куће два дана недељно.
+  translation: Lucrez de acasă două zile pe săptămână.

@@ -1,0 +1,95 @@
+id: R66
+title: 'Cuvinte: locuința, chiria și treburile casei'
+level: A2
+order: 46
+kind: vocabulaire
+prerequisites: [R23]
+review_status: a_relire
+glossary_terms: [imperativ]
+explanation: |
+  „A închiria” are două cuvinte: **изнајмити** (a lua sau a da cu chirie) și **издавати** (a da cu chirie). Pe anunțuri vezi **Издаје се стан** (Apartament de închiriat).
+
+  Când împarți treburile casei, ai nevoie de imperativ: **Опери судове!** (Spală vasele!) **Баци ђубре!** (Du gunoiul!) Mai blând: **Можеш ли да опереш судове?**
+forms_table:
+  caption: Chiria
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [кирија, chirie]
+  - [станар, 'chiriaș, locatar']
+  - ['газда, газдарица', 'proprietar, proprietară']
+  - [уговор, contract]
+  - [депозит, garanție]
+  - [рачуни, facturi]
+  - [струја, curent electric]
+  - [грејање, încălzire]
+  - [намештен стан, apartament mobilat]
+  - ['празан, празна', 'gol, goală']
+  - [комшилук, vecinătate]
+  - [зграда, 'bloc, clădire']
+  - [улаз, 'intrare, scară']
+more_tables:
+- caption: Treburile casei
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['прати судове, перем судове', a spăla vasele]
+  - ['прати веш, перем веш', a spăla rufele]
+  - ['пеглати, пеглам', a călca]
+  - ['усисавати, усисавам', a da cu aspiratorul]
+  - ['брисати прашину, бришем прашину', a șterge praful]
+  - ['бацити ђубре, бацим ђубре', a duce gunoiul]
+  - ['поспремити, поспремим', a face ordine]
+  - ['поправити, поправим', a repara]
+  - ['заливати цвеће, заливам цвеће', a uda florile]
+- caption: În casă
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [славина, robinet]
+  - [утикач, ștecher]
+  - [утичница, priză]
+  - [сијалица, bec]
+  - [степенице, scări (pl.)]
+  - [кров, acoperiș]
+  - [зид, perete]
+  - [под, podea]
+  - [плафон, tavan]
+  - [ћебе, pătură]
+  - [јастук, pernă]
+  - [постељина, lenjerie de pat]
+  - [кеса за ђубре, sac de gunoi]
+  - [посуђе, 'veselă, vase']
+- caption: Probleme
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['покварен, покварена', 'stricat, stricată']
+  - [не ради, nu funcționează]
+  - [цури вода, curge apa]
+  - [нестало је струје, s-a luat curentul]
+  - [бука, zgomot]
+  - [мајстор, meșter]
+  - [алат, 'scule, unelte']
+  - [хитно, urgent]
+exceptions:
+- '**Под** înseamnă „podea”, dar și „sub”: **под столом**.'
+- '**Газда** este masculin, deși se termină în -а: **наш газда**.'
+typical_errors:
+- wrong: Машина за веш не ради је.
+  right: Машина за веш не ради.
+  why: „Nu funcționează” este не ради, fără је.
+- wrong: Опери судови!
+  right: Опери судове!
+  why: După imperativ, obiectul stă la acuzativ.
+examples:
+- target: Колика је кирија?
+  translation: Cât este chiria?
+- target: Стан је на четвртом спрату, без лифта.
+  translation: Apartamentul este la etajul patru, fără lift.
+- target: Можеш ли да бациш ђубре?
+  translation: Poți să duci gunoiul?
+- target: Славина цури, треба нам мајстор.
+  translation: Robinetul curge, ne trebuie un meșter.
+- target: Ја перем судове, а ти усисавај.
+  translation: Eu spăl vasele, iar tu dă cu aspiratorul.

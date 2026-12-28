@@ -1,16 +1,21 @@
 <script lang="ts">
   /** Accueil : cours, profil, révisions du jour, liste des règles avec la maîtrise de chacune. */
-  import type { CoursesIndex, Rule } from '../lib/content/types';
+  import type { CoursesIndex, ReadingText, Rule } from '../lib/content/types';
   import { course } from '../lib/course.svelte';
   import type { RuleMastery } from '../lib/progress';
   import type { RuleStats } from '../lib/stats';
   import type { Rhythm } from '../lib/habit';
+  import { textProgress } from '../lib/reading';
+  import type { ReadingRecord } from '../lib/storage/types';
   import RhythmCard from './RhythmCard.svelte';
   import RuleProgress from './RuleProgress.svelte';
   import { filterLessons, lessonLevels, loadLevelFilter, saveLevelFilter } from '../lib/lessons';
 
   let {
     rules,
+    texts = [],
+    readings = [],
+    onText = () => {},
     mastery,
     exerciseCounts,
     stats,
@@ -29,6 +34,10 @@
     onStart = () => {},
   }: {
     rules: Rule[];
+    /** Textes à lire, dans l'ordre, et le travail déjà fait dessus. */
+    texts?: ReadingText[];
+    readings?: ReadingRecord[];
+    onText?: (id: string) => void;
     mastery: Map<string, RuleMastery>;
     exerciseCounts: Map<string, number>;
     stats: Map<string, RuleStats>;
@@ -53,7 +62,21 @@
   const levels = $derived(lessonLevels(rules));
   // svelte-ignore state_referenced_locally
   let chosen = $state(loadLevelFilter() ?? new Set(rhythm?.lesson ? [rhythm.lesson.level] : []));
-  const shown = $derived(filterLessons(rules, new Set([...chosen].filter((l) => levels.includes(l)))));
+  const picked = $derived([...chosen].filter((l) => levels.includes(l)));
+  const shown = $derived(filterLessons(rules, new Set(picked)));
+
+  const shownTexts = $derived(texts.filter((t) => !picked.length || picked.includes(t.level)));
+  const textStates = $derived(new Map(texts.map((t) => [t.id, textProgress(t.id, readings)])));
+
+  /** Onglet ouvert, retrouvé en revenant d'un texte (simple préférence d'affichage). */
+  const TAB_KEY = 'azbuka-onglet';
+  let tab = $state<'lecons' | 'textes'>(localStorage.getItem(TAB_KEY) === 'textes' ? 'textes' : 'lecons');
+  function openTab(t: 'lecons' | 'textes') {
+    tab = t;
+    localStorage.setItem(TAB_KEY, t);
+  }
+
+  const KINDS = { alphabet: 'Alphabet', grammaire: 'Grammaire', vocabulaire: 'Vocabulaire' };
 
   function toggle(level: string) {
     const next = new Set(chosen);
@@ -130,13 +153,42 @@
   </div>
 {/if}
 
+{#if texts.length}
+  <div class="onglets" role="group" aria-label="Leçons ou textes">
+    <button type="button" class:actif={tab === 'lecons'} aria-pressed={tab === 'lecons'} onclick={() => openTab('lecons')}>Leçons ({shown.length})</button>
+    <button type="button" class:actif={tab === 'textes'} aria-pressed={tab === 'textes'} onclick={() => openTab('textes')}>Textes à lire ({shownTexts.length})</button>
+  </div>
+{/if}
+
+{#if tab === 'textes' && texts.length}
+  {#each shownTexts as t (t.id)}
+    {@const p = textStates.get(t.id)!}
+    <section class="carte regle">
+      <p class="ligne entete">
+        <span class="badge">{t.level}</span>
+        {#if p.read}<span class="acquise">Lu</span>{/if}
+        {#if p.known.size + p.missed.size > 0}<span class="due">{p.known.size} mot{p.known.size > 1 ? 's' : ''} su{p.known.size > 1 ? 's' : ''} sur {t.words.length}</span>{/if}
+      </p>
+      <h2 lang={course.language} class="titre-texte">{t.title}</h2>
+      <p class="muted sous-titre">{t.title_translation}</p>
+      <button type="button" class={p.read ? 'secondaire large' : 'principal'} onclick={() => onText(t.id)}>{p.read ? 'Relire et revoir les mots' : 'Lire le texte'}</button>
+    </section>
+  {/each}
+{:else}
 {#each shown as rule (rule.id)}
   {@const m = mastery.get(rule.id)}
   {@const manque = missing(rule)}
   {@const n = exerciseCounts.get(rule.id) ?? 0}
+  {#if n === 0}
+    <button type="button" class="carte fiche-seule" onclick={() => onOpen(rule.id)}>
+      <span class="ligne entete"><span class="badge">{rule.level}</span><span class="muted petit">{KINDS[rule.kind ?? 'grammaire']} · fiche à lire</span></span>
+      <span class="titre-fiche">{rule.title}</span>
+    </button>
+  {:else}
   <section class="carte regle">
     <p class="ligne entete">
       <span class="badge">{rule.level}</span>
+      <span class="muted petit">{KINDS[rule.kind ?? 'grammaire']}</span>
       {#if m?.acquired}<span class="acquise">Acquise</span>{/if}
       {#if stats.get(rule.id)?.needsRefresh}<span class="rafraichir">À rafraîchir</span>{/if}
       {#if stats.get(rule.id)?.dueToday}<span class="due">{stats.get(rule.id)?.dueToday} à revoir</span>{/if}
@@ -148,20 +200,18 @@
     {#if m && m.total > 0}
       <RuleProgress {m} />
     {/if}
-    {#if n === 0}
-      <p class="muted petit">Exercices en préparation.</p>
-    {/if}
     <div class="pile">
       <button type="button" class="principal" onclick={() => onOpen(rule.id)}>
         {m && m.total > 0 ? 'Relire la fiche' : 'Commencer la leçon'}
       </button>
-      {#if m && m.total > 0 && n > 0}
+      {#if m && m.total > 0}
         <button type="button" class="secondaire" onclick={() => onPractice(rule.id)}>S'entraîner directement</button>
       {/if}
     </div>
   </section>
+  {/if}
 {/each}
-
+{/if}
 
 <style>
   .haut { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -172,7 +222,7 @@
   .profil-actuel { margin: -4px 0 10px; font-size: 0.9rem; }
   .filtres { display: flex; align-items: center; gap: 8px; margin: 4px 0 12px; flex-wrap: wrap; }
   .filtre { width: auto; padding: 6px 16px; border-radius: 999px; border: 1px solid var(--bleu); background: var(--carte); color: var(--bleu); font-weight: 700; }
-  .filtre.actif { background: var(--bleu); color: #fff; }
+  .filtre.actif { background: var(--bleu); color: var(--carte); }
   .rappel { background: var(--jaune-clair); border-radius: 10px; padding: 8px 10px; font-size: 0.95rem; }
   .revisions { border-color: var(--bleu); background: var(--bleu-clair); }
   .rafraichir, .due { font-size: 0.85rem; font-weight: 700; color: var(--bleu); margin-left: 8px; }
@@ -180,4 +230,13 @@
   .acquise { font-size: 0.85rem; font-weight: 700; color: var(--vert); }
   .niveau { background: var(--jaune-clair); border-radius: 10px; padding: 8px 10px; font-size: 0.95rem; }
   .petit { font-size: 0.9rem; }
+  .onglets { display: flex; gap: 6px; margin: 4px 0 14px; padding: 4px; border-radius: 14px; background: var(--bleu-clair); }
+  .onglets button { flex: 1; min-height: 44px; padding: 8px 6px; border-radius: 10px; background: none; color: var(--bleu); }
+  .onglets button.actif { background: var(--carte); box-shadow: var(--ombre); }
+  .titre-texte { margin-bottom: 0; }
+  .sous-titre { margin: 0 0 12px; }
+  .large { width: 100%; }
+  /* leçon sans exercices pour l'instant : une ligne à toucher, pour que la liste reste courte */
+  .fiche-seule { display: block; width: 100%; text-align: left; padding: 12px 16px; font-weight: 400; color: var(--texte); border: 1px solid var(--bord); }
+  .titre-fiche { display: block; font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
 </style>

@@ -6,6 +6,7 @@
   import RuleSheet from './components/RuleSheet.svelte';
   import Session from './components/Session.svelte';
   import Stats from './components/Stats.svelte';
+  import TextReader from './components/TextReader.svelte';
   import type { ContentBundle, CoursesIndex, Rule } from './lib/content/types';
   import { CURRENT_COURSE_KEY, loadContent, loadIndex, pickCourse } from './lib/content/load';
   import { loadRecordings } from './lib/recordings.svelte';
@@ -19,13 +20,15 @@
   import { dueCards } from './lib/srs/srs';
   import { sortLessons } from './lib/lessons';
   import { lastSeenMap, levelStats, ruleStats, type RuleStats } from './lib/stats';
-  import { DexieProgressStore, requestPersistentStorage } from './lib/storage/dexieStore';
-  import type { AnswerRecord, Profile, ProgressExport, StoredCard } from './lib/storage/types';
+  import { readingWork, sortTexts, textProgress } from './lib/reading';
+  import { DexieProgressStore, newId, requestPersistentStorage } from './lib/storage/dexieStore';
+  import type { AnswerRecord, Profile, ProgressExport, ReadingRecord, StoredCard } from './lib/storage/types';
 
   type View =
     | { name: 'accueil' }
     | { name: 'fiche'; ruleId: string }
     | { name: 'seance'; ruleId: string }
+    | { name: 'texte'; textId: string }
     | { name: 'revisions' }
     | { name: 'jour' }
     | { name: 'stats' }
@@ -42,6 +45,7 @@
   let profile = $state<Profile | null>(null);
   let answers = $state<AnswerRecord[]>([]);
   let cards = $state<StoredCard[]>([]);
+  let readings = $state<ReadingRecord[]>([]);
   let error = $state<string | null>(null);
   let view = $state<View>({ name: 'accueil' });
   /** Fiche ouverte par-dessus une séance en cours. */
@@ -63,12 +67,17 @@
     if (!content?.course.daily_goal) return null;
     const lesson = currentLesson(rules, mastery, exerciseCounts);
     return {
-      habit: buildHabit(answers, content.course.daily_goal, now),
+      habit: buildHabit(answers, content.course.daily_goal, now, readingWork(readings)),
       letters: letterProgress(rules, content.exercises, answers),
       words: wordsRead(content.exercises, answers),
       lesson,
       lessonIsNew: lesson !== null && !mastery.get(lesson.id)?.total && due.length === 0,
     };
+  });
+  const texts = $derived(content ? sortTexts(content.texts) : []);
+  const currentText = $derived.by(() => {
+    const v = view;
+    return v.name === 'texte' ? (texts.find((t) => t.id === v.textId) ?? null) : null;
   });
   const currentRule = $derived.by(() => {
     const v = view;
@@ -77,9 +86,10 @@
 
   async function refreshProgress() {
     if (!profile || !content) return;
-    [answers, cards] = await Promise.all([
+    [answers, cards, readings] = await Promise.all([
       store.listAnswers(profile.id, content.language),
       store.listCards(profile.id, content.language),
+      store.listReadings(profile.id, content.language),
     ]);
   }
 
@@ -212,6 +222,15 @@
     );
   }
 
+  async function recordReading(textId: string, r: Pick<ReadingRecord, 'questions' | 'known' | 'missed'>) {
+    if (!profile || !content) return;
+    await store.addReading({
+      id: newId(), profile_id: profile.id, language: content.language, date: new Date().toISOString(), text_id: textId, ...r,
+    });
+    now = new Date();
+    await refreshProgress();
+  }
+
   async function exportProgress() {
     const data = await store.exportAll({ content_version: content?.content_version });
     // le fichier porte lui-même la date de cette sauvegarde
@@ -242,7 +261,7 @@
   }
 </script>
 
-<svelte:head><title>Azbuka{currentRule ? ` · ${currentRule.title}` : ''}</title></svelte:head>
+<svelte:head><title>Azbuka{currentRule ? ` · ${currentRule.title}` : currentText ? ` · ${currentText.title}` : ''}</title></svelte:head>
 
 {#if error}
   <div class="carte">
@@ -268,6 +287,9 @@
   {/if}
   <Home
     {rules}
+    {texts}
+    {readings}
+    onText={(id) => go({ name: 'texte', textId: id })}
     {mastery}
     {exerciseCounts}
     {stats}
@@ -297,6 +319,20 @@
     <p class="muted">Les exercices de cette leçon arrivent bientôt.</p>
   {/if}
   <button type="button" class="secondaire accueil" onclick={() => go({ name: 'accueil' })}>Retour à l'accueil</button>
+{:else if view.name === 'texte' && currentText}
+  {@const t = currentText}
+  <button type="button" class="discret" onclick={() => go({ name: 'accueil' })}>← Accueil</button>
+  {#key `${t.id}:${profile.id}`}
+    <TextReader
+      text={t}
+      progress={textProgress(t.id, readings)}
+      rules={t.rules.flatMap((id) => rulesById.get(id) ?? [])}
+      habit={rhythm?.habit ?? null}
+      onRecord={(r) => recordReading(t.id, r)}
+      onOpenRule={(id) => go({ name: 'fiche', ruleId: id })}
+      onExit={() => go({ name: 'accueil' })}
+    />
+  {/key}
 {:else if (view.name === 'seance' && currentRule) || view.name === 'revisions' || view.name === 'jour'}
   {#key `${view.name}:${currentRule?.id ?? ''}:${profile.id}`}
     <div hidden={sheetOverlay !== null}>

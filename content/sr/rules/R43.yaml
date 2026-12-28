@@ -1,9 +1,9 @@
 id: R43
 title: Ce pui la început, ce pui la sfârșit
 level: C1
-order: 43
+order: 92
 prerequisites: [R26]
-review_status: a_relire
+review_status: valide
 glossary_terms: [enclitic, subiect]
 explanation: |
   Cazurile arată cine ce face, deci ordinea cuvintelor este **liberă**. Dar nu este întâmplătoare: ea arată **ce este nou**.

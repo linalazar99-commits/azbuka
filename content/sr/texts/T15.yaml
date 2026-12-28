@@ -1,0 +1,123 @@
+id: T15
+level: B1
+order: 15
+title: Из града на село
+title_translation: De la oraș la țară
+rules: [R28, R80]
+paragraphs:
+- - target: — Марко, пре три године сте се из Београда преселили у село које има сто становника.
+    translation: — Marko, acum trei ani v-ați mutat din Belgrad într-un sat cu o sută de locuitori.
+  - target: Да ли сте се икад покајали?
+    translation: V-a părut vreodată rău?
+  - target: — Првог месеца сам се кајао сваког дана!
+    translation: — În prima lună mi-a părut rău în fiecare zi!
+  - target: Снег је затворио пут, нестало је струје, а ја нисам умео да наложим ватру.
+    translation: Zăpada a închis drumul, s-a luat curentul, iar eu nu știam să fac focul.
+  - target: 'Спасао ме је комшија Радоје: донео ми је дрва и врућу супу.'
+    translation: 'M-a salvat vecinul Radoje: mi-a adus lemne și supă fierbinte.'
+- - target: — Шта вам је село дало, а град није могао?
+    translation: — Ce v-a dat satul și orașul nu a putut să vă dea?
+  - target: — Време. У граду сам стално журио, а нигде нисам стизао.
+    translation: — Timp. La oraș mă grăbeam mereu și nu ajungeam nicăieri.
+  - target: Овде радим преко интернета до два, а онда идем у воћњак.
+    translation: Aici lucrez pe internet până la două, apoi merg în livadă.
+- - target: — А шта вам недостаје?
+    translation: — Și ce vă lipsește?
+  - target: — Позориште, добра пекара и разговор са непознатим људима.
+    translation: — Teatrul, o brutărie bună și conversația cu oameni necunoscuți.
+  - target: У селу сви знају све о теби, а то уме да буде напорно.
+    translation: La sat toți știu totul despre tine, iar asta poate fi obositor.
+- - target: — Ваша супруга је била против селидбе, зар не?
+    translation: — Soția dumneavoastră era împotriva mutării, nu-i așa?
+  - target: — Јесте, али данас она више не жели да се врати.
+    translation: — Da, dar astăzi ea nu mai vrea să se întoarcă.
+  - target: Отворила је малу радионицу, прави сапуне и продаје их преко интернета.
+    translation: A deschis un mic atelier, face săpunuri și le vinde pe internet.
+- - target: — Шта бисте саветовали људима који размишљају о истом кораку?
+    translation: — Ce i-ați sfătui pe oamenii care se gândesc la același pas?
+  - target: — Да прво проведу зиму на селу, а не лето.
+    translation: — Să petreacă mai întâi o iarnă la țară, nu o vară.
+  - target: Лети је свако село рај.
+    translation: Vara, orice sat este un rai.
+words:
+- form: преселили
+  lemma: преселити се
+  translation: a se muta
+- form: становника
+  lemma: становник
+  translation: locuitor
+- form: покајали
+  lemma: покајати се
+  translation: a se căi, a-i părea rău
+- form: нестало
+  lemma: нестати
+  translation: a dispărea
+- form: струје
+  lemma: струја
+  translation: curent electric
+- form: ватру
+  lemma: ватра
+  translation: foc
+- form: спасао
+  lemma: спасти
+  translation: a salva
+- form: дрва
+  lemma: дрво
+  translation: 'lemn (дрва: lemne de foc)'
+- form: журио
+  lemma: журити
+  translation: a se grăbi
+- form: стизао
+  lemma: стизати
+  translation: a ajunge
+- form: воћњак
+  lemma: воћњак
+  translation: livadă
+- form: позориште
+  lemma: позориште
+  translation: teatru
+- form: непознатим
+  lemma: непознат
+  translation: necunoscut
+- form: напорно
+  lemma: напоран
+  translation: obositor
+- form: супруга
+  lemma: супруга
+  translation: soție
+- form: селидбе
+  lemma: селидба
+  translation: mutare
+- form: радионицу
+  lemma: радионица
+  translation: atelier
+- form: сапуне
+  lemma: сапун
+  translation: săpun
+- form: саветовали
+  lemma: саветовати
+  translation: a sfătui
+- form: кораку
+  lemma: корак
+  translation: pas
+- form: рај
+  lemma: рај
+  translation: rai
+questions:
+- question: Шта се догодило првог месеца?
+  choices: [Марко је отворио радионицу., Радоје се преселио., Нестало је струје.]
+  answer: Нестало је струје.
+  explanation: Снег је затворио пут, нестало је струје. (S-a luat curentul.)
+- question: Шта Марку недостаје?
+  choices: [посао, воћњак и тишина, позориште и пекара]
+  answer: позориште и пекара
+  explanation: Позориште, добра пекара и разговор са непознатим људима. (Teatrul și brutăria.)
+- question: Шта Марко саветује?
+  choices: [Дођите само лети., Останите у граду., Прво проведите зиму на селу.]
+  answer: Прво проведите зиму на селу.
+  explanation: Да прво проведу зиму на селу, а не лето. (Întâi iarna, nu vara.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

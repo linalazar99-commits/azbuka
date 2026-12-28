@@ -1,0 +1,184 @@
+id: T25
+level: C1
+order: 25
+title: Право на заборав
+title_translation: Dreptul de a fi uitat
+rules: [R44, R92, R97]
+paragraphs:
+- - target: Замислите да сте пре петнаест година због једног дуга доспели у новине.
+    translation: Imaginați-vă că acum cincisprezece ani ați ajuns în ziar din cauza unei datorii.
+  - target: Дуг је одавно плаћен, али претраживач на помен вашег имена и даље прво нуди тај чланак.
+    translation: Datoria este plătită de mult, dar, când vă este căutat numele, motorul de căutare tot acel articol îl oferă primul.
+  - target: Да ли имате право да вас свет заборави?
+    translation: Aveți dreptul ca lumea să vă uite?
+- - target: Пред сличним питањем нашао се и Суд правде Европске уније, који је 2014. године пресудио у корист једног грађанина Шпаније.
+    translation: În fața unei întrebări asemănătoare s-a aflat și Curtea de Justiție a Uniunii Europene, care în 2014 a hotărât în favoarea unui cetățean din Spania.
+  - target: Суд је заузео став да претраживач, под одређеним условима, мора да уклони везе ка подацима који су непримерени, застарели или више нису битни.
+    translation: Curtea a considerat că motorul de căutare trebuie, în anumite condiții, să elimine legăturile către date care sunt inadecvate, învechite sau nu mai sunt relevante.
+  - target: 'Ваља нагласити да сам чланак тиме није избрисан: он остаје у архиви, али се до њега теже долази.'
+    translation: 'Trebuie subliniat că articolul în sine nu este astfel șters: el rămâne în arhivă, dar se ajunge mai greu la el.'
+  - target: Право на брисање података предвиђа и српски Закон о заштити података о личности.
+    translation: Dreptul la ștergerea datelor este prevăzut și de legea sârbă privind protecția datelor cu caracter personal.
+- - target: На први поглед, реч је о праву које је тешко оспорити.
+    translation: La prima vedere, este vorba despre un drept greu de contestat.
+  - target: 'Међутим, оно се непрестано судара са другим, подједнако важним: правом јавности да буде обавештена.'
+    translation: 'Totuși, el se ciocnește neîncetat de un altul, la fel de important: dreptul publicului de a fi informat.'
+  - target: Није свеједно да ли брисање тражи продавац који је у младости погрешио или политичар који се поново кандидује.
+    translation: Nu este totuna dacă ștergerea o cere un vânzător care a greșit în tinerețe sau un politician care candidează din nou.
+  - target: Отуда се сваки захтев мора процењивати посебно, што подразумева одмеравање интереса, а не пуку примену формуле.
+    translation: De aceea, fiecare cerere trebuie evaluată separat, ceea ce presupune cântărirea intereselor, nu simpla aplicare a unei formule.
+- - target: Узмимо и један измишљен, али нимало немогућ пример.
+    translation: Să luăm și un exemplu inventat, dar deloc imposibil.
+  - target: Лекар је пре дванаест година оптужен за несавесно лечење, а потом ослобођен свих оптужби.
+    translation: Un medic a fost acuzat acum doisprezece ani de malpraxis, iar apoi achitat de toate acuzațiile.
+  - target: Вест о оптужби пренели су сви портали; вест о ослобађајућој пресуди само један, и то у дну стране.
+    translation: Știrea despre acuzație au preluat-o toate site-urile; știrea despre achitare, unul singur, și acela în josul paginii.
+  - target: Ако тражи да се уклоне везе ка старим вестима, да ли брише прошлост или исправља неправду?
+    translation: Dacă cere să fie eliminate legăturile către știrile vechi, șterge trecutul sau îndreaptă o nedreptate?
+  - target: А ако му се удовољи, шта да каже пацијент који би радо знао да је таквог поступка уопште било?
+    translation: Iar dacă i se admite cererea, ce să spună pacientul care ar vrea să știe că un asemenea proces a existat?
+  - target: Закон ту може да понуди мерила, али не и спокојство.
+    translation: Aici legea poate oferi criterii, dar nu și liniște.
+- - target: 'Критичари упозоравају и на један парадокс: у пракси одлуке о томе шта ће јавност моћи да пронађе најпре доносе приватне компаније.'
+    translation: 'Criticii atrag atenția și asupra unui paradox: hotărârile despre ce va putea găsi publicul sunt luate, în practică, mai întâi de companii private.'
+  - target: Тиме се, тврде они, у руке неколицине преноси овлашћење које би требало да припада судовима.
+    translation: Astfel, susțin ei, se transferă în mâinile câtorva o competență care ar trebui să aparțină instanțelor de judecată.
+  - target: Заговорници узвраћају да би без таквог механизма обичан човек био препуштен алгоритму који не познаје ни кајање ни опроштај.
+    translation: Susținătorii răspund că, fără un asemenea mecanism, omul de rând ar fi lăsat în voia unui algoritm care nu cunoaște nici căința, nici iertarea.
+- - target: Иза правне расправе крије се, међутим, старије питање.
+    translation: În spatele dezbaterii juridice se ascunde însă o întrebare mai veche.
+  - target: 'Људско друштво је одувек почивало на извесној мери заборава: суседи би с временом прешли преко туђе грешке, а прича би избледела.'
+    translation: 'Societatea umană s-a bazat dintotdeauna pe o anumită măsură de uitare: vecinii treceau cu timpul peste greșeala altuia, iar povestea pălea.'
+  - target: Машина нема ту врсту милости.
+    translation: Mașina nu are acest fel de milă.
+  - target: Она подједнако савесно памти и злочин и неспретност.
+    translation: Ea ține minte la fel de conștiincios și crima, și stângăcia.
+- - target: 'Можда нам зато закон о забораву и треба: не да бисмо прошлост избрисали, већ да бисмо једни другима поново допустили да се променимо.'
+    translation: 'Poate tocmai de aceea avem nevoie de o lege a uitării: nu ca să ștergem trecutul, ci ca să ne dăm din nou voie, unii altora, să ne schimbăm.'
+words:
+- form: заборав
+  lemma: заборав
+  translation: uitare
+- form: доспели
+  lemma: доспети
+  translation: a ajunge, a nimeri
+- form: помен
+  lemma: помен
+  translation: pomenire, menționare
+- form: пресудио
+  lemma: пресудити
+  translation: a hotărî (la tribunal)
+- form: у корист
+  lemma: у корист
+  translation: în favoarea
+- form: под одређеним условима
+  lemma: под одређеним условима
+  translation: în anumite condiții
+- form: уклони
+  lemma: уклонити
+  translation: a elimina
+- form: застарели
+  lemma: застарео
+  translation: învechit
+- form: нагласити
+  lemma: нагласити
+  translation: a sublinia
+- form: избрисан
+  lemma: избрисан
+  translation: șters
+- form: предвиђа
+  lemma: предвиђати
+  translation: a prevedea
+- form: оспорити
+  lemma: оспорити
+  translation: a contesta
+- form: непрестано
+  lemma: непрестано
+  translation: neîncetat
+- form: судара
+  lemma: сударати се
+  translation: a se ciocni
+- form: јавности
+  lemma: јавност
+  translation: public, opinie publică
+- form: процењивати
+  lemma: процењивати
+  translation: a evalua
+- form: подразумева
+  lemma: подразумевати
+  translation: a presupune, a implica
+- form: примену
+  lemma: примена
+  translation: aplicare
+- form: пуку
+  lemma: пуки
+  translation: simplu, curat
+- form: неколицине
+  lemma: неколицина
+  translation: câțiva
+- form: овлашћење
+  lemma: овлашћење
+  translation: competență, împuternicire
+- form: препуштен
+  lemma: препуштен
+  translation: lăsat în voia
+- form: кајање
+  lemma: кајање
+  translation: căință
+- form: опроштај
+  lemma: опроштај
+  translation: iertare
+- form: почивало
+  lemma: почивати
+  translation: a se baza, a se odihni
+- form: избледела
+  lemma: избледети
+  translation: a păli
+- form: милости
+  lemma: милост
+  translation: milă
+- form: савесно
+  lemma: савесно
+  translation: conștiincios
+- form: неспретност
+  lemma: неспретност
+  translation: stângăcie
+- form: допустили
+  lemma: допустити
+  translation: a permite
+- form: оптужен
+  lemma: оптужен
+  translation: acuzat
+- form: ослобођен
+  lemma: ослобођен
+  translation: achitat, eliberat
+- form: неправду
+  lemma: неправда
+  translation: nedreptate
+- form: мерила
+  lemma: мерило
+  translation: criteriu
+- form: спокојство
+  lemma: спокојство
+  translation: liniște sufletească
+questions:
+- question: Шта се дешава са самим чланком после одлуке суда?
+  choices: [Брише се заувек., 'Остаје у архиви, али се теже налази.', Мора да се исправи.]
+  answer: Остаје у архиви, али се теже налази.
+  explanation: Он остаје у архиви, али се до њега теже долази. (Rămâne în arhivă.)
+- question: Са којим правом се судара право на заборав?
+  choices: [са правом на рад, са правом јавности да буде обавештена, са правом на образовање]
+  answer: са правом јавности да буде обавештена
+  explanation: Судара се са правом јавности да буде обавештена. (Dreptul publicului la informare.)
+- question: Шта критичари сматрају парадоксом?
+  choices:
+  - Судови раде пребрзо.
+  - Закон не постоји у Србији.
+  - О томе шта ће јавност моћи да пронађе прво одлучују приватне компаније.
+  answer: О томе шта ће јавност моћи да пронађе прво одлучују приватне компаније.
+  explanation: У пракси одлуке најпре доносе приватне компаније. (Companiile private hotărăsc primele.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

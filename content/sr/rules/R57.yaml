@@ -1,0 +1,70 @@
+id: R57
+title: 'Cum strigi pe cineva: Ана, Марко, господине!'
+level: A2
+order: 42
+kind: grammaire
+prerequisites: [R11]
+review_status: a_relire
+glossary_terms: [vocativ, caz]
+explanation: |
+  Când chemi pe cineva sau i te adresezi, sârba folosește **vocativul**. Îl ai și în română: „Ano!”, „domnule!”, „băiete!”.
+
+  Formele cele mai folosite:
+
+  - masculin în consoană → **-е**: **брат** → **брате!**, **господин** → **господине!**;
+  - masculin în **-ељ**, **-ј**, **-ћ**, **-ч** → **-у**: **пријатељ** → **пријатељу!**;
+  - feminin în **-а** → **-о**: **сестра** → **сестро!**, **жена** → **жено!**;
+  - feminin în **-ица** → **-ице**: **девојчица** → **девојчице!**
+
+  Numele de femeie care nu se termină în **-ица** rămân de obicei neschimbate: **Ана!**, **Јелена!** Cele în **-ица** primesc **-е**: **Милица** → **Милице!** Numele de bărbat **Милош** primește **-е**: **Милоше!**
+
+  La plural și la neutru, vocativul este la fel ca nominativul: **Људи!** Atenție: **деца** se schimbă ca un feminin în **-а**: **Децо!**
+forms_table:
+  caption: De la nume la strigare
+  target_columns: [0, 1]
+  headers: [Nominativ, Vocativ, Înseamnă]
+  rows:
+  - [господин, господине!, domnule!]
+  - [госпођа, госпођо!, doamnă!]
+  - [брат, брате!, frate!]
+  - [син, сине!, 'fiule!, băiatul meu!']
+  - [пријатељ, пријатељу!, prietene!]
+  - [човек, човече!, omule!]
+  - [друг, друже!, prietene!]
+  - [доктор, докторе!, domnule doctor!]
+  - [сестра, сестро!, 'soră!, surioară!']
+  - [мајка, мајко!, mamă!]
+  - [деца, децо!, copii!]
+more_tables:
+- caption: Nume de persoane
+  target_columns: [0, 1]
+  headers: [Nominativ, Vocativ]
+  rows:
+  - [Ана, Ана!]
+  - [Милица, Милице!]
+  - [Марко, Марко!]
+  - [Иван, Иване!]
+  - [Милош, Милоше!]
+  - [Драган, Драгане!]
+exceptions:
+- 'Înainte de **-е**, unele consoane se schimbă: **друг** → **друже**, **човек** → **човече**, **момак** → **момче**.'
+- '**Мама** și **тата** rămân la fel: **Мама!**, **Тата!** Se aude și **мамо!** Tot așa, profesoarei i se spune de obicei **Професорка!**'
+- '**Брате** se folosește mult între tineri, ca „frate” în română.'
+typical_errors:
+- wrong: Добар дан, господин!
+  right: Добар дан, господине!
+  why: Când te adresezi cuiva, folosești vocativul.
+- wrong: Здраво, Милица!
+  right: Здраво, Милице!
+  why: Numele în -ица primesc -е.
+examples:
+- target: Извините, господине, где је станица?
+  translation: Scuzați-mă, domnule, unde este stația?
+- target: Децо, ручак је готов!
+  translation: Copii, prânzul este gata!
+- target: Драга Милице, хвала на писму.
+  translation: Dragă Milica, mulțumesc pentru scrisoare.
+- target: Шта има, брате?
+  translation: Ce mai e nou, frate?
+- target: Докторе, боли ме грло.
+  translation: Domnule doctor, mă doare gâtul.

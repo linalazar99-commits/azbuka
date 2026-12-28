@@ -1,0 +1,91 @@
+id: R52
+title: 'Cuvinte: o zi obișnuită'
+level: A1
+order: 14
+kind: vocabulaire
+prerequisites: [R09, R49]
+review_status: a_relire
+glossary_terms: [infinitiv, persoana]
+explanation: |
+  Aici sunt verbele unei zile obișnuite. Lângă fiecare infinitiv ai și forma „eu”, fiindcă ea îți arată grupa verbului.
+
+  Unele verbe se folosesc cu **се**, ca „**mă** spăl”: **облачим се** (mă îmbrac), **одмарам се** (mă odihnesc). La „eu” spui tot **се**, nu există un cuvânt separat pentru „mă”, „te”, „ne”.
+
+  **Се** stă pe locul al doilea: **Ујутру се туширам.**
+forms_table:
+  caption: Dimineața
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['будити се, будим се', a se trezi]
+  - ['устајати, устајем', a se scula]
+  - ['туширати се, туширам се', a face duș]
+  - ['прати зубе, перем зубе', a se spăla pe dinți]
+  - ['облачити се, облачим се', a se îmbrăca]
+  - ['доручковати, доручкујем', a lua micul dejun]
+  - ['излазити, излазим', a ieși]
+more_tables:
+- caption: Ziua
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['ићи на посао, идем на посао', a merge la serviciu]
+  - ['почињати, почињем', a începe]
+  - ['радити, радим', a lucra]
+  - ['ручати, ручам', a lua prânzul]
+  - ['куповати, купујем', a cumpăra]
+  - ['кувати, кувам', a găti]
+  - ['чистити, чистим', a face curat]
+  - ['враћати се, враћам се', a se întoarce]
+- caption: Seara
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['вечерати, вечерам', a lua cina]
+  - ['гледати, гледам', a se uita]
+  - ['читати, читам', a citi]
+  - ['слушати, слушам', a asculta]
+  - ['причати, причам', 'a povesti, a vorbi']
+  - ['одмарати се, одмарам се', a se odihni]
+  - ['спавати, спавам', a dormi]
+- caption: Când și cât de des
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [ујутру, dimineața]
+  - [преподне, înainte de amiază]
+  - [поподне, după-amiaza]
+  - [увече, seara]
+  - [ноћу, noaptea]
+  - [увек, mereu]
+  - [обично, de obicei]
+  - [често, des]
+  - [понекад, uneori]
+  - [ретко, rar]
+  - [никад, niciodată]
+  - [сваки дан, în fiecare zi]
+  - [рано, devreme]
+  - [касно, târziu]
+  - [сада, acum]
+  - [онда, 'apoi, atunci']
+exceptions:
+- '**Никад** cere și negația: **Никад не доручкујем.** (Nu iau niciodată micul dejun.)'
+- 'Verbele în **-овати** se schimbă la prezent în **-ујем**: **куповати**, **купујем**.'
+typical_errors:
+- wrong: Се туширам ујутру.
+  right: Туширам се ујутру.
+  why: Се nu poate sta primul în propoziție.
+- wrong: Никад гледам телевизију.
+  right: Никад не гледам телевизију.
+  why: După никад pui și не.
+examples:
+- target: Обично устајем у седам.
+  translation: De obicei mă scol la șapte.
+- target: Прво се туширам, а онда доручкујем.
+  translation: Întâi fac duș, apoi iau micul dejun.
+- target: Увече слушамо музику.
+  translation: Seara ascultăm muzică.
+- target: Она често кува супу.
+  translation: Ea face des supă.
+- target: Викендом се одмарам.
+  translation: În weekend mă odihnesc.

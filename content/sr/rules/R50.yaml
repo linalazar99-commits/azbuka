@@ -1,0 +1,110 @@
+id: R50
+title: 'Cuvinte: mâncare și băutură'
+level: A1
+order: 16
+kind: vocabulaire
+prerequisites: [R10]
+review_status: a_relire
+glossary_terms: [acuzativ]
+explanation: |
+  Când comanzi cu **молим**, folosești acuzativul: **Једну кафу, молим.** Cu **може** (se poate), cuvântul rămâne la nominativ: **Може једна кафа?**
+
+  **Јело** este un fel de mâncare, iar **храна** este mâncarea în general. **Оброк** este o masă a zilei.
+
+  **Воће** (fructe), **поврће** (legume) și **грожђе** (struguri) sunt la singular în sârbă: **Воће је здраво.** (Fructele sunt sănătoase.)
+forms_table:
+  caption: De mâncare
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [хлеб, pâine]
+  - [сир, brânză]
+  - ['јаје, јаја', 'ou, ouă']
+  - [месо, carne]
+  - [пилетина, carne de pui]
+  - [риба, pește]
+  - [супа, supă]
+  - [салата, salată]
+  - [пиринач, orez]
+  - [кромпир, cartof]
+  - [колач, prăjitură]
+  - [сладолед, înghețată]
+  - [доручак, mic dejun]
+  - [ручак, prânz]
+  - [вечера, cină]
+more_tables:
+- caption: Fructe și legume
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [воће, fructe]
+  - [јабука, măr]
+  - [банана, banană]
+  - [грожђе, struguri]
+  - [лимун, lămâie]
+  - [поврће, legume]
+  - [парадајз, roșie]
+  - [краставац, castravete]
+  - [лук, ceapă]
+  - [паприка, ardei]
+- caption: De băut
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [вода, apă]
+  - [кафа, cafea]
+  - [чај, ceai]
+  - [млеко, lapte]
+  - [сок, suc]
+  - [пиво, bere]
+  - [вино, vin]
+  - [чаша, pahar]
+  - [шоља, ceașcă]
+  - [флаша, sticlă]
+- caption: La masă
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [тањир, farfurie]
+  - [нож, cuțit]
+  - [виљушка, furculiță]
+  - [кашика, lingură]
+  - [со, sare (f.)]
+  - [бибер, piper]
+  - [шећер, zahăr]
+  - [уље, ulei]
+- caption: În local
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [желим, doresc]
+  - [може, 'se poate, bine']
+  - [рачун, 'nota de plată, bon']
+  - [јеловник, meniu]
+  - [конобар, chelner]
+  - [укусно, gustos]
+  - ['гладан, гладна', 'flămând, flămândă']
+  - ['жедан, жедна', 'însetat, însetată']
+  - [вегетаријанац, vegetarian]
+exceptions:
+- '**Со** (sare) este feminin: **Где је со?**'
+- '**Гладан сам** spune un bărbat, **гладна сам** o femeie.'
+- Înainte de masă se spune **Пријатно!** (Poftă bună!), iar când ciocnești un pahar, **Живели!** (Noroc!)
+typical_errors:
+- wrong: Једна кафа, молим.
+  right: Једну кафу, молим.
+  why: Cu молим, ce ceri stă la acuzativ.
+- wrong: Воће су здрава.
+  right: Воће је здраво.
+  why: Воће este la singular în sârbă.
+examples:
+- target: Добар дан, једну супу и једну салату, молим.
+  translation: Bună ziua, o supă și o salată, vă rog.
+- target: Гладна сам и жедна.
+  translation: Mi-e foame și mi-e sete. (spune o femeie)
+- target: За доручак једем хлеб и сир.
+  translation: La micul dejun mănânc pâine și brânză.
+- target: Рачун, молим!
+  translation: Nota, vă rog!
+- target: Не једем месо.
+  translation: Nu mănânc carne.

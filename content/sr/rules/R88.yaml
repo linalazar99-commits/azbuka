@@ -1,0 +1,95 @@
+id: R88
+title: 'Cuvinte: artă și cultură'
+level: B2
+order: 72
+kind: vocabulaire
+prerequisites: [R33]
+review_status: a_relire
+glossary_terms: [vorbire_indirecta]
+explanation: |
+  Când redai o părere despre o carte sau o expoziție, folosești vorbirea indirectă: **Критичар тврди да је роман досадан.** (Criticul susține că romanul este plictisitor.) **Кажу да је изложба одлична.** (Se spune că expoziția este excelentă.)
+
+  **Дело** este o operă, iar **уметничко дело** este o operă de artă.
+forms_table:
+  caption: Artă
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [уметност, artă (f.)]
+  - ['уметник, уметница', 'artist, artistă']
+  - [слика, 'tablou, imagine']
+  - ['сликар, сликарка', 'pictor, pictoriță']
+  - ['вајар, вајарка', 'sculptor, sculptoriță']
+  - [скулптура, sculptură]
+  - [изложба, expoziție]
+  - [галерија, galerie]
+  - [портрет, portret]
+  - [пејзаж, peisaj]
+  - [четкица, pensulă]
+  - [боја, 'culoare, vopsea']
+  - [дело, operă]
+more_tables:
+- caption: Literatură
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [књижевност, literatură (f.)]
+  - [роман, roman]
+  - [приповедач, 'narator, povestitor']
+  - [заплет, intrigă]
+  - [расплет, deznodământ]
+  - [стих, vers]
+  - [збирка, 'culegere, volum']
+  - [епоха, epocă]
+  - ['превести, преведем', a traduce]
+  - [рукопис, manuscris]
+  - ['објавити, објавим', a publica]
+- caption: Patrimoniu
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [баштина, patrimoniu]
+  - [споменик културе, monument istoric]
+  - [фреска, frescă]
+  - [археолошко налазиште, sit arheologic]
+  - [рушевина, ruină]
+  - ['обновити, обновим', 'a restaura, a reînnoi']
+  - [век, secol]
+  - [средњи век, Evul Mediu]
+  - [царство, imperiu]
+  - [тврђава, cetate]
+- caption: Părere critică
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['критичар, критичарка', 'critic, critică (persoană)']
+  - [приказ, recenzie]
+  - [ремек-дело, capodoperă]
+  - ['изванредан, изванредна', 'extraordinar, extraordinară']
+  - ['осредњи, осредња', 'mediocru, mediocră']
+  - ['дирљив, дирљива', 'emoționant, emoționantă']
+  - ['убедљив, убедљива', 'convingător, convingătoare']
+  - ['претеран, претерана', 'exagerat, exagerată']
+  - ['разочарати, разочарам', a dezamăgi]
+  - ['одушевити, одушевим', a încânta]
+exceptions:
+- '**Боја** înseamnă și „culoare”, și „vopsea”.'
+- '**Век** este secolul: **у деветнаестом веку** (în secolul al nouăsprezecelea).'
+typical_errors:
+- wrong: у деветнаести век
+  right: у деветнаестом веку
+  why: Când? Aici у cere locativul.
+- wrong: Велики уметност.
+  right: Велика уметност.
+  why: Însușirile și noțiunile formate cu -ост sunt feminine.
+examples:
+- target: Изложба је отворена до краја марта.
+  translation: Expoziția este deschisă până la sfârșitul lui martie.
+- target: Роман је преведен на тридесет језика.
+  translation: Romanul a fost tradus în treizeci de limbi.
+- target: Критичари су рекли да је представа изванредна.
+  translation: Criticii au spus că spectacolul este extraordinar.
+- target: Манастир је подигнут у тринаестом веку.
+  translation: Mănăstirea a fost ridicată în secolul al treisprezecelea.
+- target: Крај ме је разочарао, али је стил одличан.
+  translation: Finalul m-a dezamăgit, dar stilul este excelent.

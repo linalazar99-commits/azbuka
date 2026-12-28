@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Enregistrements livrés avec l'appli : un MP3 par texte serbe que l'appli peut faire entendre, un paquet par leçon.
+"""Enregistrements livrés avec l'appli : un MP3 par texte serbe que l'appli peut faire entendre, un paquet par leçon
+et par texte à lire.
 
   python3 pipeline/audio.py --list                          textes à enregistrer, et ce qui manque
   python3 pipeline/audio.py --generate --engine <RHVoice-test>   crée les fichiers manquants
@@ -48,7 +49,7 @@ def sound_key(text: str) -> str:
 
 
 def lesson_texts(content: dict) -> dict[str, dict[str, str]]:
-    """Leçon → {clé : texte à dire}. Un texte partagé est rangé dans la première leçon qui l'emploie."""
+    """Leçon ou texte à lire → {clé : texte à dire}. Ce qui est partagé est rangé dans la première leçon qui l'emploie."""
     rules = sorted(content["rules"], key=lambda r: r["order"])
     found: dict[str, list[str]] = {r["id"]: [] for r in rules}
     for word in content["words"]:
@@ -64,6 +65,9 @@ def lesson_texts(content: dict) -> dict[str, dict[str, str]]:
         mine += [e["target"] for e in rule.get("examples") or []]
         mine += [e["right"] for e in rule.get("typical_errors") or []]
         mine += [p["example"] for p in rule.get("pronunciation") or [] if p.get("example")]
+    for text in sorted(content["texts"], key=lambda t: t["order"]):  # un paquet par texte à lire
+        if text["status"] == "valide":
+            found[text["id"]] = [text["title"], *(s["target"] for p in text["paragraphs"] for s in p), *(w["lemma"] for w in text["words"])]
     seen: set[str] = set()
     out: dict[str, dict[str, str]] = {}
     for rid, items in found.items():

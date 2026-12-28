@@ -1,0 +1,136 @@
+id: T19
+level: B2
+order: 19
+title: Цена једне кесе
+title_translation: Prețul unei pungi
+rules: [R32, R75]
+paragraphs:
+- - target: 'На каси ме продавачица увек пита исто: „Треба ли вам кеса?”'
+    translation: 'La casă, vânzătoarea mă întreabă mereu același lucru: „Vă trebuie pungă?”'
+  - target: И увек, пре него што одговорим, у себи водим исту расправу.
+    translation: Și de fiecare dată, înainte să răspund, port în sinea mea aceeași dezbatere.
+  - target: Кеса нам служи од продавнице до куће, а у природи остаје дуже од нас.
+    translation: Punga ne este de folos de la magazin până acasă, iar în natură rămâne mai mult decât noi.
+- - target: 'Када се појавила, пластична кеса је била симбол напретка: лагана, јефтина, отпорна на воду.'
+    translation: 'Când a apărut, punga de plastic era un simbol al progresului: ușoară, ieftină, rezistentă la apă.'
+  - target: Управо су те особине данас постале проблем.
+    translation: Tocmai aceste însușiri au devenit astăzi o problemă.
+  - target: Ветар је носи до реке, река до мора, а у мору је животиње замењују за храну.
+    translation: Vântul o duce până la râu, râul până la mare, iar în mare animalele o confundă cu hrana.
+- - target: Противници забране пластичних кеса подсећају да ни замене нису невине.
+    translation: Cei care se opun interzicerii pungilor de plastic amintesc că nici înlocuitorii nu sunt nevinovați.
+  - target: За производњу памучне торбе потребно је много воде и енергије, па она има смисла тек ако се користи годинама.
+    translation: Pentru producerea unei sacoșe de bumbac este nevoie de multă apă și energie, așa că are sens doar dacă este folosită ani la rând.
+  - target: Папирна кеса, опет, лепо изгледа, али се на киши распадне пре него што стигнемо до кола.
+    translation: Punga de hârtie, la rândul ei, arată frumos, dar în ploaie se rupe în bucăți înainte să ajungem la mașină.
+  - target: Другим речима, није довољно променити материјал ако не променимо навику.
+    translation: Cu alte cuvinte, nu este de ajuns să schimbăm materialul dacă nu ne schimbăm obiceiul.
+- - target: У мојој продавници кесе се од прошле године плаћају.
+    translation: În magazinul meu, pungile se plătesc de anul trecut.
+  - target: Продавачица каже да их сада продају упола мање.
+    translation: Vânzătoarea spune că acum se vând cu jumătate mai puține.
+  - target: Занимљиво је да цена није велика.
+    translation: Este interesant că prețul nu este mare.
+  - target: Људе није одвратила цена, већ питање које су морали себи да поставе.
+    translation: Pe oameni nu i-a descurajat prețul, ci întrebarea pe care au trebuit să și-o pună.
+- - target: Наравно, појединац не може сам да реши проблем који стварају читаве индустрије.
+    translation: Desigur, un individ nu poate rezolva singur o problemă creată de industrii întregi.
+  - target: Ипак, навике појединаца постају правила друштва, а правила једног дана постану закони.
+    translation: Totuși, obiceiurile indivizilor devin reguli ale societății, iar regulile devin într-o zi legi.
+  - target: Зато већ три године носим исту, помало избледелу платнену торбу.
+    translation: De aceea port de trei ani aceeași sacoșă de pânză, puțin decolorată.
+  - target: Кад је заборавим, купим пластичну кесу и осећам се кривом.
+    translation: Când o uit, cumpăr o pungă de plastic și mă simt vinovată.
+  - target: Можда је и то почетак.
+    translation: Poate că și acesta este un început.
+words:
+- form: кеса
+  lemma: кеса
+  translation: pungă
+- form: каси
+  lemma: каса
+  translation: casă (de marcat)
+- form: расправу
+  lemma: расправа
+  translation: dezbatere
+- form: служи
+  lemma: служити
+  translation: a servi
+- form: лагана
+  lemma: лаган
+  translation: ușor
+- form: отпорна
+  lemma: отпоран
+  translation: rezistent
+- form: особине
+  lemma: особина
+  translation: însușire
+- form: замењују
+  lemma: замењивати
+  translation: a înlocui, a confunda
+- form: противници
+  lemma: противник
+  translation: adversar
+- form: забране
+  lemma: забрана
+  translation: interdicție
+- form: подсећају
+  lemma: подсећати
+  translation: a aminti
+- form: невине
+  lemma: невин
+  translation: nevinovat
+- form: производњу
+  lemma: производња
+  translation: producție
+- form: памучне
+  lemma: памучан
+  translation: din bumbac
+- form: смисла
+  lemma: смисао
+  translation: sens
+- form: распадне
+  lemma: распасти се
+  translation: a se desface în bucăți
+- form: довољно
+  lemma: довољно
+  translation: de ajuns
+- form: навику
+  lemma: навика
+  translation: obicei
+- form: упола
+  lemma: упола
+  translation: pe jumătate, la jumătate
+- form: одвратила
+  lemma: одвратити
+  translation: a descuraja
+- form: појединац
+  lemma: појединац
+  translation: individ
+- form: читаве
+  lemma: читав
+  translation: întreg
+- form: избледелу
+  lemma: избледео
+  translation: decolorat
+- form: платнену
+  lemma: платнен
+  translation: din pânză
+questions:
+- question: Зашто су добре особине кесе постале проблем?
+  choices: [Кеса је прескупа., Кеса лако стигне до мора и тамо остаје., Кеса се брзо распадне.]
+  answer: Кеса лако стигне до мора и тамо остаје.
+  explanation: Ветар је носи до реке, река до мора. (Este ușoară și rezistă mult.)
+- question: Када памучна торба има смисла?
+  choices: [само кад пада киша, чим се купи, тек ако се користи годинама]
+  answer: тек ако се користи годинама
+  explanation: Она има смисла тек ако се користи годинама. (Doar dacă o folosești ani la rând.)
+- question: Шта је, по мишљењу ауторке, променило понашање купаца?
+  choices: [нови закон, висока цена, питање које су морали себи да поставе]
+  answer: питање које су морали себи да поставе
+  explanation: Људе није одвратила цена, већ питање. (Întrebarea, nu prețul.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

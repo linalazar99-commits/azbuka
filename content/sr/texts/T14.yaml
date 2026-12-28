@@ -1,0 +1,120 @@
+id: T14
+level: B1
+order: 14
+title: Изгубљени пас
+title_translation: Câinele pierdut
+rules: [R20, R70]
+paragraphs:
+- - target: Тог јутра је била магла и падала је киша, па у парку није било готово никога.
+    translation: În dimineața aceea era ceață și ploua, așa că în parc nu era aproape nimeni.
+  - target: Милан је трчао, као и обично, када је угледао пса испод клупе.
+    translation: Milan alerga, ca de obicei, când a zărit un câine sub o bancă.
+  - target: Био је мокар, уплашен и није имао огрлицу.
+    translation: Era ud, speriat și nu avea zgardă.
+- - target: „Хеј, чији си ти?”, упитао га је и пружио му руку.
+    translation: „Hei, al cui ești tu?”, l-a întrebat și i-a întins mâna.
+  - target: Пас је прво зарежао, а онда му је полако пришао.
+    translation: Câinele întâi a mârâit, apoi s-a apropiat încet de el.
+  - target: 'Милан није желео пса: живео је сам, у малом стану, и стално је путовао.'
+    translation: 'Milan nu își dorea un câine: locuia singur, într-un apartament mic, și călătorea mereu.'
+  - target: Ипак, није могао да га остави на киши.
+    translation: Totuși, nu putea să-l lase în ploaie.
+- - target: Код куће га је осушио и нахранио, па је направио оглас са фотографијом.
+    translation: Acasă l-a uscat și l-a hrănit, apoi a făcut un anunț cu fotografie.
+  - target: Залепио је оглас на свако дрво у крају.
+    translation: A lipit anunțul pe fiecare copac din cartier.
+  - target: Прошло је пет дана, али се нико није јавио.
+    translation: Au trecut cinci zile, dar nu a dat nimeni niciun semn.
+  - target: За то време пас је научио где стоје Миланове патике и сваког јутра му их је доносио до кревета.
+    translation: Între timp, câinele a învățat unde stau adidașii lui Milan și i-i aducea în fiecare dimineață la pat.
+- - target: Шестог дана је зазвонио телефон.
+    translation: În a șasea zi a sunat telefonul.
+  - target: Јавила се једна девојчица и рекла да је пас њен и да се зове Жућа.
+    translation: A sunat o fetiță și a spus că este câinele ei și că îl cheamă Žuća.
+  - target: Кад је дошла с оцем, Жућа је скакао од среће.
+    translation: Când a venit cu tatăl ei, Žuća sărea de bucurie.
+  - target: Милан се смешкао, али му је у грлу стајала кнедла.
+    translation: Milan zâmbea, dar avea un nod în gât.
+- - target: Недељу дана касније отишао је у прихватилиште за псе, „само да погледа”.
+    translation: O săptămână mai târziu s-a dus la adăpostul de câini, „doar ca să se uite”.
+  - target: Вратио се кући са огрлицом, посудом за воду и малим црним псом.
+    translation: S-a întors acasă cu o zgardă, un vas pentru apă și un câine mic și negru.
+words:
+- form: изгубљени
+  lemma: изгубљен
+  translation: pierdut
+- form: магла
+  lemma: магла
+  translation: ceață
+- form: угледао
+  lemma: угледати
+  translation: a zări
+- form: клупе
+  lemma: клупа
+  translation: bancă (în parc)
+- form: мокар
+  lemma: мокар
+  translation: ud
+- form: уплашен
+  lemma: уплашен
+  translation: speriat
+- form: огрлицу
+  lemma: огрлица
+  translation: zgardă, colier
+- form: пружио
+  lemma: пружити
+  translation: a întinde
+- form: пришао
+  lemma: прићи
+  translation: a se apropia
+- form: осушио
+  lemma: осушити
+  translation: a usca
+- form: нахранио
+  lemma: нахранити
+  translation: a hrăni
+- form: залепио
+  lemma: залепити
+  translation: a lipi
+- form: крају
+  lemma: крај
+  translation: cartier, capăt
+- form: за то време
+  lemma: за то време
+  translation: între timp
+- form: зазвонио
+  lemma: зазвонити
+  translation: a suna
+- form: скакао
+  lemma: скакати
+  translation: a sări
+- form: смешкао
+  lemma: смешкати се
+  translation: a zâmbi
+- form: кнедла
+  lemma: кнедла
+  translation: gălușcă, nod (în gât)
+- form: прихватилиште
+  lemma: прихватилиште
+  translation: adăpost
+- form: посудом
+  lemma: посуда
+  translation: vas
+questions:
+- question: Зашто Милан није желео пса?
+  choices: [Живео је сам и стално је путовао., Плашио се паса., Имао је већ једног.]
+  answer: Живео је сам и стално је путовао.
+  explanation: Живео је сам, у малом стану, и стално је путовао. (Călătorea mereu.)
+- question: Шта је пас доносио сваког јутра?
+  choices: [новине, патике, огрлицу]
+  answer: патике
+  explanation: Сваког јутра му је доносио патике до кревета. (Îi aducea adidașii.)
+- question: Како се прича завршава?
+  choices: [Жућа остаје код Милана., Милан узима пса из прихватилишта., Милан одлази на пут.]
+  answer: Милан узима пса из прихватилишта.
+  explanation: Вратио се кући са малим црним псом. (S-a întors cu un câine.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

@@ -1,0 +1,88 @@
+id: R56
+title: 'Cuvinte: meserii, serviciu și școală'
+level: A1
+order: 22
+kind: vocabulaire
+prerequisites: [R12]
+review_status: a_relire
+glossary_terms: [gen]
+explanation: |
+  Pentru a spune ce lucrezi, folosești **бити** fără articol, ca în română: **Ја сам лекар.** (Sunt medic.) Sau spui unde lucrezi: **Радим у болници.**
+
+  Multe meserii au o formă pentru femei, adesea în **-ица** sau **-ка**: **учитељ** → **учитељица**, **новинар** → **новинарка**.
+
+  La întrebarea **Шта си по занимању?** (Ce meserie ai?) răspunzi cu **ја сам** și numele meseriei.
+forms_table:
+  caption: Meserii
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['лекар, лекарка', 'medic, doctoriță']
+  - ['учитељ, учитељица', 'învățător, învățătoare']
+  - ['наставник, наставница', 'profesor, profesoară (școală)']
+  - ['професор, професорка', 'profesor, profesoară (liceu, facultate)']
+  - ['продавац, продавачица', 'vânzător, vânzătoare']
+  - ['конобар, конобарица', 'chelner, chelneriță']
+  - ['кувар, куварица', 'bucătar, bucătăreasă']
+  - [возач, șofer]
+  - [инжењер, inginer]
+  - [полицајац, polițist]
+  - [медицинска сестра, asistentă medicală]
+  - ['новинар, новинарка', 'jurnalist, jurnalistă']
+  - ['радник, радница', 'muncitor, muncitoare']
+  - ['пензионер, пензионерка', 'pensionar, pensionară']
+more_tables:
+- caption: La serviciu
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [посао, 'serviciu, treabă']
+  - [фирма, firmă]
+  - [канцеларија, birou (încăpere)]
+  - [шеф, șef]
+  - ['колега, колегиница', 'coleg, colegă']
+  - [састанак, 'ședință, întâlnire']
+  - [плата, salariu]
+  - [одмор, 'concediu, pauză']
+  - [рачунар, calculator]
+  - [мејл, e-mail]
+- caption: La școală
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [школа, școală]
+  - [факултет, facultate]
+  - ['ученик, ученица', 'elev, elevă']
+  - ['студент, студенткиња', 'student, studentă']
+  - [час, 'lecție, oră']
+  - [домаћи задатак, temă pentru acasă]
+  - [питање, întrebare]
+  - [одговор, răspuns]
+  - [реч, cuvânt (f.)]
+  - [реченица, propoziție]
+  - [свеска, caiet]
+  - [оловка, creion]
+  - [речник, dicționar]
+  - ['учити, учим', a învăța]
+exceptions:
+- '**Колега** este masculin, deși se termină în -а: **мој колега**.'
+- '**Посао** are formele **посла**, **послу**: **на послу** (la serviciu), **после посла** (după serviciu).'
+- '**Реч** (cuvânt) este feminin: **нова реч**, **нове речи**.'
+typical_errors:
+- wrong: Ја радим лекар.
+  right: Ја сам лекар.
+  why: Pentru meserie folosești бити.
+- wrong: Она је на посао.
+  right: Она је на послу.
+  why: 'Unde este? Locativ: на послу.'
+examples:
+- target: Шта си по занимању?
+  translation: Ce meserie ai?
+- target: Ја сам медицинска сестра и радим у болници.
+  translation: Sunt asistentă medicală și lucrez la spital.
+- target: Мој муж ради у малој фирми.
+  translation: Soțul meu lucrează la o firmă mică.
+- target: Не разумем ову реч.
+  translation: Nu înțeleg acest cuvânt.
+- target: Имамо састанак у десет.
+  translation: Avem ședință la zece.

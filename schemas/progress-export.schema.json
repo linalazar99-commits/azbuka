@@ -20,7 +20,7 @@
     "schema_version": {
       "type": "integer",
       "minimum": 1,
-      "description": "Version du schéma de progression (2 depuis l'étape 6) ; l'import migre les versions plus anciennes."
+      "description": "Version du schéma de progression (3 depuis les textes à lire) ; l'import migre les versions plus anciennes."
     },
     "exported_at": {
       "$ref": "common.schema.json#/$defs/iso_datetime"
@@ -179,6 +179,70 @@
           },
           "comment": {
             "type": "string"
+          }
+        }
+      }
+    },
+    "readings": {
+      "type": "array",
+      "description": "Travail sur les textes à lire (depuis la version 3) : questions ou série de mots.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "profile_id",
+          "language",
+          "date",
+          "text_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "profile_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "language": {
+            "$ref": "common.schema.json#/$defs/language"
+          },
+          "date": {
+            "$ref": "common.schema.json#/$defs/iso_datetime"
+          },
+          "text_id": {
+            "$ref": "common.schema.json#/$defs/text_id"
+          },
+          "questions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "right",
+              "total"
+            ],
+            "properties": {
+              "right": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "known": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/$defs/nonempty_text"
+            }
+          },
+          "missed": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/$defs/nonempty_text"
+            }
           }
         }
       }

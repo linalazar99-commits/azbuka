@@ -1,0 +1,95 @@
+id: R67
+title: 'Cuvinte: planuri, invitații și sărbători'
+level: A2
+order: 35
+kind: vocabulaire
+prerequisites: [R15]
+review_status: a_relire
+glossary_terms: [persoana]
+explanation: |
+  O invitație simplă începe cu **Хоћеш ли да…?** (Vrei să…?) sau **Јеси ли за кафу?** (Mergem la o cafea?). Accepți cu **Важи!** (Bine, ne-am înțeles!) sau **Може!** și refuzi cu **Не могу, жао ми је** (Nu pot, îmi pare rău).
+
+  Urările folosesc des **Срећан** sau **Срећна**, după gen: **Срећан рођендан!**, **Срећна Нова година!**
+
+  **Слава** este o sărbătoare de familie tipic sârbească: ziua sfântului ocrotitor al casei. Oaspeții vin de obicei fără invitație anume.
+forms_table:
+  caption: Invitații
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['позивати, позивам', 'a invita, a suna']
+  - ['доћи, дођем', a veni]
+  - ['наћи се, нађем се', a se întâlni]
+  - ['договорити се, договорим се', a se înțelege]
+  - ['заказати, закажем', 'a stabili, a programa']
+  - [позив, 'invitație, apel']
+  - [план, plan]
+  - [време и место, ora și locul]
+  - ['слободан, слободна', 'liber, liberă']
+  - ['заузет, заузета', 'ocupat, ocupată']
+  - ['журити, журим', a se grăbi]
+  - ['каснити, касним', a întârzia]
+more_tables:
+- caption: Răspunsuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [важи, 'bine, ne-am înțeles']
+  - [може, se poate]
+  - [радо, cu plăcere (când accepți)]
+  - [нажалост, din păcate]
+  - [жао ми је, îmi pare rău]
+  - [други пут, altă dată]
+  - [једва чекам, abia aștept]
+  - [зависи, depinde]
+  - [свеједно ми је, mi-e indiferent]
+- caption: Sărbători
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [празник, sărbătoare]
+  - [рођендан, zi de naștere]
+  - [слава, sărbătoarea sfântului casei]
+  - [Божић, Crăciun]
+  - [Ускрс, Paște]
+  - [Нова година, Anul Nou]
+  - [поклон, cadou]
+  - [честитка, felicitare]
+  - [торта, tort]
+  - [гости, musafiri]
+  - [забава, petrecere]
+  - ['славити, славим', a sărbători]
+  - ['честитати, честитам', a felicita]
+- caption: Urări
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [Срећан рођендан!, La mulți ani! (de ziua ta)]
+  - [Срећна Нова година!, Un An Nou fericit!]
+  - [Срећан Божић!, Crăciun fericit!]
+  - [Срећна слава!, Sărbătoare fericită! (de slavă)]
+  - [Честитам!, Felicitări!]
+  - [Срећно!, Succes!]
+  - [Лепо се проведи!, Distracție plăcută!]
+  - [Живели!, Noroc!]
+exceptions:
+- Crăciunul ortodox sârbesc este pe **7 ianuarie**, după calendarul vechi.
+- '**Срећан** înseamnă și „fericit”: **Срећна сам** (Sunt fericită).'
+typical_errors:
+- wrong: Срећан Нова година!
+  right: Срећна Нова година!
+  why: Година este feminin.
+- wrong: Хоћеш ли доћи да сутра?
+  right: Хоћеш ли да дођеш сутра?
+  why: 'Да stă înaintea verbului la prezent. Fără да, folosești infinitivul: Хоћеш ли доћи?'
+examples:
+- target: Јеси ли за кафу у суботу?
+  translation: Mergem la o cafea sâmbătă?
+- target: Важи, наћи ћемо се у шест испред биоскопа.
+  translation: Bine, ne întâlnim la șase în fața cinematografului.
+- target: Нажалост, не могу, радим за викенд.
+  translation: Din păcate, nu pot, lucrez în weekend.
+- target: Срећан рођендан! Ово је за тебе.
+  translation: La mulți ani! Asta este pentru tine.
+- target: За славу долази цела породица.
+  translation: De slavă vine toată familia.

@@ -28,7 +28,9 @@ Code de sortie 1 : erreur de structure, ou exercice publié (`valide`) qui ne pa
 from __future__ import annotations
 
 import argparse
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -212,11 +214,14 @@ def load_homographs(content_dir: Path) -> dict[tuple[str, str], str]:
 
 def check_lexicon(exercises: list[dict], vocab: Vocabulary, lexicon, reports: dict[str, ExerciseReport],
                   homographs: dict[tuple[str, str], str] | None = None, lemma_checked=("nom", "verbe", "adjectif"),
-                  absent_note: str = "Lexique de référence absent (python3 pipeline/lexicon.py --fetch)."):
+                  absent_note: str = "Lexique de référence absent (python3 pipeline/lexicon.py --fetch).",
+                  silent_table_ok: bool = False):
     """Chaque forme utilisée doit exister, et se rattacher au bon mot de base si la table la connaît.
 
     Exception : un homographe listé (même forme, autre mot dans la table, ou forme absente de la table) est
-    accepté si le dictionnaire connaît la forme et que la table donne exactement ce qui est noté dans la liste."""
+    accepté si le dictionnaire connaît la forme et que la table donne exactement ce qui est noté dans la liste.
+    silent_table_ok : la table de cette langue a de grands trous connus, son silence ne dit rien ; seul le
+    dictionnaire orthographique compte alors, et l'écart n'est signalé que si la table donne un autre mot."""
     homographs = homographs or {}
     if lexicon is None:
         for rep in reports.values():
@@ -239,7 +244,9 @@ def check_lexicon(exercises: list[dict], vocab: Vocabulary, lexicon, reports: di
                 expected = vocab.form_tokens(vocab.words[a.word_id]["lemma"], a.category)[-1]
                 if (t, expected) in homographs and homographs[(t, expected)] == c.lemma:
                     continue  # écart connu et justifié (« table: null » : forme absente de la table)
-                if c.lemma is None and t != expected:
+                if c.lemma in (vocab.words[a.word_id].get("forms") or {}).values():
+                    continue  # la table donne une autre forme du même mot (нову → нова, pour нов)
+                if c.lemma is None and t != expected and not silent_table_ok:
                     notes.append(f"« {t} » : rattachement à « {expected} » non confirmé par la table de lemmes")
                 elif c.lemma is not None and c.lemma != expected and t != expected:
                     notes.append(f"« {t} » : la table de lemmes le rattache à « {c.lemma} », pas à « {expected} »")
@@ -264,6 +271,51 @@ def decide_status(ex: dict, rep: ExerciseReport) -> str:
     return "a_relire" if blocking else "valide"
 
 
+def text_words(sentence: str) -> list[str]:
+    return re.findall(r"[^\W\d_]+", unicodedata.normalize("NFC", sentence).lower())
+
+
+def check_text(text: dict, rules: set[str], lang, lexicon=None) -> list[str]:
+    """Texte à lire : leçons connues, mots à apprendre vraiment présents, questions cohérentes, lexique."""
+    out = [f"leçon {r} inconnue" for r in text["rules"] if r not in rules]
+    body = " " + " ".join(w for p in text["paragraphs"] for s in p for w in text_words(s["target"])) + " "
+    body += " ".join(text_words(text["title"])) + " "
+    for w in text["words"]:
+        if f" {' '.join(text_words(w['form']))} " not in body:
+            out.append(f"« {w['form']} » (mot à apprendre) n'est pas dans le texte")
+    for key in ("lemma", "translation"):
+        seen = [w[key].lower() for w in text["words"]]
+        out += [f"« {x} » deux fois dans les mots à apprendre" for x in sorted(set(seen)) if seen.count(x) > 1]
+    for q in text["questions"]:
+        if q["answer"] not in q["choices"]:
+            out.append(f"question « {q['question']} » : la réponse n'est pas dans les choix")
+    sentences = [s["target"] for p in text["paragraphs"] for s in p]
+    out += [f"phrase en double : « {s} »" for s in sorted(set(sentences)) if sentences.count(s) > 1]
+    return out + (lang.check_text_words(text, lexicon) if lexicon is not None else [])
+
+
+def decide_text_status(text: dict, problems: list[str]) -> str:
+    if text["status"] in ("rejete", "brouillon"):
+        return text["status"]
+    review = text.get("review") or {}
+    return "a_relire" if problems or review.get("reviewer") != "ok" or review.get("human") == "a_corriger" else "valide"
+
+
+def write_back_texts(content_dir: Path, reports: dict[str, list[str]], checked: bool) -> list[str]:
+    """Écrit le résultat du lexique et le statut dans content_dir/texts/*.yaml."""
+    changes = []
+    for path in sorted((content_dir / "texts").glob("*.yaml")):
+        text = yaml.safe_load(path.read_text(encoding="utf-8"))
+        before = (text["status"], dict(text.get("review") or {}))
+        review = text.setdefault("review", {})
+        review["lexicon"] = "non_fait" if not checked else "echec" if reports[text["id"]] else "ok"
+        text["status"] = decide_text_status(text, reports[text["id"]])
+        if before != (text["status"], review):
+            path.write_text(yaml.dump(text, Dumper=_Dumper, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")
+            changes.append(f"{text['id']} : statut {before[0]} → {text['status']}, lexique {review['lexicon']}")
+    return changes
+
+
 def validate(content_dir: Path, lexicon=None, back_translator=None) -> tuple[list[str], dict[str, ExerciseReport], dict]:
     """Valide un cours (content/<langue>/). lexicon : lexique de référence déjà chargé, ou None (« non_fait »)."""
     content = load_content(content_dir)
@@ -278,7 +330,8 @@ def validate(content_dir: Path, lexicon=None, back_translator=None) -> tuple[lis
     check_duplicates(exercises, reports)
     absent = ("Lexique de référence absent (python3 pipeline/lexicon.py --fetch)." if lang.SPECIFIC
               else f"Pas de lexique de référence pour « {lang.CODE} » (pipeline/langs/{lang.CODE}/ à écrire).")
-    check_lexicon(exercises, vocab, lexicon, reports, load_homographs(content_dir), lang.LEMMA_CHECKED, absent)
+    check_lexicon(exercises, vocab, lexicon, reports, load_homographs(content_dir), lang.LEMMA_CHECKED, absent,
+                  silent_table_ok=lang.SILENT_TABLE_OK)
     if back_translator is not None:
         for ex in exercises:
             if ex["status"] != "rejete":
@@ -286,6 +339,7 @@ def validate(content_dir: Path, lexicon=None, back_translator=None) -> tuple[lis
                 reports[ex["id"]].back_translation = res.status
                 reports[ex["id"]].back_translation_note = res.note
     content["lang"] = lang
+    content["text_reports"] = {t["id"]: check_text(t, set(rules), lang, lexicon) for t in content["texts"]}
     return problems, reports, content
 
 
@@ -368,6 +422,9 @@ def report_text(problems: list[str], reports: dict[str, ExerciseReport], content
             if rep.back_translation_note:
                 flags.append(f"  ? {rep.back_translation_note}")
             lines += flags
+    texts = content.get("text_reports") or {}
+    for text_id, notes in texts.items():
+        lines += [f"{text_id} — {n}" for n in notes]
     total = len(reports)
     ok = sum(1 for r in reports.values() if not r.issues and r.lexicon != "echec" and r.back_translation != "ecart")
     lex = {s: sum(1 for r in reports.values() if r.lexicon == s) for s in ("ok", "echec", "non_fait")}
@@ -379,6 +436,8 @@ def report_text(problems: list[str], reports: dict[str, ExerciseReport], content
         f"{ok}/{total} exercice(s) sans remarque. Lexique : {lex['ok']} ok, {lex['echec']} échec, {lex['non_fait']} non fait. "
         f"Contre-traduction : {bt['ok']} ok, {bt['ecart']} écart, {bt['non_fait']} non faite."
     )
+    if texts:
+        lines.append(f"{sum(not n for n in texts.values())}/{len(texts)} texte(s) à lire sans remarque.")
     return "\n".join(lines)
 
 
@@ -388,6 +447,9 @@ def published_failures(reports: dict[str, ExerciseReport], content: dict) -> lis
         rep = reports[ex["id"]]
         if ex["status"] == "valide" and decide_status(ex, rep) != "valide":
             out.append(ex["id"])
+    for text in content["texts"]:
+        if text["status"] == "valide" and decide_text_status(text, content["text_reports"][text["id"]]) != "valide":
+            out.append(text["id"])
     return out
 
 
@@ -409,6 +471,7 @@ def run_course(course_dir: Path, args) -> int:
     if args.quick is not None:
         # Le hook ne bloque que sur les erreurs franches (structure, mots inconnus, accords…).
         errors = [f"{i}: {e.message}" for i, r in reports.items() for e in r.errors]
+        errors += [f"{i}: {m}" for i, notes in content["text_reports"].items() for m in notes]
         for line in problems + errors:
             print(f"[{course_dir.name}] {line}", file=sys.stderr)
         return 1 if problems or errors else 0
@@ -420,11 +483,13 @@ def run_course(course_dir: Path, args) -> int:
     if args.write and not problems:
         for c in write_back(course_dir, reports):
             print("  →", c)
+        for c in write_back_texts(course_dir, content["text_reports"], lexicon is not None):
+            print("  →", c)
         problems2, reports2, content2 = validate(course_dir, lexicon, back)
         return 1 if problems2 or published_failures(reports2, content2) else 0
     failing = published_failures(reports, content)
     if failing:
-        print(f"Exercices publiés qui ne passent plus les contrôles : {', '.join(failing)} (lancer --write)")
+        print(f"Exercices ou textes publiés qui ne passent plus les contrôles : {', '.join(failing)} (lancer --write)")
     return 1 if problems or failing else 0
 
 

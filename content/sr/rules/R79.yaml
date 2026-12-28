@@ -1,0 +1,93 @@
+id: R79
+title: 'Cuvinte: probleme pe drum și la ghișeu'
+level: B1
+order: 61
+kind: vocabulaire
+prerequisites: [R27]
+review_status: a_relire
+glossary_terms: [conditional]
+explanation: |
+  La B1 te descurci și când ceva nu merge bine: pierzi un tren, o valiză sau un document. Reclamațiile politicoase încep cu **Имам један проблем** sau **Желим да се жалим на…** (Vreau să fac o reclamație pentru…).
+
+  Pentru o cerere folosești **Да ли бисте могли…?** (Ați putea…?), iar pentru o sugestie **Било би добро да…** (Ar fi bine să…).
+forms_table:
+  caption: Pe drum
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['изгубити, изгубим', a pierde]
+  - ['пропустити воз, пропустим воз', a pierde trenul]
+  - ['закаснити, закасним', a întârzia (o dată)]
+  - ['пресести, преседнем', 'a schimba (trenul, autobuzul)']
+  - [отказан лет, zbor anulat]
+  - ['покварити се, поквари се', a se strica]
+  - [гума је пукла, s-a spart cauciucul]
+  - [саобраћајна гужва, ambuteiaj]
+  - [казна, amendă]
+  - [саобраћајна незгода, accident de circulație]
+  - [шлеп-служба, serviciu de tractare]
+more_tables:
+- caption: Ajutor
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [полиција, poliție]
+  - [амбасада, ambasadă]
+  - [конзулат, consulat]
+  - ['пријавити крађу, пријавим крађу', a declara un furt]
+  - [лопов, hoț]
+  - [изгубљене ствари, obiecte pierdute]
+  - [сведок, martor]
+  - [хитан случај, caz urgent]
+  - ['превести, преведем', a traduce]
+  - [преводилац, traducător]
+- caption: La ghișeu
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [образац, formular]
+  - ['попунити, попуним', a completa]
+  - [потпис, semnătură]
+  - [печат, ștampilă]
+  - [копија, copie]
+  - [број телефона, număr de telefon]
+  - [датум рођења, data nașterii]
+  - [пребивалиште, domiciliu]
+  - [дозвола, 'permis, aprobare']
+  - ['важити, важи', a fi valabil]
+  - [ред, 'rând, coadă']
+  - ['сачекати, сачекам', a aștepta puțin]
+- caption: Reclamații
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [жалба, plângere]
+  - ['жалити се, жалим се', a se plânge]
+  - [рекламација, reclamație]
+  - ['оштећен, оштећена', 'deteriorat, deteriorată']
+  - [повраћај новца, rambursare]
+  - [накнада, 'compensație, taxă']
+  - [неспоразум, neînțelegere]
+  - [грешка, greșeală]
+  - ['одговоран, одговорна', 'responsabil, responsabilă']
+exceptions:
+- '**Казна** înseamnă „pedeapsă”, dar la șofat este „amendă”.'
+- '**Ред** înseamnă „rând”, „ordine” sau „coadă”: **чекати у реду** (a sta la coadă).'
+typical_errors:
+- wrong: Изгубила сам мој пасош.
+  right: Изгубила сам свој пасош.
+  why: 'Este pașaportul celei care vorbește: свој. În vorbire vei auzi și мој.'
+- wrong: Кад преседам у Нишу, јавићу ти се.
+  right: Кад преседнем у Нишу, јавићу ти се.
+  why: 'Acțiunea se încheie înaintea celeilalte: perfectiv.'
+examples:
+- target: Пропустила сам воз, када иде следећи?
+  translation: Am pierdut trenul, când este următorul?
+- target: Мој кофер је оштећен, желим да поднесем жалбу.
+  translation: Valiza mea este deteriorată, vreau să depun o plângere.
+- target: Да ли бисте могли да ми помогнете да попуним образац?
+  translation: Ați putea să mă ajutați să completez formularul?
+- target: Ауто нам се покварио на аутопуту.
+  translation: Ni s-a stricat mașina pe autostradă.
+- target: До када важи ова дозвола?
+  translation: Până când este valabil permisul acesta?

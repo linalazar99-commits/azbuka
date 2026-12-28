@@ -1,0 +1,95 @@
+id: T03
+level: A1
+order: 3
+title: Мој дан
+title_translation: O zi obișnuită din viața mea
+rules: [R09, R12, R52]
+paragraphs:
+- - target: Радним данима устајем у шест и петнаест.
+    translation: În zilele lucrătoare mă scol la șase și un sfert.
+  - target: Прво пијем кафу и гледам кроз прозор.
+    translation: Întâi beau cafeaua și mă uit pe fereastră.
+  - target: Улица је још мирна и празна.
+    translation: Strada este încă liniștită și goală.
+  - target: У седам идем на посао аутобусом.
+    translation: La șapte merg la serviciu cu autobuzul.
+- - target: Радим у малој књижари у центру града.
+    translation: Lucrez într-o librărie mică din centrul orașului.
+  - target: Ујутру долазе студенти, а после подне долазе породице са децом.
+    translation: Dimineața vin studenții, iar după-amiaza vin familiile cu copii.
+  - target: Волим свој посао, јер волим књиге и људе.
+    translation: Îmi place serviciul meu, pentru că îmi plac cărțile și oamenii.
+- - target: Завршавам у четири.
+    translation: Termin la patru.
+  - target: Понекад идем на пијацу и купујем поврће.
+    translation: Uneori merg la piață și cumpăr legume.
+  - target: Увече кувам вечеру и слушам радио.
+    translation: Seara gătesc cina și ascult radioul.
+  - target: Пре спавања читам десет страница на српском.
+    translation: Înainte de culcare citesc zece pagini în sârbă.
+  - target: Никад не гледам телефон у кревету!
+    translation: Nu mă uit niciodată la telefon în pat!
+words:
+- form: устајем
+  lemma: устајати
+  translation: a se scula
+- form: прво
+  lemma: прво
+  translation: întâi
+- form: прозор
+  lemma: прозор
+  translation: fereastră
+- form: мирна
+  lemma: миран
+  translation: liniștit
+- form: празна
+  lemma: празан
+  translation: gol
+- form: књижари
+  lemma: књижара
+  translation: librărie
+- form: после подне
+  lemma: после подне
+  translation: după-amiaza
+- form: долазе
+  lemma: долазити
+  translation: a veni
+- form: завршавам
+  lemma: завршавати
+  translation: a termina
+- form: понекад
+  lemma: понекад
+  translation: uneori
+- form: поврће
+  lemma: поврће
+  translation: legume
+- form: кувам
+  lemma: кувати
+  translation: a găti
+- form: страница
+  lemma: страница
+  translation: pagină
+- form: никад
+  lemma: никад
+  translation: niciodată
+- form: кревету
+  lemma: кревет
+  translation: pat
+questions:
+- question: Unde lucrează persoana din text?
+  choices: [Într-o librărie, La radio, La piață]
+  answer: Într-o librărie
+  explanation: Радим у малој књижари.
+- question: Când vin familiile cu copii?
+  choices: [După-amiaza, Seara, Dimineața]
+  answer: După-amiaza
+  explanation: После подне долазе породице са децом.
+- question: Ce face înainte de culcare?
+  choices: [Se uită la telefon, Citește în sârbă, Gătește]
+  answer: Citește în sârbă
+  explanation: Пре спавања читам десет страница на српском.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

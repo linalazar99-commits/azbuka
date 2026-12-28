@@ -1,0 +1,57 @@
+id: R58
+title: 'Nimeni, nimic, niciodată: нико не зна'
+level: A2
+order: 33
+kind: grammaire
+prerequisites: [R13, R18]
+review_status: a_relire
+glossary_terms: [caz, genitiv]
+explanation: |
+  Ca în română, sârba folosește **două negații**: **Нико не зна.** (Nimeni nu știe.) **Ништа не разумем.** (Nu înțeleg nimic.)
+
+  Seriile sunt ușor de reținut: **ко** (cine) → **нико** (nimeni) → **неко** (cineva); **шта** (ce) → **ништа** (nimic) → **нешто** (ceva).
+
+  Dacă ai o prepoziție, ea intră **în mijloc**: **ни од кога** (de la nimeni), **ни о чему** (despre nimic).
+forms_table:
+  caption: Trei familii de cuvinte
+  target_columns: [0, 1, 2]
+  headers: [Întrebare, Nu există, Există, Înseamnă]
+  rows:
+  - [ко, нико, неко, 'cine, nimeni, cineva']
+  - [шта, ништа, нешто, 'ce, nimic, ceva']
+  - [где, нигде, негде, 'unde, nicăieri, undeva']
+  - [када, никад, некад, 'când, niciodată, cândva']
+  - [како, никако, некако, 'cum, nicicum, cumva']
+  - [који, ниједан, неки, 'care, niciun, un (vreun)']
+more_tables:
+- caption: Нико și ништа la cazurile folosite des
+  target_columns: [1, 2]
+  headers: [Cazul, nimeni, nimic]
+  rows:
+  - [nominativ, нико, ништа]
+  - [acuzativ, никога, ништа]
+  - [genitiv, никога, ничега]
+  - [dativ, никоме, ничему]
+  - [cu „despre”, ни о коме, ни о чему]
+exceptions:
+- '**Још** cu negație înseamnă „încă nu”: **Још не знам.** **Више не** înseamnă „nu mai”: **Више не пушим.** (Nu mai fumez.)'
+- '**Ниједан** se schimbă după gen: **ниједан дан**, **ниједна књига**, **ниједно место**.'
+- '**Ни… ни** înseamnă „nici… nici”: **Немам ни времена ни новца.**'
+typical_errors:
+- wrong: Нико зна.
+  right: Нико не зна.
+  why: După нико verbul are și negația не.
+- wrong: Не причам о ништа.
+  right: Не причам ни о чему.
+  why: Prepoziția intră între ни și restul cuvântului.
+examples:
+- target: Никад нисам била у Нишу.
+  translation: Nu am fost niciodată la Niš. (spune o femeie)
+- target: Неко те тражи.
+  translation: Te caută cineva.
+- target: Не познајем никога овде.
+  translation: Nu cunosc pe nimeni aici.
+- target: Да ли желите још нешто?
+  translation: Mai doriți ceva?
+- target: Више не живим у Београду.
+  translation: Nu mai locuiesc la Belgrad.

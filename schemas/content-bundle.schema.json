@@ -23,7 +23,7 @@
     "schema_version": {
       "type": "integer",
       "minimum": 1,
-      "description": "Version du format du bundle. 2 : champs target/translation, description du cours. 3 : exercices sonores (ecoute_choix, dictee, lecture_son), translittération, lettres d'une leçon, objectif du jour."
+      "description": "Version du format du bundle. 2 : champs target/translation, description du cours. 3 : exercices sonores (ecoute_choix, dictee, lecture_son), translittération, lettres d'une leçon, objectif du jour. 4 : textes à lire (texts)."
     },
     "language": {
       "$ref": "common.schema.json#/$defs/language"
@@ -86,6 +86,29 @@
       "type": "array",
       "items": {
         "$ref": "glossary.schema.json"
+      }
+    },
+    "texts": {
+      "type": "array",
+      "description": "Textes à lire validés (depuis la version 4).",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "text.schema.json"
+          },
+          {
+            "properties": {
+              "status": {
+                "const": "valide"
+              }
+            },
+            "not": {
+              "required": [
+                "review"
+              ]
+            }
+          }
+        ]
       }
     }
   }

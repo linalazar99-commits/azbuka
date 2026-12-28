@@ -1,0 +1,539 @@
+# Exercices de la règle R07.
+- id: E00282
+  rule_id: R07
+  word_ids: [W0124, W0008, W0034, W0130]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ово је нова соба.
+  translation: Aceasta este o cameră nouă.
+  prompt: Ово је ___ соба.
+  choices: [нова, ново, нов]
+  accepted_answers: [нова]
+  explanation: 'Соба se termină în -а, deci este feminin: нова.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00283
+  rule_id: R07
+  word_ids: [W0125, W0133, W0008, W0042]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Твој посао је добар.
+  translation: Serviciul tău este bun.
+  prompt: Твој посао је ___.
+  choices: [добра, добар, добро]
+  accepted_answers: [добар]
+  explanation: 'Посао este masculin, deși se termină în -о: добар.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00284
+  rule_id: R07
+  word_ids: [W0124, W0131, W0008, W0060]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ово село је мало.
+  translation: Satul acesta este mic.
+  prompt: Ово село је ___.
+  choices: [мала, мало, мали]
+  accepted_answers: [мало]
+  explanation: 'Село se termină în -о, deci este neutru: мало.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00285
+  rule_id: R07
+  word_ids: [W0126, W0135, W0008, W0128]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Наш колега је млад.
+  translation: Colegul nostru este tânăr.
+  prompt: Наш колега је ___.
+  choices: [млада, младо, млад]
+  accepted_answers: [млад]
+  explanation: 'Колега se termină în -а, dar este un bărbat: млад.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00286
+  rule_id: R07
+  word_ids: [W0124, W0132, W0008, W0129]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ова ствар је лоша.
+  translation: Lucrul acesta este rău.
+  prompt: Ова ствар је ___.
+  choices: [лоше, лош, лоша]
+  accepted_answers: [лоша]
+  explanation: 'Ствар este feminin, deși se termină în consoană: ова ствар, лоша.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00287
+  rule_id: R07
+  word_ids: [W0127, W0107, W0008, W0061]
+  type: phrase_a_trou
+  instruction: Completează cu ваш la forma potrivită.
+  target: Ваша кућа је велика.
+  translation: Casa voastră este mare.
+  prompt: ___ кућа је велика.
+  accepted_answers: [Ваша]
+  explanation: 'Кућа este feminin: ваша.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00288
+  rule_id: R07
+  word_ids: [W0124, W0134, W0008, W0034]
+  type: phrase_a_trou
+  instruction: 'Completează cu „acest”: овај, ова sau ово.'
+  target: Овај сто је нов.
+  translation: Masa aceasta este nouă.
+  prompt: ___ сто је нов.
+  accepted_answers: [Овај]
+  explanation: 'Сто (masă) este masculin în sârbă: овај сто.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00289
+  rule_id: R07
+  word_ids: [W0125, W0056, W0062]
+  type: phrase_a_trou
+  instruction: Completează cu твој la forma potrivită.
+  target: Твоје дете спава.
+  translation: Copilul tău doarme.
+  prompt: ___ дете спава.
+  accepted_answers: [Твоје]
+  explanation: 'Дете este neutru: твоје.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00290
+  rule_id: R07
+  word_ids: [W0126, W0101, W0008, W0035]
+  type: phrase_a_trou
+  instruction: Completează cu наш la forma potrivită.
+  target: Наша школа је стара.
+  translation: Școala noastră este veche.
+  prompt: ___ школа је стара.
+  accepted_answers: [Наша]
+  explanation: 'Школа este feminin: наша.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00291
+  rule_id: R07
+  word_ids: [W0080, W0008, W0129]
+  type: phrase_a_trou
+  instruction: Completează cu лош la forma potrivită.
+  target: Кафа је лоша.
+  translation: Cafeaua este proastă.
+  prompt: Кафа је ___.
+  accepted_answers: [лоша]
+  explanation: 'Кафа este feminin: лоша.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00292
+  rule_id: R07
+  word_ids: [W0124, W0008, W0079, W0078]
+  type: phrase_a_trou
+  instruction: Completează cu жут la forma potrivită.
+  target: Ово је жута ружа.
+  translation: Acesta este un trandafir galben.
+  prompt: Ово је ___ ружа.
+  accepted_answers: [жута]
+  explanation: 'Ружа este feminin în sârbă: жута.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00293
+  rule_id: R07
+  word_ids: [W0125, W0028, W0008, W0128]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Sora ta este tânără”.
+  target: Твоја сестра је млада.
+  translation: Sora ta este tânără.
+  tokens: [Твоја, сестра, је, млада]
+  accepted_answers: [Твоја сестра је млада., Млада је твоја сестра., Твоја је сестра млада.]
+  explanation: 'Posesivul stă înaintea substantivului: твоја сестра.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00294
+  rule_id: R07
+  word_ids: [W0126, W0131, W0008, W0059]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Satul nostru este frumos”.
+  target: Наше село је лепо.
+  translation: Satul nostru este frumos.
+  tokens: [Наше, село, је, лепо]
+  accepted_answers: [Наше село је лепо., Лепо је наше село., Наше је село лепо.]
+  explanation: 'Село este neutru: наше, лепо.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00295
+  rule_id: R07
+  word_ids: [W0124, W0008, W0009, W0034, W0022]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Acesta este ceasul meu nou”.
+  target: Ово је мој нови сат.
+  translation: Acesta este ceasul meu nou.
+  tokens: [Ово, је, мој, нови, сат]
+  accepted_answers: [Ово је мој нови сат.]
+  explanation: 'Posesivul vine primul, apoi adjectivul. După мој, adjectivul masculin primește -и: нови.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00296
+  rule_id: R07
+  word_ids: [W0127, W0135, W0063, W0031]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Colegul vostru lucrează mâine”.
+  target: Ваш колега ради сутра.
+  translation: Colegul vostru lucrează mâine.
+  tokens: [Ваш, колега, ради, сутра]
+  accepted_answers: [Ваш колега ради сутра., Сутра ради ваш колега., Сутра ваш колега ради., Ваш колега сутра ради.]
+  explanation: 'Колега este masculin: ваш колега.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00297
+  rule_id: R07
+  word_ids: [W0034, W0117, W0008, W0042]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Нова књига је добра.
+  translation: Cartea nouă este bună.
+  accepted_answers: [Нова књига је добра., Добра је нова књига.]
+  explanation: 'Књига este feminin: нова, добра.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00298
+  rule_id: R07
+  word_ids: [W0009, W0133, W0008, W0042]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Мој посао је добар.
+  translation: Serviciul meu este bun.
+  accepted_answers: [Мој посао је добар., Добар је мој посао.]
+  explanation: 'Посао este masculin: мој, добар.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00299
+  rule_id: R07
+  word_ids: [W0130, W0008, W0061]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Соба је велика.
+  translation: Camera este mare.
+  accepted_answers: [Соба је велика., Велика је соба.]
+  explanation: 'Соба este feminin: велика.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00300
+  rule_id: R07
+  word_ids: [W0124, W0008, W0059, W0132]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ово је лепа ствар.
+  translation: Acesta este un lucru frumos.
+  accepted_answers: [Ово је лепа ствар., То је лепа ствар.]
+  explanation: 'Ствар este feminin: лепа ствар.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00301
+  rule_id: R07
+  word_ids: [W0126, W0067, W0008, W0059]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Наш град је леп.
+  translation: Orașul nostru este frumos.
+  accepted_answers: [Наш град је леп., Леп је наш град.]
+  explanation: 'Град este masculin: наш, леп.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00302
+  rule_id: R07
+  word_ids: [W0127, W0097, W0008, W0128]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ваша мачка је млада.
+  translation: Pisica voastră este tânără.
+  accepted_answers: [Pisica voastră este tânără., Pisica voastră e tânără., Pisica dumneavoastră este tânără., Pisica dumneavoastră e tânără.]
+  explanation: Ваша înseamnă „a voastră” sau, politicos, „a dumneavoastră”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00303
+  rule_id: R07
+  word_ids: [W0124, W0130, W0008, W0060]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Ова соба је мала.
+  translation: Camera aceasta este mică.
+  accepted_answers: [Camera aceasta este mică., Camera aceasta e mică., Camera asta este mică., Camera asta e mică., Această cameră este mică., Această cameră e mică.]
+  explanation: 'Ова stă înaintea substantivului: ова соба.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00304
+  rule_id: R07
+  word_ids: [W0126, W0134, W0008, W0035]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Наш сто је стар.
+  translation: Masa noastră este veche.
+  accepted_answers: [Masa noastră este veche., Masa noastră e veche.]
+  explanation: Сто este masculin în sârbă, dar „masă” este feminin în română.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00305
+  rule_id: R07
+  word_ids: [W0131, W0008, W0060, W0041, W0059]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Село је мало и лепо.
+  translation: Satul este mic și frumos.
+  accepted_answers: [Satul este mic și frumos., Satul e mic și frumos.]
+  explanation: 'Село este neutru: мало, лепо.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00306
+  rule_id: R07
+  word_ids: [W0034, W0130]
+  type: transformation
+  instruction: Pune adjectivul la forma potrivită.
+  target: нова соба
+  translation: cameră nouă
+  prompt: нов (соба)
+  accepted_answers: [нова соба, нова]
+  explanation: 'Соба este feminin: нова.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00307
+  rule_id: R07
+  word_ids: [W0125, W0131]
+  type: transformation
+  instruction: Pune posesivul la forma potrivită.
+  target: твоје село
+  translation: satul tău
+  prompt: твој (село)
+  accepted_answers: [твоје село, твоје]
+  explanation: 'Село este neutru: твоје.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00308
+  rule_id: R07
+  word_ids: [W0129, W0050]
+  type: transformation
+  instruction: Pune adjectivul la forma potrivită.
+  target: лоше вино
+  translation: vin prost
+  prompt: лош (вино)
+  accepted_answers: [лоше вино, лоше]
+  explanation: 'După ш, neutrul are -е, nu -о: лоше.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00309
+  rule_id: R07
+  word_ids: [W0034, W0130]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: нова соба
+  translation: cameră nouă
+  choices: [нова соба, ново село, нов сто]
+  accepted_answers: [нова соба]
+  explanation: 'Соба este feminin: нова соба.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00310
+  rule_id: R07
+  word_ids: [W0127, W0132]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: ваша ствар
+  translation: lucrul vostru
+  choices: [ваш сто, наша ствар, ваша ствар]
+  accepted_answers: [ваша ствар]
+  explanation: 'Ascultă prima literă: ваша (a voastră), наша (a noastră).'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00311
+  rule_id: R07
+  word_ids: [W0128, W0135]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: млад колега
+  translation: coleg tânăr
+  choices: [млада сестра, наш колега, млад колега]
+  accepted_answers: [млад колега]
+  explanation: 'Колега este masculin: млад колега.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00312
+  rule_id: R07
+  word_ids: [W0125, W0133]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: твој посао
+  translation: serviciul tău
+  choices: [мој посао, твој посао, твој сто]
+  accepted_answers: [твој посао]
+  explanation: Твој înseamnă „al tău”, мој „al meu”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00313
+  rule_id: R07
+  word_ids: [W0124, W0008, W0129, W0080]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Ово је лоша кафа.
+  translation: Aceasta este o cafea proastă.
+  accepted_answers: [Ово је лоша кафа.]
+  explanation: 'Кафа este feminin: лоша кафа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00314
+  rule_id: R07
+  word_ids: [W0124, W0134, W0008, W0060]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Овај сто је мали.
+  translation: Masa aceasta este mică.
+  accepted_answers: [Овај сто је мали.]
+  explanation: 'Сто este masculin: овај, мали.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00315
+  rule_id: R07
+  word_ids: [W0126, W0131]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: наше село
+  translation: satul nostru
+  choices: [наша соба, ваше село, наше село]
+  accepted_answers: [наше село]
+  explanation: 'Село este neutru: наше село.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

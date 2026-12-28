@@ -3,7 +3,8 @@
 - alphabet : une leçon n'emploie que des lettres déjà vues (LETTERS), dans les mots, les fiches et les exercices ;
 - écriture : pas de lettre latine cachée dans un mot cyrillique (а/a, с/c, р/p… se ressemblent), pas de lettre russe ;
 - exercices sonores : pas de choix que l'oreille d'un débutant ne peut pas départager (ч/ћ, џ/ђ) ;
-- accords simples : adjectif ou possessif et nom, attribut après « је » ;
+- grammaire A1 : accord (genre, nombre, cas), cas demandé par une préposition, objet à l'accusatif, personne du verbe,
+  forme courte jamais en tête de phrase ;
 - lexique de référence : dictionnaire Hunspell serbe + table de lemmes de spaCy (lexicon.py).
 """
 
@@ -35,6 +36,20 @@ LETTERS = {
 LATIN_HEADER = "Alfabetul latin"
 # Sons très proches pour un débutant : pas dans deux choix d'un même exercice sonore.
 CLOSE_SOUNDS = str.maketrans({"ћ": "ч", "ђ": "џ"})
+
+# La table de spaCy ne contient presque aucune forme avec ж, ч ou ш (школу, чекам, живите…) : quand elle se tait, on
+# s'en tient au dictionnaire orthographique. Quand elle donne un autre mot, l'écart est signalé.
+SILENT_TABLE_OK = True
+
+# Formes qui supposent une leçon déjà vue, même si le mot est connu avant : l'accusatif avec R10, le pluriel avec R11…
+FORM_MIN_RULE = (
+    ("sg.acc", "R10"), ("sg.loc", "R12"), ("sg.gen", "R13"), ("pl.", "R11"), ("part.", "R14"),
+    ("pres.1", "R09"), ("pres.2", "R09"), ("pres.3pl", "R09"),
+    ("m.sg.def", "R07"), ("m.sg.acc", "R10"), ("f.sg.acc", "R10"),
+    ("m.sg.loc", "R12"), ("n.sg.loc", "R12"), ("f.sg.loc", "R12"),
+    ("m.sg.gen", "R13"), ("n.sg.gen", "R13"), ("f.sg.gen", "R13"),
+    ("m.pl", "R11"), ("f.pl", "R11"), ("n.pl", "R11"),
+)
 
 _CYRILLIC = re.compile(r"[\u0400-\u04ff]")
 _LATIN = re.compile(r"[A-Za-z\u00c0-\u024f]")
@@ -121,10 +136,12 @@ def check_content(content: dict) -> list[str]:
 
     for word in content.get("words", []):
         rule_id = word.get("available_from_rule", "")
-        for text in [word.get("lemma", ""), *(word.get("forms") or {}).values()]:
+        for key, text in [("lemme", word.get("lemma", "")), *(word.get("forms") or {}).items()]:
             problems += [f"words {word.get('id')} : {p}" for p in script_problems(text)]
             if _LATIN.search(text):
                 problems.append(f"words {word.get('id')} : « {text} » doit être écrit en cyrillique")
+            if key.startswith(tuple(prefix for prefix, _ in FORM_MIN_RULE)):
+                continue  # forme vue après l'alphabet (cas, pluriel, personnes…)
             for letter in unknown_letters(text, rule_id):
                 problems.append(f"words {word.get('id')} : « {text} » contient « {letter} », pas encore vue en {rule_id}")
 
@@ -157,6 +174,21 @@ def check_content(content: dict) -> list[str]:
 SHEET_WORDS_OK = {
     "написасте": "aoriste de написати, « vous » : forme régulière et rare",
     "пљ": "groupe de lettres cité dans l'explication du passif (п → пљ)",
+    "бакиним": "adjectif possessif de бака, au locatif pluriel",
+    "Клужу": "Cluj, ville de Roumanie, au locatif",
+    "двокреветна": "adjectif composé régulier : два + кревет", "једнокреветна": "adjectif composé régulier : један + кревет",
+    "титл": "singulier de титлови, connu du dictionnaire", "хонораран": "masculin court de хонорарни",
+    "чесници": "locatif de чесница, connu du dictionnaire", "презасићена": "пре + засићена",
+    "претраживач": "formé sur претраживати", "претраживање": "nom verbal de претраживати",
+    # féminins réguliers de noms de métier ou de fonction
+    "пацијенткиња": "féminin de пацијент", "градоначелница": "féminin de градоначелник", "приправница": "féminin de приправник",
+    # formes régulières de verbes que le dictionnaire ne donne qu'à d'autres personnes
+    "усисавам": "présent de усисавати", "усисавај": "impératif de усисавати", "загађивати": "verbe du nom загађивање",
+    "загађујем": "présent de загађивати", "преседнем": "présent de пресести", "Распаковали": "participe de распаковати",
+    "штрајкујем": "présent de штрајковати", "Отплаћујемо": "présent de отплаћивати", "појефтинити": "infinitif : појефтини",
+    "удвостручим": "présent de удвостручити", "оверим": "présent de оверити", "починим": "présent de починити",
+    "устручавајте": "impératif de устручавати се", "прошапћем": "présent de прошаптати", "демантовало": "participe de демантовати",
+    "огорчим": "présent de огорчити", "преувеличам": "présent de преувеличати",
 }
 _SHEET_WORD = re.compile(r"(?<![\w-])[\u0400-\u04ff]{2,}(?![\w-])")  # pas les terminaisons (« -ама »)
 
@@ -176,12 +208,39 @@ def _sheet_strings(node, key: str | None = None):
 
 
 def check_sheets(content: dict, lexicon) -> list[str]:
-    """Chaque mot serbe des fiches et du glossaire existe dans le dictionnaire (il ne juge pas le sens)."""
+    """Chaque mot serbe des fiches, du glossaire et des textes existe dans l'une des deux sources (dictionnaire
+    orthographique, ou table de lemmes tirée de srLex). Aucune des deux ne juge le sens."""
     problems = []
     for item in [*content.get("rules", []), *content.get("glossary", [])]:
         words = {w for text in _sheet_strings(item) for w in _SHEET_WORD.findall(text.replace("*", ""))}
         problems += [f"fiche {item.get('id')} : « {w} » absent du dictionnaire de référence"
-                     for w in sorted(words) if w not in SHEET_WORDS_OK and not lexicon.exists(w)]
+                     for w in sorted(words) if w not in SHEET_WORDS_OK and not lexicon.exists(w) and lexicon.lemma(w) is None]
+    return problems
+
+
+# Mots justes des textes à lire que les deux sources ignorent.
+TEXT_WORDS_OK = {
+    "окречимо": "présent de окречити", "заказујете": "présent de заказивати", "кашљете": "présent de кашљати",
+    "зарежао": "participe de зарежати", "застаревају": "présent de застаревати", "утрче": "présent de утрчати",
+    "вежбаћу": "futur de вежбати", "штрецнуло": "participe de штрецнути",
+    "цимерка": "féminin de цимер", "приповедачица": "féminin de приповедач", "кнедла": "mot courant, du même nom que le plat",
+    "прихватилиште": "nom formé sur прихватити", "прихватилишта": "génitif de прихватилиште",
+    "савладавање": "nom verbal de савладавати", "савладавању": "locatif de савладавање",
+    "ослобађајућој": "locatif de ослобађајући (ослобађајућа пресуда : terme juridique)", "калкулатору": "locatif de калкулатор", "закомпликовао": "participe de закомпликовати", "квачице": "accusatif pluriel de квачица",
+    "изостављају": "présent de изостављати", "извештавали": "participe de извештавати", "непримерени": "не + примерени",
+    "Стефановићу": "nom propre : Вук Стефановић Караџић, au datif",
+}
+
+
+def check_text_words(text: dict, lexicon) -> list[str]:
+    """Mots serbes d'un texte : écrits en cyrillique, présents dans le dictionnaire ; mot de base des mots à apprendre."""
+    serbian = [text["title"], *(s["target"] for p in text["paragraphs"] for s in p), *(x for w in text["words"] for x in (w["form"], w["lemma"]))]
+    problems = [f"« {t} » doit être écrit en cyrillique" for t in serbian if _LATIN.search(t)]
+    everything = [*serbian, *(x for q in text["questions"] for x in (q["question"], *q["choices"], q["explanation"]))]
+    problems += [p for t in everything for p in script_problems(t)]
+    words = {w for t in everything for w in _SHEET_WORD.findall(t)}
+    problems += [f"« {w} » absent du dictionnaire de référence" for w in sorted(words)
+                 if w not in TEXT_WORDS_OK and w not in SHEET_WORDS_OK and not lexicon.exists(w) and lexicon.lemma(w) is None]
     return problems
 
 
@@ -209,47 +268,217 @@ def check_exercise(ex: dict, vocab: Vocabulary, rep: ExerciseReport, order: int 
             rep.add("doute", "deux choix ne diffèrent que par ч/ћ ou џ/ђ : trop proches à l'oreille pour un débutant")
 
 
-# --------------------------------------------------------------------------- règle visée et accords
+# --------------------------------------------------------------------------- règle visée et grammaire A1
+
+GOVERNS = {  # préposition → cas possibles du nom qui suit
+    **{p: {"gen"} for p in ("без", "од", "из", "до", "код", "после", "пре", "поред", "испред", "због")},
+    "у": {"acc", "loc"}, "на": {"acc", "loc"}, "о": {"loc"}, "за": {"acc"},
+}
+TRANSITIVE = {  # verbes A1 dont l'objet est à l'accusatif
+    "имати", "куповати", "чекати", "видети", "читати", "пити", "јести", "волети", "гледати", "слушати", "носити",
+    "желети", "кувати", "учити", "говорити", "писати", "знати", "разумети",
+}
+MOTION, STATIC = {"ићи", "доћи", "путовати"}, {"живети"}
+DAYS = {"понедељак", "среда", "петак", "субота", "недеља", "викенд"}
+BE = {"сам": "1sg", "си": "2sg", "је": "3sg", "смо": "1pl", "сте": "2pl", "су": "3pl",
+      "нисам": "1sg", "ниси": "2sg", "није": "3sg", "нисмо": "1pl", "нисте": "2pl", "нису": "3pl"}
+SHORT = {"сам", "си", "је", "смо", "сте", "су", "се"}
+SUBJECTS = {"ја": "1sg", "ти": "2sg", "он": "3sg", "она": "3sg", "ми": "1pl", "ви": "2pl", "они": "3pl", "оне": "3pl"}
+PRONOUN_FEATURES = {"он": {("m", "sg")}, "она": {("f", "sg")}, "то": {("n", "sg")}, "ја": {("m", "sg"), ("f", "sg")},
+                    "ти": {("m", "sg"), ("f", "sg")}, "ми": {("m", "pl"), ("f", "pl")}, "ви": {("m", "pl")},
+                    "они": {("m", "pl")}, "оне": {("f", "pl")}}
+FEMININE_PLURAL = {"очи", "уши"}  # neutres au singulier (око, уво), féminins au pluriel
+
+
+def _adj(a) -> tuple[str, str, str]:
+    """« f.sg.acc » → (f, sg, acc) ; « m.sg » et « m.sg.def » → (m, sg, nom)."""
+    parts = a.key.split(".")
+    return parts[0], parts[1], parts[2] if len(parts) > 2 and parts[2] != "def" else "nom"
+
+
+def _noun(a, token: str) -> tuple[str, str, str]:
+    number, _, case = a.key.partition(".")
+    return "f" if token in FEMININE_PLURAL else a.gender, number, case
+
+
+class _Clause:
+    """Une phrase analysée : pour chaque mot, ses lectures comme nom, adjectif et verbe."""
+
+    def __init__(self, text: str, vocab: Vocabulary, order: int | None = None):
+        self.toks = subtokens(text)
+        groups = [vocab.analyses(t, order) or vocab.analyses(t) for t in self.toks]
+        every = [vocab.analyses(t) for t in self.toks]
+        self.known = [{_noun(a, t) for a in g if a.category == "nom"} for g, t in zip(groups, self.toks)]
+        self.nouns = [{_noun(a, t) for a in g if a.category == "nom"} for g, t in zip(every, self.toks)]
+        self.adjs = [{_adj(a) for a in g if a.category == "adjectif"} for g in every]
+        self.verbs = [[a for a in g if a.category == "verbe"] for g in groups]
+        self.other = [{a.category for a in g} for g in every]
+
+    def lemmas(self) -> set[str]:
+        return {a.lemma for g in self.verbs for a in g}
+
+    def head(self, i: int) -> int | None:
+        """Le nom d'un groupe « adjectif(s) + nom » qui commence en i."""
+        while i < len(self.toks) and self.adjs[i] and not self.nouns[i]:
+            i += 1
+        return i if i < len(self.toks) and self.nouns[i] else None
+
+
+def _clauses(sentence: str) -> list[str]:
+    return re.split(r"(?<=[.?!…,;:])\s+", sentence)
+
 
 def detect_rule(rule_id: str, sentence_analyses, toks: list[str]) -> bool | None:
-    """Leçon d'alphabet : la phrase contient au moins une des lettres de la leçon."""
-    if rule_id in LETTERS:
+    """La phrase montre-t-elle bien ce que la leçon enseigne ? None : pas encore de détecteur pour cette leçon."""
+    if rule_id in LETTERS:  # au moins une des lettres de la leçon
         return any(c in LETTERS[rule_id] for t in toks for c in t)
+    nouns = [{a.key for a in g if a.category == "nom"} for g in sentence_analyses]
+    verbs = [{a.key for a in g if a.category == "verbe"} for g in sentence_analyses]
+    adjs = [any(a.category == "adjectif" for a in g) for g in sentence_analyses]
+    lemmas = {a.lemma for g in sentence_analyses for a in g if a.category == "verbe"}
+    if rule_id == "R07":  # adjectif ou possessif à côté d'un nom, ou attribut
+        return any(adjs) and any(nouns)
+    if rule_id == "R08":
+        return bool(lemmas & {"бити", "је"})
+    if rule_id == "R09":
+        return any(k.startswith("pres.") for g, keys in zip(sentence_analyses, verbs) for k in keys if "је" not in {a.lemma for a in g})
+    if rule_id == "R10":
+        return any("sg.acc" in k for k in nouns) and bool(lemmas & (TRANSITIVE | {"немати"}) or {"за", "молим"} & set(toks))
+    if rule_id == "R11":
+        return any(any(x.startswith("pl.") for x in k) and "sg.nom" not in k for k in nouns)
+    if rule_id == "R12":
+        return bool({"кући", "куда"} & set(toks)) or any(
+            t in ("у", "на", "о") and any(k & {"sg.loc", "sg.acc"} for k in nouns[i + 1:i + 4]) for i, t in enumerate(toks))
+    if rule_id == "R13":
+        return any("sg.gen" in k for k in nouns)
+    if rule_id == "R14":
+        return any(x.startswith("part.") for k in verbs for x in k)
     return None
 
 
-PRONOUN_GENDER = {"он": "m", "она": "f", "то": "n"}
-
-
-def _agrees(adjectives, genders: set[str]) -> bool:
-    return any(a.key.split(".")[0] in genders for a in adjectives)
-
-
 def check_agreement(sentence: str, vocab: Vocabulary, rep: ExerciseReport, order: int | None = None):
-    """Accord en genre au nominatif singulier : « моја мама », « кафа је добра ». Chaque phrase est contrôlée à part."""
-    for part in re.split(r"(?<=[.?!…])\s+", sentence):
-        toks = subtokens(part)
-        groups = [vocab.analyses(t, order) or vocab.analyses(t) for t in toks]
-        nouns = [{a.gender for a in g if a.category == "nom"} for g in groups]
-        adjs = [[a for a in g if a.category == "adjectif"] for g in groups]
-        for i, t in enumerate(toks):
-            if not adjs[i] or nouns[i]:
+    """Grammaire de niveau A1, phrase par phrase. Chaque contrôle laisse passer ce qu'il ne sait pas juger."""
+    for part in _clauses(sentence):
+        c = _Clause(part, vocab, order)
+        for check in (_check_epithets, _check_attributes, _check_prepositions, _check_objects, _check_person, _check_short_forms):
+            for message in check(c):
+                rep.add("erreur", message)
+
+
+def _check_epithets(c: _Clause):
+    """« нова књига », « мог брата » : même genre, même nombre, même cas."""
+    for i, t in enumerate(c.toks):
+        if not c.adjs[i] or c.nouns[i] or (t == "ово" and i and c.toks[i - 1] in ("је", "су")):  # « Чија је ово књига? »
+            continue
+        head = c.head(i)
+        if head is not None and "adverbe" in c.other[i] and any(case == "gen" for _, _, case in c.nouns[head]):
+            continue  # « мало воде » : un peu d'eau
+        if head is not None and not c.adjs[i] & c.nouns[head]:
+            yield f"accord : « {t} » ne s'accorde pas avec « {c.toks[head]} »"
+
+
+def _subjects(c: _Clause, positions, number: str) -> list[tuple[str, set]]:
+    out = []
+    for j in positions:
+        t = c.toks[j]
+        if t in PRONOUN_FEATURES:
+            out.append((t, PRONOUN_FEATURES[t]))
+        elif j and c.toks[j - 1] in GOVERNS:
+            continue
+        else:
+            found = {(g, n) for g, n, case in c.nouns[j] if case == "nom" and n == number}
+            if found:
+                out.append((t, found))
+    return out
+
+
+def _check_attributes(c: _Clause):
+    """« Кафа је добра », « Деца су мала » ; participe passé : « Мама је радила »."""
+    for i, t in enumerate(c.toks):
+        be = next((j for j in range(i - 1, max(-1, i - 3), -1) if c.toks[j] in BE), None)
+        if c.adjs[i] and not c.nouns[i] and c.head(i) is None and be is not None and t not in ("један",):
+            number = BE[c.toks[be]][1:]
+            subjects = _subjects(c, range(be - 1, -1, -1), number)
+            if subjects and not any((g, n) in subjects[0][1] for g, n, case in c.adjs[i] if case == "nom"):
+                yield f"accord : « {t} » ne s'accorde pas avec « {subjects[0][0]} »"
+            elif not subjects and not any(n == number for _, n, case in c.adjs[i] if case == "nom"):
+                yield f"accord : « {t} » n'est pas au bon nombre après « {c.toks[be]} »"
+        parts = {tuple(a.key.split(".")[1:3]) for a in c.verbs[i] if a.key.startswith("part.")}
+        if parts:
+            aux = [BE[x][1:] for x in c.toks if x in BE]
+            numbers = set(aux) or {"sg", "pl"}
+            if aux and not any(n in numbers for _, n in parts):
+                yield f"accord : le participe « {t} » n'est pas au bon nombre"
                 continue
-            nxt = i + 1
-            while nxt < len(toks) and adjs[nxt] and not nouns[nxt]:
-                nxt += 1
-            if nxt < len(toks) and nouns[nxt]:  # épithète : « мој тата »
-                if not _agrees(adjs[i], nouns[nxt]):
-                    rep.add("erreur", f"accord : « {t} » ne s'accorde pas avec « {toks[nxt]} »")
-                continue
-            if i == 0 or toks[i - 1] != "је":
-                continue
-            for j in range(i - 2, -1, -1):  # attribut : « кафа је добра »
-                genders = nouns[j] or ({PRONOUN_GENDER[toks[j]]} if toks[j] in PRONOUN_GENDER else set())
-                if genders:
-                    if not _agrees(adjs[i], genders):
-                        rep.add("erreur", f"accord : « {t} » ne s'accorde pas avec « {toks[j]} »")
-                    break
+            spoken = {BE[x][0] for x in c.toks if x in BE} & {"1", "2"}  # « гледала сам филм » : le sujet est « ја »
+            takes_object = any(a.lemma in TRANSITIVE for a in c.verbs[i])
+            candidates = [j for j in range(len(c.toks)) if j != i and (c.toks[j] in PRONOUN_FEATURES or not (
+                spoken or (j > i and takes_object and any(case == "acc" for _, _, case in c.nouns[j]))))]
+            subjects = [s for n in numbers for s in _subjects(c, candidates, n)]
+            if subjects and not any(parts & features for _, features in subjects):
+                yield f"accord : le participe « {t} » ne s'accorde pas avec « {subjects[0][0]} »"
+
+
+def _check_prepositions(c: _Clause):
+    """« без шећера », « у школи » / « у школу » : le cas demandé par la préposition, puis par le verbe."""
+    places = []
+    for i, t in enumerate(c.toks):
+        head = c.head(i + 1) if t in GOVERNS else None
+        if head is None:
+            continue
+        cases = {case for _, _, case in c.nouns[head]}
+        if not cases & GOVERNS[t]:
+            yield f"cas : « {t} » ne va pas avec « {c.toks[head]} » (attendu : {' ou '.join(sorted(GOVERNS[t]))})"
+        elif t in ("у", "на") and c.toks[head] not in DAYS | {"суботу", "среду", "недељу"}:
+            places.append((t, c.toks[head], cases))
+    if len(places) != 1:
+        return
+    t, noun, cases = places[0]
+    lemmas = c.lemmas()
+    resting = lemmas & STATIC or (lemmas & {"бити", "је"} and not any(a.key.startswith("part.") for g in c.verbs for a in g))
+    if lemmas & MOTION and "acc" not in cases:
+        yield f"cas : on va « {t} » + accusatif, pas « {t} {noun} »"
+    elif resting and not lemmas & MOTION and "loc" not in cases:
+        yield f"cas : on est « {t} » + locatif, pas « {t} {noun} »"
+
+
+def _check_objects(c: _Clause):
+    """« Читам књигу », « Имам брата » : pas de nominatif après un verbe qui demande l'accusatif ; « нема » + génitif."""
+    if c.toks[:1] == ["нема"] and (head := c.head(1)) is not None:
+        if not any(case == "gen" for _, _, case in c.nouns[head]):
+            yield f"cas : « нема » demande le génitif, pas « {c.toks[head]} »"
+    for i, _t in enumerate(c.toks):
+        if not any(a.lemma in TRANSITIVE | {"немати"} for a in c.verbs[i]):
+            continue
+        third = all(a.key in ("pres.3sg", "pres.3pl", "inf") or a.key.startswith("part.") for a in c.verbs[i])
+        head = c.head(i + 1)
+        before = [t for n in ("sg", "pl") for t, _ in _subjects(c, range(i), n)]
+        object_first = any(case == "acc" for j in range(i) for _, _, case in c.nouns[j])
+        if head is None or (third and (not before or object_first)):
+            continue  # « Шта ради Ана? », « Српски учи ћерка » : à la 3e personne, le nom qui suit peut être le sujet
+        if not any(case in ("acc", "gen") for _, _, case in c.nouns[head]):
+            yield f"cas : l'objet « {c.toks[head]} » devrait être à l'accusatif"
+
+
+def _check_person(c: _Clause):
+    """« ја радим », « они раде »."""
+    for i, t in enumerate(c.toks):
+        if t not in SUBJECTS or (i and c.toks[i - 1] in ("и", "а", "да")):
+            continue
+        for j in range(i + 1, min(i + 5, len(c.toks))):
+            if c.toks[j] in ("и", "а", "јер", "да"):
+                break
+            persons = {BE[c.toks[j]]} if c.toks[j] in BE else {a.key.split(".")[1] for a in c.verbs[j] if a.key.startswith("pres.")}
+            if persons:
+                if SUBJECTS[t] not in persons:
+                    yield f"conjugaison : « {c.toks[j]} » ne va pas avec « {t} »"
+                break
+
+
+def _check_short_forms(c: _Clause):
+    """сам, си, је, се… ne commencent jamais une phrase (sauf « Је ли…? »)."""
+    if len(c.toks) > 1 and c.toks[0] in SHORT and c.toks[:2] != ["је", "ли"]:
+        yield f"ordre : « {c.toks[0]} » ne peut pas être le premier mot"
 
 
 def check_request(sentence: str, vocab: Vocabulary, rep: ExerciseReport, order: int | None = None):

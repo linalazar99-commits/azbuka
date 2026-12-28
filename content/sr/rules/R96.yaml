@@ -1,0 +1,98 @@
+id: R96
+title: 'Cuvinte: descriere și stil literar'
+level: C1
+order: 97
+kind: vocabulaire
+prerequisites: [R45]
+review_status: a_relire
+glossary_terms: [idiom, registru]
+explanation: |
+  Un text literar alege cuvinte mai rare decât limba de zi cu zi. În loc de **рекао је** găsești **прошапта** (șopti) sau **промрмља** (mormăi); în loc de **ишао је**, **вукао се** (se târa) sau **јурио је** (gonea).
+
+  **Поређење** (comparația) se face cu **као**: **блед као крпа** (alb ca varul). Metafora renunță la **као**: **река људи** (un râu de oameni).
+forms_table:
+  caption: A spune
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['прошаптати, прошапћем', a șopti]
+  - ['промрмљати, промрмљам', a mormăi]
+  - ['узвикнути, узвикнем', 'a striga, a exclama']
+  - ['муцати, муцам', a se bâlbâi]
+  - [наглас, cu voce tare]
+  - [потврдно климнути, a da din cap afirmativ]
+  - [ћутање, tăcere]
+  - [уздах, oftat]
+more_tables:
+- caption: A se mișca
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['корачати, корачам', a păși]
+  - ['јурити, јурим', a goni]
+  - ['лутати, лутам', a rătăci]
+  - ['вући се, вучем се', a se târî]
+  - ['застати, застанем', a se opri o clipă]
+  - ['посрнути, посрнем', a se poticni]
+  - ['шуњати се, шуњам се', a se furișa]
+  - ['прохујати, прохуји', a trece în goană]
+- caption: Lumină și sunet
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [сумрак, amurg]
+  - [зора, zori]
+  - [измаглица, ceață ușoară]
+  - [сенка, umbră]
+  - [одсјај, 'reflex, sclipire']
+  - ['треперити, трепери', a licări]
+  - [шуштање, foșnet]
+  - [жамор, murmur (de voci)]
+  - [тишина, liniște]
+  - [одјек, ecou]
+  - ['пригушен, пригушена', 'înăbușit, înăbușită']
+- caption: Stil
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [приповедање, narațiune]
+  - ['сликовит, сликовита', 'expresiv, expresivă']
+  - [подтекст, subtext]
+  - [иронија, ironie]
+  - [сета, melancolie]
+  - ['горак, горка', 'amar, amară']
+  - ['наговестити, наговестим', 'a sugera, a prevesti']
+  - ['оживети, оживим', 'a învia, a da viață']
+  - [исповест, confesiune (f.)]
+  - [одломак, fragment]
+- caption: Comparații fixe
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [блед као крпа, alb ca varul]
+  - [вредан као мрав, harnic ca o furnică]
+  - [тврдоглав као магарац, încăpățânat ca un catâr]
+  - [здрав као дрен, sănătos tun]
+  - [лак као перо, ușor ca o pană]
+  - [мирна као бубица, cuminte (despre o fetiță)]
+exceptions:
+- '**Дрен** este cornul (arbustul), cu lemn foarte tare; de aici **здрав као дрен**.'
+- '**Сета** este o tristețe dulce, fără motiv clar; nu este același lucru cu **туга**.'
+typical_errors:
+- wrong: блед као крпом
+  right: блед као крпа
+  why: După као, într-o comparație, substantivul rămâne la nominativ. Se spune și блед као креч (креч = var).
+- wrong: Шапутао је наглас.
+  right: Говорио је наглас.
+  why: Наглас înseamnă cu voce tare, deci nu merge cu „a șopti”.
+examples:
+- target: Застала је на прагу и прошаптала његово име.
+  translation: S-a oprit în prag și i-a șoptit numele.
+- target: Дечак је био блед као крпа.
+  translation: Băiatul era alb ca varul.
+- target: Из даљине се чуо жамор гостију.
+  translation: Din depărtare se auzea murmurul oaspeților.
+- target: Године су прохујале.
+  translation: Anii au trecut în goană.
+- target: У његовом гласу је било горке ироније.
+  translation: În vocea lui era o ironie amară.

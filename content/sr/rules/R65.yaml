@@ -1,0 +1,97 @@
+id: R65
+title: 'Cuvinte: școala, munca și povestea vieții mele'
+level: A2
+order: 37
+kind: vocabulaire
+prerequisites: [R20]
+review_status: a_relire
+glossary_terms: [aspect, participiu_activ]
+explanation: |
+  Povestea vieții se spune mai ales cu verbe perfective la trecut, fiindcă fiecare pas s-a încheiat: **Рођена сам у Клужу. Завршила сам факултет. Преселила сам се у Београд.**
+
+  Câteva verbe au o pereche de reținut: **завршавати** / **завршити** (a termina), **почињати** / **почети** (a începe), **добијати** / **добити** (a primi).
+
+  Anul se spune cu **године**: **две хиљаде петнаесте године** (în 2015).
+forms_table:
+  caption: Etapele vieții
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['рођен, рођена', 'născut, născută']
+  - [детињство, copilărie]
+  - [младост, tinerețe (f.)]
+  - ['одрастао, одрасла', 'adult, adultă']
+  - [старост, bătrânețe (f.)]
+  - [живот, viață]
+  - [венчање, cununie]
+  - [свадба, nuntă]
+  - [развод, divorț]
+  - [смрт, moarte (f.)]
+  - ['удати се, удам се', a se mărita]
+  - ['оженити се, оженим се', a se însura]
+  - ['преселити се, преселим се', a se muta]
+more_tables:
+- caption: Școala
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [основна школа, școală primară și gimnaziu]
+  - [средња школа, liceu]
+  - [разред, clasă (an)]
+  - [предмет, materie]
+  - [оцена, notă]
+  - [испит, examen]
+  - ['положити, положим', a promova (un examen)]
+  - ['пасти, паднем', 'a cădea, a pica']
+  - [диплома, diplomă]
+  - [распуст, vacanță școlară]
+  - [наука, știință]
+  - [историја, istorie]
+  - [математика, matematică]
+- caption: Munca
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [искуство, experiență]
+  - [биографија, 'biografie, CV']
+  - [разговор за посао, interviu]
+  - ['запослити се, запослим се', a se angaja]
+  - ['дати отказ, дам отказ', 'a-și da demisia (cuiva: a-l concedia)']
+  - ['добити отказ, добијем отказ', a fi concediat]
+  - [пуно радно време, normă întreagă]
+  - ['незапослен, незапослена', 'șomer, șomeră']
+  - [пензија, pensie]
+  - [сам свој газда, propriul lui șef]
+- caption: Verbe utile
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['завршити, завршим', a termina]
+  - ['почети, почнем', a începe]
+  - ['студирати, студирам', a studia la facultate]
+  - ['научити, научим', a învăța (până la capăt)]
+  - ['постати, постанем', a deveni]
+  - ['одлучити, одлучим', a hotărî]
+  - ['успети, успем', a reuși]
+  - ['покушати, покушам', a încerca]
+exceptions:
+- 'O femeie **се удаје**, un bărbat **се жени**. Despre amândoi: **Венчали су се.**'
+- În Serbia, **основна школа** durează opt ani, deci cuprinde și gimnaziul.
+typical_errors:
+- wrong: Она се оженила.
+  right: Она се удала.
+  why: 'Despre o femeie: удати се.'
+- wrong: Сам рођен у Румунији.
+  right: Рођен сам у Румунији.
+  why: Сам nu poate sta primul.
+examples:
+- target: Рођена сам у Темишвару.
+  translation: Sunt născută la Timișoara.
+- target: После школе сам студирао економију.
+  translation: După școală am studiat economia. (spune un bărbat)
+- target: Преселили смо се пре две године.
+  translation: Ne-am mutat acum doi ani.
+- target: Положила је испит из српског.
+  translation: Ea a promovat examenul de sârbă.
+- target: Тражим посао с пуним радним временом.
+  translation: Caut un serviciu cu normă întreagă.

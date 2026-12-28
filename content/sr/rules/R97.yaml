@@ -1,0 +1,91 @@
+id: R97
+title: 'Cuvinte: presă, discurs public și manipulare'
+level: C1
+order: 95
+kind: vocabulaire
+prerequisites: [R44]
+review_status: a_relire
+glossary_terms: [registru]
+explanation: |
+  Un cititor C1 vede nu doar ce spune un text, ci și ce vrea să obțină. **Чињеница** (fapt) se verifică, **тумачење** (interpretarea) se discută, iar **нагађање** (speculația) nu dovedește nimic.
+
+  Titlurile folosesc des propoziții scurte și cuvinte tari: **Скандал!**, **Ово нико није очекивао!** Întreabă-te: **ко то тврди?** (cine susține asta?) și **на основу чега?** (pe ce bază?).
+forms_table:
+  caption: Informația
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [чињеница, fapt]
+  - [тумачење, interpretare]
+  - [нагађање, speculație]
+  - [гласина, zvon]
+  - [поуздан извор, sursă de încredere]
+  - [саопштење, comunicat]
+  - [изјава, declarație]
+  - [јавно мњење, opinie publică]
+  - ['непристрасан, непристрасна', 'imparțial, imparțială']
+  - ['пристрасан, пристрасна', 'părtinitor, părtinitoare']
+  - ['веродостојан, веродостојна', 'credibil, credibilă']
+more_tables:
+- caption: Manipularea
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [обмана, înșelăciune]
+  - ['прикрити, прикријем', a ascunde]
+  - ['преувеличати, преувеличам', a exagera]
+  - ['умањити, умањим', 'a minimaliza, a micșora']
+  - ['изврнути речи, изврнем речи', a răstălmăci cuvintele]
+  - [замка, capcană]
+  - [цензура, cenzură]
+  - ['једностран, једнострана', 'unilateral, unilaterală']
+  - [лажна вест, știre falsă]
+  - ['ширити страх, ширим страх', a răspândi frica]
+- caption: Discursul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['говорник, говорница', 'orator, oratoare']
+  - ['обратити се, обратим се', a se adresa]
+  - ['нагласити, нагласим', a sublinia]
+  - ['позвати се на, позовем се на', 'a invoca, a face trimitere la']
+  - ['прећутати, прећутим', a trece sub tăcere]
+  - ['осврнути се на, осврнем се на', a se referi la]
+  - [порука, mesaj]
+  - [поента, 'idee principală, poantă']
+  - [реторичко питање, întrebare retorică]
+  - [двоструки аршини, standarde duble]
+- caption: Reacții
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['изазвати, изазовем', a provoca]
+  - ['осудити, осудим', a condamna]
+  - ['демантовати, демантујем', a dezminți]
+  - ['огорчити, огорчим', 'a indigna, a amărî']
+  - [узбуна, alarmă]
+  - [расположење јавности, starea de spirit a publicului]
+  - [одјек, ecou]
+  - [негодовање, 'indignare, nemulțumire']
+exceptions:
+- '**Аршин** este o veche unitate de măsură; **двоструки аршини** înseamnă că judeci diferit cazuri asemănătoare.'
+- '**Говорница** înseamnă și „tribună”.'
+- '**Обратити се** cere dativul: **обратио се јавности**. Dar **обратити пажњу на** cere acuzativul.'
+typical_errors:
+- wrong: Обратио се на јавност.
+  right: Обратио се јавности.
+  why: Обратити се cere dativul.
+- wrong: Демантовао је за вест.
+  right: Демантовао је вест.
+  why: Verbul cere direct acuzativul.
+examples:
+- target: Чланак меша чињенице и нагађања.
+  translation: Articolul amestecă fapte și speculații.
+- target: Министарство је демантовало гласине.
+  translation: Ministerul a dezmințit zvonurile.
+- target: Говорник је прећутао најважније.
+  translation: Oratorul a trecut sub tăcere lucrul cel mai important.
+- target: Изјава је изазвала буру негодовања.
+  translation: Declarația a stârnit o furtună de nemulțumire.
+- target: Проверите извор пре него што поделите вест.
+  translation: Verificați sursa înainte să distribuiți știrea.

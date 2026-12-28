@@ -197,3 +197,43 @@ def test_cours_sans_module_controle_le_vocabulaire(tmp_path):
     path.write_text(yaml.safe_dump(items, allow_unicode=True, sort_keys=False), encoding="utf-8")
     _, reports, _ = v.validate(d)
     assert any("« bebe » n'est pas dans le vocabulaire" in i.message for i in reports["E00001"].issues)
+
+
+# --------------------------------------------------------------------------- textes à lire
+
+def base_text(**changes):
+    text = {
+        "id": "T90", "level": "A1", "order": 90, "title": "Мачка", "title_translation": "Pisica", "rules": ["R07"],
+        "paragraphs": [[{"target": "Мачка је тамо.", "translation": "Pisica este acolo."}, {"target": "Она спава.", "translation": "Ea doarme."}]],
+        "words": [{"form": "Мачка", "lemma": "мачка", "translation": "pisică"}],
+        "questions": [{"question": "Unde este pisica?", "choices": ["Acolo", "Aici"], "answer": "Acolo", "explanation": "Мачка је тамо."}],
+        "status": "a_relire", "review": {"lexicon": "non_fait", "reviewer": "ok", "human": "non_fait"},
+    }
+    return {**text, **changes}
+
+
+def text_notes(**changes):
+    return v.check_text(base_text(**changes), {"R07"}, v.langs.load("sr"))
+
+
+def test_texte_juste_sans_remarque():
+    assert text_notes() == []
+
+
+@pytest.mark.parametrize("changes, expected", [
+    ({"rules": ["R99"]}, "leçon R99 inconnue"),
+    ({"words": [{"form": "пас", "lemma": "пас", "translation": "câine"}]}, "n'est pas dans le texte"),
+    ({"words": [{"form": "Мачка", "lemma": "мачка", "translation": "pisică"}, {"form": "спава", "lemma": "мачка", "translation": "a dormi"}]}, "deux fois"),
+    ({"questions": [{"question": "Unde?", "choices": ["Aici", "Sus"], "answer": "Acolo", "explanation": "Тамо."}]}, "n'est pas dans les choix"),
+    ({"paragraphs": [[{"target": "Мачка је тамо.", "translation": "a"}, {"target": "Мачка је тамо.", "translation": "b"}]]}, "phrase en double"),
+])
+def test_texte_faux_signale(changes, expected):
+    assert any(expected in n for n in text_notes(**changes))
+
+
+def test_un_texte_n_est_publie_que_relu_et_sans_remarque():
+    assert v.decide_text_status(base_text(), []) == "valide"
+    assert v.decide_text_status(base_text(), ["remarque"]) == "a_relire"
+    assert v.decide_text_status(base_text(review={"reviewer": "non_fait"}), []) == "a_relire"
+    assert v.decide_text_status(base_text(review={"reviewer": "ok", "human": "a_corriger"}), []) == "a_relire"
+    assert v.decide_text_status(base_text(status="rejete"), []) == "rejete"

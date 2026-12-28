@@ -1,0 +1,92 @@
+id: R89
+title: 'Cuvinte: orașul modern și problemele lui'
+level: B2
+order: 80
+kind: vocabulaire
+prerequisites: [R36]
+review_status: a_relire
+glossary_terms: [colectiv]
+explanation: |
+  La nivelul B2 poți descrie o problemă, cauzele ei și o soluție. Trei formule utile: **Проблем је у томе што…** (Problema este că…), **То доводи до** + genitiv (Asta duce la…), **Решење би било да…** (Soluția ar fi să…).
+
+  Cantitățile apar des: **већина становника** (majoritatea locuitorilor), **двоје од троје** (doi din trei).
+forms_table:
+  caption: Orașul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['становник, становница', 'locuitor, locuitoare']
+  - [становништво, populație]
+  - [предграђе, suburbie]
+  - [насеље, 'cartier, așezare']
+  - [четврт, cartier (f.)]
+  - [новоградња, construcție nouă]
+  - [градилиште, șantier]
+  - [пешачка зона, zonă pietonală]
+  - [зелена површина, spațiu verde]
+  - [јавни превоз, transport public]
+  - [бициклистичка стаза, pistă de biciclete]
+more_tables:
+- caption: Probleme
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [гужва, aglomerație]
+  - [бука, zgomot]
+  - [недостатак станова, lipsă de locuințe]
+  - [несташица, penurie]
+  - [скупоћа, scumpete]
+  - ['бескућник, бескућница', om fără adăpost]
+  - [криминал, criminalitate]
+  - [вандализам, vandalism]
+  - ['презасићен, презасићена', 'suprasaturat, suprasaturată']
+  - ['запуштен, запуштена', 'neîngrijit, neîngrijită']
+- caption: Migrație
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [сеоба, 'migrație, mutare']
+  - [исељавање, emigrare]
+  - ['досељеник, досељеница', 'imigrant, imigrantă']
+  - ['повратник, повратница', om care s-a întors în țară]
+  - [дијаспора, diaspora]
+  - [пресељење, mutare]
+  - ['навићи се, навикнем се', a se obișnui]
+  - ['уклопити се, уклопим се', a se integra]
+  - [носталгија, nostalgie]
+  - [завичај, loc natal]
+- caption: Soluții
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [мера, măsură]
+  - ['улагати у, улажем у', a investi în]
+  - ['проширити, проширим', a lărgi]
+  - ['обновити, обновим', a renova]
+  - ['решити, решим', a rezolva]
+  - ['довести до, доведем до', a duce la]
+  - ['спречити, спречим', a împiedica]
+  - ['подстаћи, подстакнем', a stimula]
+  - [предлог, propunere]
+  - ['суграђанин, суграђанка', 'concetățean, concetățeană']
+exceptions:
+- '**Завичај** este locul de care te simți legat, nu doar locul nașterii.'
+- '**Довести до** cere genitivul: **довело је до кризе**.'
+typical_errors:
+- wrong: То доводи до гужву.
+  right: То доводи до гужве.
+  why: До cere genitivul.
+- wrong: већина становници
+  right: већина становника
+  why: După већина vine genitivul plural.
+examples:
+- target: Проблем је у томе што нема довољно станова.
+  translation: Problema este că nu sunt destule locuințe.
+- target: Већина становника користи јавни превоз.
+  translation: Majoritatea locuitorilor folosesc transportul public.
+- target: Млади одлазе, а села остају празна.
+  translation: Tinerii pleacă, iar satele rămân goale.
+- target: Дуго ми је требало да се навикнем на буку.
+  translation: Mi-a luat mult să mă obișnuiesc cu zgomotul.
+- target: Град је проширио пешачку зону.
+  translation: Orașul a lărgit zona pietonală.

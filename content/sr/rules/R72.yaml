@@ -1,0 +1,68 @@
+id: R72
+title: 'Cum se fac cuvintele: књига, књижара, књижевност'
+level: B1
+order: 65
+kind: grammaire
+prerequisites: [R24]
+review_status: a_relire
+glossary_terms: [infinitiv]
+explanation: |
+  Dacă recunoști rădăcina și finalul, înțelegi multe cuvinte fără dicționar. Din **књига** (carte) se fac **књижара** (librărie), **књижевност** (literatură) și **књижевник** (scriitor).
+
+  Finalurile arată ce fel de cuvânt este: o persoană, un loc, o însușire. Unele consoane se schimbă la întâlnirea cu finalul: **књига** → **књижара**, **рука** → **ручни**.
+
+  Diminutivele arată ceva mic sau drag, ca în română: **кућа** → **кућица** (căsuță), **град** → **градић** (orășel).
+forms_table:
+  caption: Finaluri de substantive
+  target_columns: [2]
+  headers: [Finalul, Ce arată, Exemple]
+  rows:
+  - [-ар, omul cu o meserie, 'рибар, пекар, зубар']
+  - [-ач, omul care face ceva, 'возач, певач, играч']
+  - ['-анин, -ац', om dintr-un loc, 'Београђанин, Македонац']
+  - [-ница, locul, 'болница, учионица, посластичарница']
+  - [-ара, localul sau magazinul, 'књижара, пекара, цвећара']
+  - [-ост, însușirea (f.), 'младост, радост, могућност']
+  - [-ство, starea sau grupul, 'детињство, пријатељство, друштво']
+  - ['-ица, -ић', ceva mic, 'кућица, градић, столић']
+more_tables:
+- caption: Finaluri de adjective
+  target_columns: [2]
+  headers: [Finalul, Ce arată, Exemple]
+  rows:
+  - ['-ски, -ни', de un anumit fel, 'школски, градски, породични']
+  - ['-ан, -овит', cu ceva, 'сунчан, снежан, кишовит']
+  - [-ен, făcut din, 'дрвен, вунен, стаклен']
+  - [-љив, care se poate face, 'читљив, поправљив, разумљив']
+- caption: O familie întreagă
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [учити, a învăța]
+  - [учитељ, învățător]
+  - [ученик, elev]
+  - [уџбеник, manual]
+  - [учионица, sală de clasă]
+  - [научник, om de știință]
+  - [наука, știință]
+exceptions:
+- 'Însușirile formate cu **-ост** sunt feminine: **велика радост**, **добра могућност**. Dar **гост** (oaspete) și **мост** (pod) sunt masculine: acolo **-ост** face parte din rădăcină.'
+- 'Prefixul **не-** face contrariul: **срећан** → **несрећан**, **познат** → **непознат**.'
+typical_errors:
+- wrong: велики могућност
+  right: велика могућност
+  why: Însușirile formate cu -ост sunt feminine.
+- wrong: књигара
+  right: књижара
+  why: Г se schimbă în ж înainte de acest final.
+examples:
+- target: Купила сам роман у књижари.
+  translation: Am cumpărat un roman de la librărie.
+- target: Живе у малој кућици поред реке.
+  translation: Ei locuiesc într-o căsuță lângă râu.
+- target: То је била велика радост.
+  translation: A fost o mare bucurie.
+- target: Наше пријатељство траје двадесет година.
+  translation: Prietenia noastră durează de douăzeci de ani.
+- target: Овај задатак је немогућ.
+  translation: Sarcina aceasta este imposibilă.

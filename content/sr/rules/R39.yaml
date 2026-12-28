@@ -1,9 +1,9 @@
 id: R39
 title: 'Fiecare verb cu cazul lui: бавити се спортом'
 level: C1
-order: 39
+order: 84
 prerequisites: [R25, R30]
-review_status: a_relire
+review_status: valide
 glossary_terms: [regim, caz, prepozitie]
 explanation: |
   La nivel avansat, greșelile nu mai vin din terminații, ci din **cazul cerut de verb**. Româna folosește adesea o prepoziție sau un complement direct, iar sârba cere un anumit caz ori altă prepoziție.

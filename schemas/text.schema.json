@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://freelingo.local/schemas/text.schema.json",
+  "title": "Texte à lire (avec ses mots et ses questions)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "level", "order", "title", "title_translation", "rules", "paragraphs", "words", "questions", "status"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/text_id" },
+    "level": { "enum": ["A1", "A2", "B1", "B2", "C1"] },
+    "order": { "type": "integer", "minimum": 1 },
+    "title": { "$ref": "common.schema.json#/$defs/nonempty_text", "description": "Titre dans la langue apprise." },
+    "title_translation": { "$ref": "common.schema.json#/$defs/nonempty_text" },
+    "rules": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/rule_id" },
+      "description": "Leçons que le texte met en pratique."
+    },
+    "paragraphs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["target", "translation"],
+          "properties": {
+            "target": { "$ref": "common.schema.json#/$defs/nonempty_text" },
+            "translation": { "$ref": "common.schema.json#/$defs/nonempty_text" }
+          }
+        }
+      },
+      "description": "Paragraphes, chacun découpé en phrases avec leur traduction."
+    },
+    "words": {
+      "type": "array",
+      "minItems": 5,
+      "description": "Mots à apprendre avec ce texte.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["form", "lemma", "translation"],
+        "properties": {
+          "form": { "$ref": "common.schema.json#/$defs/nonempty_text", "description": "Forme telle qu'elle est écrite dans le texte." },
+          "lemma": { "$ref": "common.schema.json#/$defs/nonempty_text", "description": "Forme du dictionnaire." },
+          "translation": { "$ref": "common.schema.json#/$defs/nonempty_text" }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "choices", "answer", "explanation"],
+        "properties": {
+          "question": { "$ref": "common.schema.json#/$defs/nonempty_text" },
+          "choices": { "type": "array", "minItems": 2, "maxItems": 4, "uniqueItems": true, "items": { "$ref": "common.schema.json#/$defs/nonempty_text" } },
+          "answer": { "$ref": "common.schema.json#/$defs/nonempty_text" },
+          "explanation": { "$ref": "common.schema.json#/$defs/nonempty_text" }
+        }
+      }
+    },
+    "status": { "enum": ["brouillon", "a_relire", "valide", "rejete"], "description": "Seuls les textes « valide » entrent dans l'appli." },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lexicon": { "enum": ["ok", "echec", "non_fait"], "description": "Chaque mot existe dans le dictionnaire de référence." },
+        "reviewer": { "enum": ["ok", "doute", "non_fait"], "description": "Relecture par un sous-agent au contexte vierge." },
+        "human": { "enum": ["ok", "a_corriger", "non_fait"], "description": "Relecture par une personne qui parle la langue." },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

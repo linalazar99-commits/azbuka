@@ -1,0 +1,136 @@
+id: T16
+level: B2
+order: 16
+title: 'Рад од куће: слобода или замка?'
+title_translation: 'Munca de acasă: libertate sau capcană?'
+rules: [R85, R86]
+paragraphs:
+- - target: Пре само десетак година рад од куће био је привилегија малобројних.
+    translation: Acum doar vreo zece ani, munca de acasă era un privilegiu al câtorva.
+  - target: Данас је у многим струкама сасвим уобичајен, а са њим су стигла и нова питања.
+    translation: Astăzi este cu totul obișnuită în multe profesii, iar odată cu ea au venit și întrebări noi.
+  - target: Да ли смо тиме добили слободу или смо само преселили канцеларију у кухињу?
+    translation: Am câștigat astfel libertate sau doar am mutat biroul în bucătărie?
+- - target: Заговорници оваквог рада пре свега истичу уштеду времена.
+    translation: Susținătorii acestui fel de muncă subliniază mai ales economia de timp.
+  - target: Ко је раније сат и по дневно проводио у саобраћају, сада то време може да посвети породици или спорту.
+    translation: Cine petrecea înainte o oră și jumătate pe zi în trafic poate acum să dedice acel timp familiei sau sportului.
+  - target: Осим тога, многи тврде да се код куће лакше усредсређују, јер их нико не прекида.
+    translation: În plus, mulți susțin că acasă se concentrează mai ușor, pentru că nu îi întrerupe nimeni.
+  - target: Послодавци, са своје стране, штеде на простору и рачунима.
+    translation: Angajatorii, la rândul lor, economisesc la spațiu și la facturi.
+- - target: Међутим, стварност је често сложенија.
+    translation: Totuși, realitatea este adesea mai complexă.
+  - target: Када радни сто стоји поред кревета, граница између посла и одмора полако нестаје.
+    translation: Când biroul stă lângă pat, granița dintre muncă și odihnă dispare încet.
+  - target: Поруке стижу и у десет увече, а порука без одговора изазива осећај кривице.
+    translation: Mesajele sosesc și la zece seara, iar un mesaj fără răspuns provoacă un sentiment de vinovăție.
+  - target: Психолози упозоравају и на усамљеност.
+    translation: Psihologii avertizează și asupra singurătății.
+  - target: Кратки разговори поред апарата за кафу, које смо сматрали губљењем времена, показали су се као важан део посла.
+    translation: Scurtele conversații de lângă aparatul de cafea, pe care le consideram pierdere de vreme, s-au dovedit o parte importantă a muncii.
+- - target: Постоји и питање правде, о којем се ређе говори.
+    translation: Există și o problemă de dreptate, despre care se vorbește mai rar.
+  - target: Продавци, возачи и медицинске сестре немају избора.
+    translation: Vânzătorii, șoferii și asistentele medicale nu au de ales.
+  - target: Уз то, није свеједно да ли неко ради у посебној соби или за кухињским столом, док деца поред њега уче таблицу множења.
+    translation: În plus, nu este totuna dacă cineva lucrează într-o cameră separată sau la masa din bucătărie, în timp ce lângă el copiii învață tabla înmulțirii.
+- - target: Решење се, по свему судећи, налази негде на средини.
+    translation: Soluția se află, după toate aparențele, undeva la mijloc.
+  - target: 'Све више фирми уводи мешовити модел: неколико дана код куће, неколико у канцеларији.'
+    translation: 'Tot mai multe firme introduc un model mixt: câteva zile acasă, câteva la birou.'
+  - target: Ипак, ниједан модел неће успети без јасног договора о томе када се рачунар гаси.
+    translation: Totuși, niciun model nu va reuși fără o înțelegere clară despre când se închide calculatorul.
+  - target: Јер слобода не значи само радити било где, већ и умети престати.
+    translation: Căci libertatea nu înseamnă doar să lucrezi oriunde, ci și să știi să te oprești.
+words:
+- form: замка
+  lemma: замка
+  translation: capcană
+- form: малобројних
+  lemma: малобројан
+  translation: puțin numeros
+- form: струкама
+  lemma: струка
+  translation: profesie, domeniu
+- form: уобичајен
+  lemma: уобичајен
+  translation: obișnuit
+- form: заговорници
+  lemma: заговорник
+  translation: susținător
+- form: истичу
+  lemma: истицати
+  translation: a sublinia
+- form: уштеду
+  lemma: уштеда
+  translation: economie
+- form: саобраћају
+  lemma: саобраћај
+  translation: trafic
+- form: посвети
+  lemma: посветити
+  translation: a dedica
+- form: усредсређују
+  lemma: усредсређивати се
+  translation: a se concentra
+- form: прекида
+  lemma: прекидати
+  translation: a întrerupe
+- form: послодавци
+  lemma: послодавац
+  translation: angajator
+- form: стварност
+  lemma: стварност
+  translation: realitate
+- form: сложенија
+  lemma: сложен
+  translation: complex
+- form: граница
+  lemma: граница
+  translation: graniță, limită
+- form: изазива
+  lemma: изазивати
+  translation: a provoca
+- form: кривице
+  lemma: кривица
+  translation: vină
+- form: упозоравају
+  lemma: упозоравати
+  translation: a avertiza
+- form: усамљеност
+  lemma: усамљеност
+  translation: singurătate
+- form: свеједно
+  lemma: свеједно
+  translation: totuna
+- form: уводи
+  lemma: уводити
+  translation: a introduce
+- form: мешовити
+  lemma: мешовити
+  translation: mixt
+- form: договора
+  lemma: договор
+  translation: înțelegere
+- form: гаси
+  lemma: гасити
+  translation: a stinge, a închide
+questions:
+- question: Шта послодавци добијају?
+  choices: [Штеде на простору и рачунима., Добијају више времена за спорт., Имају више радника.]
+  answer: Штеде на простору и рачунима.
+  explanation: Послодавци штеде на простору и рачунима. (Economisesc la spațiu și facturi.)
+- question: Шта се показало као важан део посла?
+  choices: [посебна соба, поруке у десет увече, кратки разговори са колегама]
+  answer: кратки разговори са колегама
+  explanation: Кратки разговори поред апарата за кафу. (Conversațiile scurte cu colegii.)
+- question: Који је закључак текста?
+  choices: [Треба умети и престати са радом., Канцеларије више нису потребне., Рад од куће треба забранити.]
+  answer: Треба умети и престати са радом.
+  explanation: Слобода значи и умети престати. (Trebuie să știi și să te oprești.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

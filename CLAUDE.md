@@ -53,7 +53,7 @@ Mieux vaut 100 phrases sûres que 1 000 douteuses.
    - contrôles propres à la langue (`pipeline/langs/sr/`) : lexique de référence, genre, accord et conjugaison, règle visée réellement présente.
 5. **Contre-traduction** langue apprise → langue source, sans montrer notre traduction au traducteur. En cas d'écart de sens, statut `a_relire`. Cette étape est **facultative** et le fournisseur est interchangeable (une instance LibreTranslate est envisagée ; Google Cloud est écarté). Sans fournisseur, le pipeline fonctionne et indique `back_translation: non_fait`. Les résultats sont mis en cache (`pipeline/cache/`), et un plafond mensuel de caractères est configurable.
 6. Relecture par le sous-agent relecteur du cours (`.claude/agents/relecteur-serbe.md`), qui démarre avec un contexte vierge. Le moindre doute donne `a_relire`.
-7. **Seuls les exercices `valide` entrent dans l'appli.** Un exercice devient `valide` quand tous les contrôles disponibles passent et que le relecteur ne signale aucun doute.
+7. **Seuls les exercices et les textes `valide` entrent dans l'appli.** Un exercice devient `valide` quand tous les contrôles disponibles passent et que le relecteur ne signale aucun doute.
 8. **Relecture humaine, occasionnelle et non bloquante** : le pipeline produit une page web de relecture par cours (phrase, traduction, règle, remarques). Un relecteur qui parle la langue la remplit directement, et ses retours sont exportés dans un fichier que le pipeline relit. Un retour négatif fait repasser l'exercice en `a_relire`. Pas de version papier.
 
 ## Secrets
@@ -112,4 +112,4 @@ Plus tard, en option : sauvegarde automatique vers le serveur de l'utilisateur.
 
 ## Où en est le cours
 
-Les six leçons d'alphabet (R01 à R06, 30 lettres, 123 mots, 281 exercices) sont publiées. Non faits : relecture par une personne qui parle serbe, contre-traduction. La suite proposée est dans `content/sr/CLAUDE.md`, à valider avant de commencer.
+97 leçons de A1 à C1. Publiés : 570 exercices (R01 à R14 : alphabet et grammaire A1) et 25 textes à lire (T01 à T25, cinq par niveau). Les fiches R46 à R97 attendent la validation de la personne qui suit le cours. Non faits : exercices de R15 à R97, relecture par une personne qui parle serbe, contre-traduction. Programme : `content/sr/CLAUDE.md` ; comparaison avec les niveaux européens : `docs/niveaux.md`.

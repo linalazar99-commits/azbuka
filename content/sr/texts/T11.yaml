@@ -1,0 +1,118 @@
+id: T11
+level: B1
+order: 11
+title: Слава
+title_translation: Slava, sărbătoarea familiei
+rules: [R78, R24]
+paragraphs:
+- - target: Многе српске породице сваке године славе свог свеца заштитника.
+    translation: Multe familii sârbe își sărbătoresc în fiecare an sfântul ocrotitor.
+  - target: Тај празник се зове слава и преноси се са оца на сина.
+    translation: Această sărbătoare se numește „slava” și se transmite din tată în fiu.
+  - target: Међу најчешћим славама су Свети Никола, у децембру, и Ђурђевдан, у мају.
+    translation: Printre cele mai răspândite sărbători de acest fel sunt Sfântul Nicolae, în decembrie, și Sfântul Gheorghe, în mai.
+- - target: Припреме почињу неколико дана раније.
+    translation: Pregătirile încep cu câteva zile înainte.
+  - target: Домаћица меси славски колач и кува жито, слатко јело од пшенице.
+    translation: Gazda frământă colacul de slavă și fierbe „žito”, un preparat dulce din grâu, asemănător colivei.
+  - target: На столу гори велика свећа.
+    translation: Pe masă arde o lumânare mare.
+  - target: Гостима се прво нуди жито, па тек онда ручак.
+    translation: Oaspeților li se oferă întâi „žito” și abia apoi prânzul.
+- - target: Прошле године сам први пут била на слави, код колегинице Весне.
+    translation: Anul trecut am fost pentru prima dată la o slavă, la colega mea Vesna.
+  - target: Чекала сам позивницу, а она се насмејала.
+    translation: Așteptam o invitație, iar ea a râs.
+  - target: „На славу се не зове”, објаснила је, „ко зна, тај дође.”
+    translation: „La slavă nu se fac invitații”, mi-a explicat, „cine știe, vine.”
+  - target: Понела сам вино и цвеће, али нисам знала да ћу јести пет сати!
+    translation: Am dus vin și flori, dar nu știam că voi mânca cinci ore!
+  - target: Сваки пут кад сам испразнила тањир, неко ми је донео још.
+    translation: De fiecare dată când am golit farfuria, cineva mi-a mai adus.
+- - target: Највише ми се допало што су за столом заједно седели рођаци и комшије, млади и стари.
+    translation: Cel mai mult mi-a plăcut că la masă stăteau împreună rude și vecini, tineri și bătrâni.
+  - target: Деда је причао о младости, а деца су крала колаче.
+    translation: Bunicul povestea despre tinerețe, iar copiii furau prăjituri.
+  - target: Разумела сам да слава није само верски празник, већ и прилика да се породица окупи.
+    translation: Am înțeles că slava nu este doar o sărbătoare religioasă, ci și un prilej ca familia să se adune.
+  - target: 'Ове године већ знам правило: не чекам позив, него једноставно дођем.'
+    translation: 'Anul acesta știu deja regula: nu aștept invitația, ci pur și simplu vin.'
+words:
+- form: свеца
+  lemma: светац
+  translation: sfânt
+- form: заштитника
+  lemma: заштитник
+  translation: ocrotitor
+- form: празник
+  lemma: празник
+  translation: sărbătoare
+- form: преноси се
+  lemma: преносити се
+  translation: a se transmite
+- form: припреме
+  lemma: припрема
+  translation: pregătire
+- form: домаћица
+  lemma: домаћица
+  translation: gazdă, gospodină
+- form: меси
+  lemma: месити
+  translation: a frământa
+- form: пшенице
+  lemma: пшеница
+  translation: grâu
+- form: свећа
+  lemma: свећа
+  translation: lumânare
+- form: нуди
+  lemma: нудити
+  translation: a oferi
+- form: позивницу
+  lemma: позивница
+  translation: invitație
+- form: објаснила
+  lemma: објаснити
+  translation: a explica
+- form: испразнила
+  lemma: испразнити
+  translation: a goli
+- form: тањир
+  lemma: тањир
+  translation: farfurie
+- form: рођаци
+  lemma: рођак
+  translation: rudă
+- form: крала
+  lemma: красти
+  translation: a fura
+- form: верски
+  lemma: верски
+  translation: religios
+- form: прилика
+  lemma: прилика
+  translation: ocazie, prilej
+- form: окупи
+  lemma: окупити се
+  translation: a se aduna
+- form: правило
+  lemma: правило
+  translation: regulă
+questions:
+- question: Шта се гостима прво нуди?
+  choices: [жито, вино, ручак]
+  answer: жито
+  explanation: Гостима се прво нуди жито, па тек онда ручак. (Întâi se oferă „žito”.)
+- question: Зашто се Весна насмејала?
+  choices: [Јер се на славу не зове., Јер су деца крала колаче., Јер је ауторка донела цвеће.]
+  answer: Јер се на славу не зове.
+  explanation: „На славу се не зове”, објаснила је. (La slavă nu se fac invitații.)
+- question: Шта је ауторка разумела на крају?
+  choices: [Слава је и прилика да се породица окупи., Слава траје пет дана., Слава је само верски празник.]
+  answer: Слава је и прилика да се породица окупи.
+  explanation: Слава није само верски празник. (Este și un prilej de a fi împreună.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

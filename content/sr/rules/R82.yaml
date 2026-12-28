@@ -1,0 +1,62 @@
+id: R82
+title: 'Prefixele verbelor: писати, преписати, потписати, уписати'
+level: B2
+order: 74
+kind: grammaire
+prerequisites: [R29, R34]
+review_status: a_relire
+glossary_terms: [aspect, perfectiv]
+explanation: |
+  Un prefix face de obicei verbul perfectiv și îi schimbă adesea sensul. Din **писати** (a scrie) se fac **написати** (a scrie până la capăt), **преписати** (a copia), **потписати** (a semna) și **уписати** (a înscrie).
+
+  Dacă recunoști prefixul, poți ghici direcția sau nuanța. Multe se potrivesc cu prefixe românești: **пре-** seamănă cu „re-, pre-”, **раз-** cu „des-, răs-”.
+
+  Pentru o acțiune repetată, verbul cu prefix primește un nou imperfectiv: **потписати** → **потписивати**, **преписати** → **преписивати**.
+forms_table:
+  caption: Prefixe și nuanțe
+  target_columns: [0, 2]
+  headers: [Prefixul, Nuanța, Exemple]
+  rows:
+  - [до-, până la capăt sau adăugare, 'дочекати, додати, доћи']
+  - [за-, începutul sau fixarea, 'запевати, заспати, закључати']
+  - [из-, 'afară, până la epuizare', 'изаћи, исплатити, испричати']
+  - [на-, pe suprafață sau destul, 'написати, наспавати се, нагомилати']
+  - ['о-, об-', de jur împrejur, 'обићи, окружити, обојити']
+  - [од-, desprindere, 'отићи, одсећи, одбити']
+  - [по-, puțin sau pe rând, 'поседети, поразговарати, поспавати']
+  - [пре-, 'peste, din nou', 'прећи, преписати, преправити']
+  - [при-, apropiere, 'прићи, пришити, приближити']
+  - [раз-, 'în bucăți, contrariul', 'разбити, развити, распаковати']
+  - [у-, înăuntru, 'ући, уписати, убацити']
+more_tables:
+- caption: Familia lui говорити
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [договорити се, a se înțelege]
+  - [одговорити, a răspunde]
+  - [наговорити, a convinge]
+  - [преговарати, a negocia (imperfectiv)]
+  - [приговорити, 'a obiecta, a reproșa']
+  - [разговарати, a sta de vorbă (imperfectiv)]
+  - [уговорити, 'a stabili, a contracta']
+exceptions:
+- 'Prefixul își schimbă uneori consoana după sunetul următor: **из-** → **исплатити**, **раз-** → **распаковати**, **од-** → **отпутовати**.'
+typical_errors:
+- wrong: Потписао сам сваки дан десет уговора.
+  right: Потписивао сам сваки дан десет уговора.
+  why: O acțiune repetată cere imperfectivul.
+- wrong: Одговори питање!
+  right: Одговори на питање!
+  why: Одговорити cere на și acuzativul.
+examples:
+- target: Наговорила ме је да упишем курс.
+  translation: M-a convins să mă înscriu la curs.
+- target: Поседите мало с нама.
+  translation: Mai stați puțin cu noi.
+- target: Преписао је цео домаћи од другара.
+  translation: A copiat toată tema de la un coleg.
+- target: Нисам се наспавала, па сам нервозна.
+  translation: Nu am dormit destul, așa că sunt nervoasă.
+- target: Распаковали смо кофере и заспали.
+  translation: Am desfăcut valizele și am adormit.

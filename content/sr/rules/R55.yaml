@@ -1,0 +1,107 @@
+id: R55
+title: 'Cuvinte: timpul liber și vremea'
+level: A1
+order: 24
+kind: vocabulaire
+prerequisites: [R13]
+review_status: a_relire
+glossary_terms: [infinitiv]
+explanation: |
+  Ce îți place să faci spui cu **волим** + **да** și prezent: **Волим да читам.** Se poate spune și cu infinitivul: **Волим читати.** În Serbia se aude mai des forma cu **да**.
+
+  Despre vreme, sârba nu are subiect: **Хладно је.** (Este frig.) **Топло је.** (Este cald.) Ploaia „cade”: **Пада киша.**
+forms_table:
+  caption: Timp liber
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [слободно време, timp liber]
+  - ['пливати, пливам', a înota]
+  - ['трчати, трчим', a alerga]
+  - ['шетати, шетам', a se plimba]
+  - ['певати, певам', a cânta (cu vocea)]
+  - ['свирати, свирам', a cânta (la un instrument)]
+  - ['плесати, плешем', a dansa]
+  - ['цртати, цртам', a desena]
+  - ['играти фудбал, играм фудбал', a juca fotbal]
+  - ['путовати, путујем', a călători]
+  - ['фотографисати, фотографишем', a fotografia]
+more_tables:
+- caption: Lucruri și locuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [лопта, minge]
+  - [гитара, chitară]
+  - [песма, 'cântec, poezie']
+  - [филм, film]
+  - [књига, carte]
+  - [игра, joc]
+  - [теретана, sală de sport]
+  - [базен, piscină]
+  - [концерт, concert]
+  - [утакмица, meci]
+  - [кошарка, baschet]
+  - [тенис, tenis]
+- caption: Vremea
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [време, 'vreme, timp']
+  - [сунце, soare]
+  - [киша, ploaie]
+  - [снег, zăpadă]
+  - [ветар, vânt]
+  - [облак, nor]
+  - [Пада киша., Plouă.]
+  - [Пада снег., Ninge.]
+  - [Сија сунце., Este soare.]
+  - [Хладно је., Este frig.]
+  - [Топло је., Este cald.]
+  - [Вруће је., Este foarte cald.]
+- caption: Anotimpurile
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [пролеће, primăvară]
+  - [лето, vară]
+  - [јесен, toamnă (f.)]
+  - [зима, iarnă]
+  - [у пролеће, primăvara]
+  - [лети, vara]
+  - [у јесен, toamna]
+  - [зими, iarna]
+- caption: Păreri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['волети, волим', 'a iubi, a-i plăcea']
+  - [занимљиво, interesant]
+  - [досадно, plictisitor]
+  - [лепо, frumos]
+  - [стварно, într-adevăr]
+  - [слажем се, sunt de acord]
+  - [ни ја, nici eu]
+  - [и ја, și eu]
+exceptions:
+- '**Играти** înseamnă „a juca”, dar și „a dansa”: **играти коло** (a dansa hora). Pentru un instrument folosești **свирати**: **Свирам гитару.**'
+- '**Време** înseamnă și „vreme”, și „timp”: **Немам времена.** (Nu am timp.)'
+- 'Vara și iarna au un singur cuvânt: **лети**, **зими**. Pentru celelalte pui **у**: **у пролеће**, **у јесен**.'
+typical_errors:
+- wrong: Играм гитару.
+  right: Свирам гитару.
+  why: La un instrument, „a cânta” este свирати.
+- wrong: Је хладно данас.
+  right: Данас је хладно.
+  why: Је nu poate sta primul.
+examples:
+- target: Шта волиш да радиш у слободно време?
+  translation: Ce îți place să faci în timpul liber?
+- target: Волим да пливам и да читам.
+  translation: Îmi place să înot și să citesc.
+- target: Данас је хладно и пада киша.
+  translation: Astăzi este frig și plouă.
+- target: Лети идемо на море.
+  translation: Vara mergem la mare.
+- target: Мој син игра кошарку.
+  translation: Fiul meu joacă baschet.

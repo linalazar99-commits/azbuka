@@ -1,0 +1,90 @@
+id: R47
+title: 'Cuvinte: familia și oamenii'
+level: A1
+order: 8
+kind: vocabulaire
+prerequisites: [R07]
+review_status: a_relire
+glossary_terms: [gen]
+explanation: |
+  Vei folosi aceste cuvinte tot timpul: **Ово је моја сестра.** (Aceasta este sora mea.)
+
+  Sârba are mai multe cuvinte decât româna pentru unchi și mătuși. **Ујак** este fratele mamei, iar **стриц** este fratele tatălui. **Тетка** este sora mamei sau a tatălui.
+
+  Pentru „căsătorit” sunt două cuvinte diferite: un bărbat este **ожењен**, o femeie este **удата**.
+forms_table:
+  caption: Părinți și copii
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [родитељи, părinți]
+  - [отац, tată]
+  - [мајка, mamă]
+  - [син, fiu]
+  - [ћерка, fiică]
+  - ['дете, деца', 'copil, copii']
+  - [брат, frate]
+  - [сестра, soră]
+  - [близанци, gemeni]
+more_tables:
+- caption: Rude
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [бака, bunică]
+  - [деда, bunic]
+  - [унук, nepot (de bunici)]
+  - [унука, nepoată (de bunici)]
+  - [ујак, 'unchi, fratele mamei']
+  - [стриц, 'unchi, fratele tatălui']
+  - [тетка, mătușă]
+  - [рођак, 'rudă, văr']
+  - [рођака, 'rudă, verișoară']
+  - [зет, 'ginere, cumnat']
+  - [снаја, 'noră, cumnată']
+- caption: Cuplu
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [муж, soț]
+  - [жена, 'soție, femeie']
+  - [дечко, 'iubit, băiat']
+  - [девојка, 'iubită, fată']
+  - [ожењен, căsătorit (el)]
+  - [удата, căsătorită (ea)]
+  - [разведен, divorțat]
+  - [породица, familie]
+- caption: Oameni din jur
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [пријатељ, prieten]
+  - [пријатељица, prietenă]
+  - [друг, 'prieten, coleg']
+  - [другарица, 'prietenă, colegă']
+  - [комшија, vecin]
+  - [комшиница, vecină]
+  - [мушкарац, bărbat]
+  - [дечак, băiat]
+  - [девојчица, fetiță]
+exceptions:
+- '**Деда**, **тата** și **комшија** se termină în -а, dar sunt masculine: **мој деда**, **мој комшија**.'
+- '**Жена** înseamnă și „femeie”, și „soție”: **моја жена** este „soția mea”.'
+typical_errors:
+- wrong: Моја деда је стар.
+  right: Мој деда је стар.
+  why: Деда este masculin.
+- wrong: Она је ожењена.
+  right: Она је удата.
+  why: Despre o femeie se spune удата, despre un bărbat ожењен.
+examples:
+- target: Ово је моја породица.
+  translation: Aceasta este familia mea.
+- target: Мој брат је ожењен.
+  translation: Fratele meu este căsătorit.
+- target: Њена ћерка је мала.
+  translation: Fiica ei este mică.
+- target: Где је твоја бака?
+  translation: Unde este bunica ta?
+- target: Мој комшија је добар човек.
+  translation: Vecinul meu este un om bun.

@@ -1,0 +1,60 @@
+id: R60
+title: 'Unde exact: испред, иза, између, под столом'
+level: A2
+order: 29
+kind: grammaire
+prerequisites: [R13, R17]
+review_status: a_relire
+glossary_terms: [prepozitie, genitiv, instrumental, acuzativ]
+explanation: |
+  Multe cuvinte care arată locul cer **genitivul**: **испред куће** (în fața casei), **иза школе** (în spatele școlii), **поред реке** (lângă râu).
+
+  Patru prepoziții dese cer **instrumentalul** când spui unde stă ceva: **под** (sub), **над** (deasupra), **пред** (înaintea), **међу** (printre): **Мачка је под столом.** Când spui unde **se duce**, cer acuzativul: **Мачка иде под сто.**
+
+  Este aceeași diferență ca la **у** și **на**: stai sau mergi.
+forms_table:
+  caption: Cu genitivul
+  target_columns: [0, 2]
+  headers: [Prepoziția, Înseamnă, Exemplu]
+  rows:
+  - [испред, în fața, испред зграде]
+  - [иза, în spatele, иза куће]
+  - [поред, lângă, поред банке]
+  - [између, între, између парка и реке]
+  - [изнад, deasupra, изнад врата]
+  - [испод, sub, испод кревета]
+  - [око, în jurul, око стола]
+  - [близу, aproape de, близу мора]
+  - [преко пута, peste drum de, преко пута поште]
+  - [усред, în mijlocul, усред града]
+  - [дуж, de-a lungul, дуж реке]
+more_tables:
+- caption: Unde stă sau unde merge
+  target_columns: [1, 2]
+  headers: [Înseamnă, 'Где? (instrumental)', 'Куда? (acuzativ)']
+  rows:
+  - [sub, под столом, под сто]
+  - [deasupra, над градом, над град]
+  - ['înaintea, în fața', пред кућом, пред кућу]
+  - [printre, међу људима, међу људе]
+exceptions:
+- '**Испод** și **под** înseamnă amândouă „sub”: **испод стола** (genitiv) sau **под столом** (instrumental).'
+- '**Из** și **са** (+ genitiv) arată de unde vii. Folosești **из** pentru locul unde ai fost **у** (**из школе**) și **са** pentru locul unde ai fost **на** (**са посла**, **с мора**).'
+typical_errors:
+- wrong: испред биоскоп
+  right: испред биоскопа
+  why: Испред cere genitivul.
+- wrong: Мачка је под сто.
+  right: Мачка је под столом.
+  why: Unde stă? Под cere instrumentalul.
+examples:
+- target: Чекам те испред биоскопа.
+  translation: Te aștept în fața cinematografului.
+- target: Апотека је преко пута поште.
+  translation: Farmacia este peste drum de poștă.
+- target: Паркирала сам иза зграде.
+  translation: Am parcat în spatele clădirii. (spune o femeie)
+- target: Седимо око стола и причамо.
+  translation: Stăm în jurul mesei și povestim.
+- target: Враћам се с посла у пет.
+  translation: Mă întorc de la serviciu la cinci.

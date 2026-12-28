@@ -1,10 +1,10 @@
 /** Implémentation IndexedDB (Dexie) de ProgressStore. Seul fichier de l'appli qui importe Dexie. */
 import Dexie, { type Table } from 'dexie';
 import { buildCards } from '../srs/srs';
-import type { AnswerRecord, FlagRecord, ImportSummary, Profile, ProgressExport, ProgressStore, StoredCard } from './types';
+import type { AnswerRecord, FlagRecord, ImportSummary, Profile, ProgressExport, ProgressStore, ReadingRecord, StoredCard } from './types';
 
 /** Version du fichier de sauvegarde produit par cette appli. */
-export const EXPORT_SCHEMA_VERSION = 2;
+export const EXPORT_SCHEMA_VERSION = 3;
 
 export const PROGRESS_DB_NAME = 'azbuka-progress';
 
@@ -13,6 +13,7 @@ class ProgressDb extends Dexie {
   answers!: Table<AnswerRecord, string>;
   flags!: Table<FlagRecord, string>;
   cards!: Table<StoredCard, [string, string, string]>;
+  readings!: Table<ReadingRecord, string>;
 
   constructor(name: string) {
     super(name);
@@ -29,6 +30,8 @@ class ProgressDb extends Dexie {
         const answers = (await tx.table('answers').toArray()) as AnswerRecord[];
         await tx.table('cards').bulkPut(cardsFor(answers));
       });
+    // Version 3 : textes à lire. Table nouvelle, rien à convertir.
+    this.version(3).stores({ readings: 'id, [profile_id+language], text_id, date' });
   }
 }
 
@@ -73,10 +76,11 @@ export class DexieProgressStore implements ProgressStore {
 
   async deleteProfile(id: string) {
     const db = this.db;
-    await db.transaction('rw', db.profiles, db.answers, db.flags, db.cards, async () => {
+    await db.transaction('rw', [db.profiles, db.answers, db.flags, db.cards, db.readings], async () => {
       await db.answers.filter((a) => a.profile_id === id).delete();
       await db.flags.filter((f) => f.profile_id === id).delete();
       await db.cards.filter((c) => c.profile_id === id).delete();
+      await db.readings.filter((r) => r.profile_id === id).delete();
       await db.profiles.delete(id);
     });
   }
@@ -140,9 +144,18 @@ export class DexieProgressStore implements ProgressStore {
     return this.db.cards.where('[profile_id+language]').equals([profileId, language]).toArray();
   }
 
+  async addReading(reading: ReadingRecord) {
+    await this.db.readings.put(reading);
+  }
+
+  async listReadings(profileId: string, language: string) {
+    const rows = await this.db.readings.where('[profile_id+language]').equals([profileId, language]).toArray();
+    return rows.sort((a, b) => a.date.localeCompare(b.date));
+  }
+
   async exportAll(meta: { app_version?: string; content_version?: string } = {}): Promise<ProgressExport> {
     const db = this.db;
-    return db.transaction('r', db.profiles, db.answers, db.cards, db.flags, async () => ({
+    return db.transaction('r', [db.profiles, db.answers, db.cards, db.flags, db.readings], async () => ({
       format: 'freelingo-progress' as const,
       schema_version: EXPORT_SCHEMA_VERSION,
       exported_at: new Date().toISOString(),
@@ -151,6 +164,7 @@ export class DexieProgressStore implements ProgressStore {
       answers: (await db.answers.toArray()).sort((a, b) => a.date.localeCompare(b.date)),
       cards: await db.cards.toArray(),
       flags: (await db.flags.toArray()).sort((a, b) => a.date.localeCompare(b.date)),
+      readings: (await db.readings.toArray()).sort((a, b) => a.date.localeCompare(b.date)),
     }));
   }
 
@@ -160,7 +174,7 @@ export class DexieProgressStore implements ProgressStore {
 
   async importAll(data: ProgressExport): Promise<ImportSummary> {
     const db = this.db;
-    return db.transaction('rw', db.profiles, db.answers, db.flags, db.cards, async () => {
+    return db.transaction('rw', [db.profiles, db.answers, db.flags, db.cards, db.readings], async () => {
       const knownProfiles = new Set(await db.profiles.toCollection().primaryKeys());
       const knownAnswers = new Set(await db.answers.where('id').anyOf(data.answers.map((a) => a.id)).primaryKeys());
       // la date de dernière sauvegarde la plus récente l'emporte (un vieux fichier ne la fait pas reculer)
@@ -173,6 +187,7 @@ export class DexieProgressStore implements ProgressStore {
       );
       await db.answers.bulkPut(data.answers);
       await db.flags.bulkPut(data.flags);
+      await db.readings.bulkPut(data.readings);
       // Cartes : recalculées depuis toutes les réponses des profils touchés (jamais copiées telles quelles).
       const touched = new Set([...data.profiles.map((p) => p.id), ...data.answers.map((a) => a.profile_id)]);
       const answers = await db.answers.filter((a) => touched.has(a.profile_id)).toArray();

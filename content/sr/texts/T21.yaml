@@ -1,0 +1,157 @@
+id: T21
+level: C1
+order: 21
+title: Два писма, један језик
+title_translation: Două alfabete, o singură limbă
+rules: [R42, R95]
+paragraphs:
+- - target: Ретко који језик свакодневно живи у два писма као српски.
+    translation: Puține limbi trăiesc zi de zi în două alfabete, așa cum trăiește sârba.
+  - target: Исти човек ће ујутру прочитати новине на латиници, у подне потписати молбу на ћирилици, а увече у поруци помешати оба писма, не приметивши да је прешао границу.
+    translation: Același om va citi dimineața ziarul cu litere latine, va semna la prânz o cerere cu chirilice, iar seara va amesteca ambele alfabete într-un mesaj, fără să observe că a trecut o graniță.
+  - target: За странца је то чудо, за лингвисте редак случај, а за нас навика коју примећујемо тек кад нас неко упита.
+    translation: Pentru un străin este o minune, pentru lingviști un caz rar, iar pentru noi un obicei pe care îl observăm abia când ne întreabă cineva.
+- - target: 'Данашњи облик ћирилице дугујемо Вуку Стефановићу Караџићу, који је почетком деветнаестог века пошао од једноставног начела: сваком гласу једно слово.'
+    translation: 'Forma de astăzi a chirilicei o datorăm lui Vuk Stefanović Karadžić, care la începutul secolului al nouăsprezecelea a pornit de la un principiu simplu: fiecărui sunet, o singură literă.'
+  - target: Избацио је слова која се више нису изговарала и увео нова, међу њима љ и њ.
+    translation: A eliminat literele care nu se mai pronunțau și a introdus altele noi, printre ele љ și њ.
+  - target: Многи његови савременици нису били одушевљени.
+    translation: Mulți dintre contemporanii lui nu au fost încântați.
+  - target: Приговарали су му да књижевни језик квари говором пастира и да слово ј, преузето из латинице, угрожава веру.
+    translation: Îi reproșau că strică limba literară cu graiul păstorilor și că litera ј, preluată din alfabetul latin, amenință credința.
+  - target: Реформа је у Србији званично прихваћена тек после његове смрти.
+    translation: Reforma a fost acceptată oficial în Serbia abia după moartea lui.
+- - target: 'Данас Устав Србије прописује службену употребу српског језика и ћириличког писма, док је латиница свуда око нас: на излозима, у рекламама, на тастатурама.'
+    translation: 'Astăzi, Constituția Serbiei prevede folosirea oficială a limbii sârbe și a alfabetului chirilic, în timp ce alfabetul latin este peste tot în jurul nostru: în vitrine, în reclame, pe tastaturi.'
+  - target: Отуда повремене расправе, у којима се писмо претвара у симбол, а симбол у доказ нечије припадности.
+    translation: De aici, dezbaterile iscate din când în când, în care alfabetul se transformă în simbol, iar simbolul într-o dovadă a apartenenței cuiva.
+  - target: Једни у повлачењу ћирилице виде губитак памћења; други сматрају да је двојност богатство и да ниједно писмо не треба бранити од другог.
+    translation: Unii văd în retragerea chirilicei o pierdere a memoriei; alții consideră că dualitatea este o bogăție și că niciun alfabet nu trebuie apărat de celălalt.
+- - target: Дигитални живот додатно је закомпликовао ствар.
+    translation: Viața digitală a complicat și mai mult lucrurile.
+  - target: Многи пишу латиницом из чисте лењости, јер им телефон тако боље погађа речи, па онда из истог разлога изостављају и квачице, а читалац сам решава загонетку.
+    translation: Mulți scriu cu litere latine din pură lene, pentru că așa telefonul le ghicește mai bine cuvintele, iar apoi, din același motiv, omit și semnele diacritice, lăsându-l pe cititor să dezlege
+      singur ghicitoarea.
+  - target: 'Ко пише ћирилицом, такву недоумицу не може ни да изазове: за ш, ч и ж постоји по једно слово, без икаквих додатака.'
+    translation: 'Cine scrie cu chirilice nici nu poate crea o asemenea confuzie: pentru ш, ч și ж există câte o literă, fără niciun adaos.'
+  - target: Зато је изједначавање латинице са модерним, а ћирилице са старинским, у најмању руку површно.
+    translation: De aceea, a pune semnul egal între alfabetul latin și modernitate, iar între chirilice și trecut, este cel puțin superficial.
+- - target: У расправама о писму лако се превиди оно најважније.
+    translation: În dezbaterile despre alfabet se trece ușor cu vederea lucrul cel mai important.
+  - target: Писмо се не чува прописом, већ читањем.
+    translation: Un alfabet nu se păstrează prin reglementări, ci prin citit.
+  - target: Слово које виђамо само на споменицима и таблама с именима улица полако постаје украс, а украс се лако скида.
+    translation: O literă pe care o vedem doar pe monumente și pe plăcuțele cu nume de străzi devine încet un ornament, iar un ornament se dă jos ușor.
+  - target: Насупрот томе, слово којим пишемо списак за куповину остаје живо, ма колико рукопис био ружан.
+    translation: În schimb, o literă cu care scriem lista de cumpărături rămâne vie, oricât de urât ar fi scrisul.
+- - target: Познајем жену која је ћирилицу научила у педесетој, због снахе из Новог Сада.
+    translation: Cunosc o femeie care a învățat chirilicele la cincizeci de ani, de dragul nurorii ei din Novi Sad.
+  - target: Кад сам је питала шта јој је било најтеже, није поменула ни ж ни ћ.
+    translation: Când am întrebat-o ce i-a fost cel mai greu, nu a pomenit nici ж, nici ћ.
+  - target: „Најтеже ми је било слово р”, рекла је, „јер се целог живота претварало да је п.”
+    translation: „Cel mai greu mi-a fost cu litera р”, a spus ea, „pentru că toată viața s-a prefăcut că este p.”
+  - target: 'Можда је у томе и сва мудрост учења: не у савладавању непознатог, него у стрпљењу да познато прочитамо изнова.'
+    translation: 'Poate că în asta stă toată înțelepciunea învățării: nu în stăpânirea necunoscutului, ci în răbdarea de a citi din nou ceea ce știm.'
+words:
+- form: писма
+  lemma: писмо
+  translation: alfabet, scrisoare
+- form: молбу
+  lemma: молба
+  translation: cerere
+- form: облик
+  lemma: облик
+  translation: formă
+- form: дугујемо
+  lemma: дуговати
+  translation: a datora
+- form: начела
+  lemma: начело
+  translation: principiu
+- form: изговарала
+  lemma: изговарати
+  translation: a pronunța
+- form: савременици
+  lemma: савременик
+  translation: contemporan
+- form: приговарали
+  lemma: приговарати
+  translation: a reproșa
+- form: квари
+  lemma: кварити
+  translation: a strica
+- form: пастира
+  lemma: пастир
+  translation: păstor
+- form: угрожава
+  lemma: угрожавати
+  translation: a amenința, a pune în pericol
+- form: прихваћена
+  lemma: прихваћен
+  translation: acceptat
+- form: употребу
+  lemma: употреба
+  translation: folosire
+- form: излозима
+  lemma: излог
+  translation: vitrină
+- form: отуда
+  lemma: отуда
+  translation: de aici, de acolo
+- form: припадности
+  lemma: припадност
+  translation: apartenență
+- form: повлачењу
+  lemma: повлачење
+  translation: retragere
+- form: богатство
+  lemma: богатство
+  translation: bogăție
+- form: превиди
+  lemma: превидети
+  translation: a trece cu vederea
+- form: украс
+  lemma: украс
+  translation: ornament
+- form: снахе
+  lemma: снаха
+  translation: noră, cumnată
+- form: мудрост
+  lemma: мудрост
+  translation: înțelepciune
+- form: савладавању
+  lemma: савладавање
+  translation: stăpânire, învingere
+- form: изнова
+  lemma: изнова
+  translation: din nou
+- form: лењости
+  lemma: лењост
+  translation: lene
+- form: изостављају
+  lemma: изостављати
+  translation: a omite
+- form: загонетку
+  lemma: загонетка
+  translation: ghicitoare
+- form: површно
+  lemma: површно
+  translation: superficial
+questions:
+- question: Које је било Вуково полазно начело?
+  choices: [Писмо треба чувати прописом., Сваком гласу једно слово., Језик не сме да се мења.]
+  answer: Сваком гласу једно слово.
+  explanation: 'Пошао је од једноставног начела: сваком гласу једно слово. (Un sunet, o literă.)'
+- question: Шта, према ауторки, заиста чува једно писмо?
+  choices: [споменици и табле, закони и прописи, свакодневна употреба]
+  answer: свакодневна употреба
+  explanation: Писмо се не чува прописом, већ читањем. (Folosirea de zi cu zi.)
+- question: Зашто је слово р било тешко за жену из текста?
+  choices: [Тешко се изговара., Изгледа као латинично слово „p”., Ретко се среће у речима.]
+  answer: Изгледа као латинично слово „p”.
+  explanation: „Целог живота се претварало да је п.” (Arată ca litera latină p.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

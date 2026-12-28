@@ -1,9 +1,9 @@
 id: R09
 title: 'Prezentul verbelor: читам, радим, пишем'
 level: A1
-order: 9
+order: 12
 prerequisites: [R08]
-review_status: a_relire
+review_status: valide
 glossary_terms: [infinitiv, persoana]
 explanation: |
   La prezent, verbele se împart în trei grupe, după vocala dinaintea terminației: **-а-**, **-и-** sau **-е-**. Terminațiile sunt aceleași peste tot, în afară de „ei”: **-м, -ш, –, -мо, -те**.

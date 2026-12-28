@@ -7,6 +7,8 @@ import shutil
 import sys
 from pathlib import Path
 
+import functools
+
 import pytest
 import yaml
 
@@ -317,3 +319,56 @@ def test_programme_de_a1_a_c1():
         seen.add(rule["id"])
         levels.append(rule["level"])
     assert levels == sorted(levels) and set(levels) == {"A1", "A2", "B1", "B2", "C1"}
+
+
+# --------------------------------------------------------------------------- grammaire A1
+
+@pytest.mark.parametrize("sentence, expected", [
+    ("Ово је мој сестра.", "accord"), ("Имам нови књигу.", "accord"), ("Кафа је добар.", "accord"),
+    ("Столови су нова.", "accord"), ("Мама је радио.", "accord"), ("Они су радио.", "accord"),
+    ("Кафа без шећер.", "cas"), ("Причамо о књигу.", "cas"), ("Живим у Београд.", "cas"), ("Идем у школи.", "cas"),
+    ("Мама је у кухињу.", "cas"), ("Имам сестра.", "cas"), ("Читам књига.", "cas"), ("Нема хлеб.", "cas"),
+    ("Ја радиш данас.", "conjugaison"), ("Они ради у школи.", "conjugaison"), ("Ти је добар.", "conjugaison"),
+    ("Сам Ана.", "ordre"), ("Се вратила касно.", "ordre"),
+])
+def test_faute_de_grammaire_a1_refusee(sentence, expected):
+    assert any(m.startswith(expected) for m in grammar_errors(sentence)), sentence
+
+
+@pytest.mark.parametrize("sentence", [
+    "Ово је моја сестра.", "Имам нову књигу.", "Столови су нови.", "Мама је радила.", "Они су радили.",
+    "Кафа без шећера.", "Причамо о књизи.", "Живим у Београду.", "Идем у школу.", "Мама је у кухињи.",
+    "Имам сестру и брата.", "Нема хлеба.", "Шта ради Ана?", "Чија је ово књига?", "Да ли је Ана код куће?",
+    "Врата су отворена.", "У суботу идем у биоскоп.", "Моја ћерка воли сладолед.", "Деца су мала.",
+    "Ана и Марко су дошли.", "Синоћ сам гледала филм.", "Ја радим, а она спава.", "Твоје очи су плаве.",
+    "Мој отац је лекар.", "Ниси била на послу.", "Вратила сам се касно.", "Да ли имате сладолед?", "Воз је дошао.",
+])
+def test_phrase_a1_juste_acceptee(sentence):
+    assert grammar_errors(sentence) == [], sentence
+
+
+@functools.lru_cache(maxsize=1)
+def _vocabulary():
+    from core import Vocabulary
+    from langs import sr
+    data = v.load_content(COURSE)
+    return Vocabulary(data["words"], {r["id"]: r["order"] for r in data["rules"]}, sr.FORM_MIN_RULE)
+
+
+def grammar_errors(sentence):
+    from core import ExerciseReport
+    from langs import sr
+    rep = ExerciseReport("E00000")
+    sr.check_agreement(sentence, _vocabulary(), rep)
+    return [issue.message for issue in rep.issues]
+
+
+def test_texte_a_lire_mots_controles():
+    lexicon = sr.load_lexicon()
+    if lexicon is None:
+        pytest.skip("lexique de référence absent : lancer pipeline/lexicon.py --fetch")
+    text = {"title": "Мачка", "paragraphs": [[{"target": "Мачка је тамо."}]], "words": [{"form": "Мачка", "lemma": "мачка"}],
+            "questions": [{"question": "Unde?", "choices": ["Acolo"], "explanation": "Тамо."}]}
+    assert sr.check_text_words(text, lexicon) == []
+    assert any("маччка" in p for p in sr.check_text_words({**text, "paragraphs": [[{"target": "Моја маччка је тамо."}]]}, lexicon))
+    assert any("cyrillique" in p for p in sr.check_text_words({**text, "paragraphs": [[{"target": "Мачка je тамо."}]]}, lexicon))

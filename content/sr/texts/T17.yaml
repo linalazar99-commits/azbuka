@@ -1,0 +1,132 @@
+id: T17
+level: B2
+order: 17
+title: Кофер испод кревета
+title_translation: Valiza de sub pat
+rules: [R89]
+paragraphs:
+- - target: Готово свака породица има некога ко је отишао.
+    translation: Aproape fiecare familie are pe cineva care a plecat.
+  - target: Мој рођак Стефан већ девет година живи у Минхену, а његов кофер, каже, и даље стоји испод кревета.
+    translation: Vărul meu Stefan locuiește de nouă ani la München, iar valiza lui, spune el, stă și acum sub pat.
+  - target: „За сваки случај”, додаје и смеје се, али се не шали сасвим.
+    translation: „Pentru orice eventualitate”, adaugă el și râde, dar nu glumește întru totul.
+- - target: О одласку младих углавном се говори у бројкама и прекорима.
+    translation: Despre plecarea tinerilor se vorbește mai ales în cifre și reproșuri.
+  - target: Једни их оптужују да су изабрали лакши пут, други тврде да нису имали избора.
+    translation: Unii îi acuză că au ales calea mai ușoară, alții susțin că nu au avut de ales.
+  - target: Истина је да људи ретко одлазе само због плате.
+    translation: Adevărul este că oamenii pleacă rareori doar din cauza salariului.
+  - target: Одлазе и због осећаја да ће се њихов труд негде другде више ценити, због дугог чекања и због обећања која се не испуњавају.
+    translation: Pleacă și din cauza sentimentului că efortul lor va fi mai prețuit în altă parte, din cauza așteptării îndelungate și a promisiunilor care nu se împlinesc.
+- - target: С друге стране, ни живот у иностранству није разгледница.
+    translation: Pe de altă parte, nici viața în străinătate nu este o carte poștală.
+  - target: Лекарка коју су овде сви ценили тамо годинама мора да доказује да зна свој посао.
+    translation: O doctoriță pe care aici o prețuiau toți trebuie să dovedească acolo, ani la rând, că își cunoaște meseria.
+  - target: Деца уче нови језик брже од родитеља, па им ускоро преводе у пошти и код зубара.
+    translation: Copiii învață limba nouă mai repede decât părinții, așa că în curând le traduc la poștă și la dentist.
+  - target: Празници се проводе пред екраном, уз слику која се заледи баш кад неко подигне чашу.
+    translation: Sărbătorile se petrec în fața ecranului, cu o imagine care îngheață tocmai când cineva ridică paharul.
+- - target: Неки се, међутим, и враћају.
+    translation: Unii însă se și întorc.
+  - target: Доносе уштеђевину и навике које су стекли негде другде, али и нова очекивања.
+    translation: Aduc economii și obiceiuri dobândite în altă parte, dar și așteptări noi.
+  - target: Кад виде да се у међувремену мало шта променило, једни поново спакују кофер, а други одлуче да сами нешто промене.
+    translation: Când văd că între timp s-au schimbat puține lucruri, unii își fac din nou valiza, iar alții hotărăsc să schimbe ei înșiși ceva.
+- - target: Можда зато не би требало да питамо како да задржимо младе, него како да направимо место у које се вреди вратити.
+    translation: Poate de aceea nu ar trebui să întrebăm cum să-i reținem pe tineri, ci cum să facem un loc în care merită să te întorci.
+  - target: 'Стефан ми је синоћ послао фотографију: кофер је на тавану.'
+    translation: 'Stefan mi-a trimis aseară o fotografie: valiza este în pod.'
+  - target: Нисам га питала шта то значи.
+    translation: Nu l-am întrebat ce înseamnă asta.
+words:
+- form: кофер
+  lemma: кофер
+  translation: valiză
+- form: рођак
+  lemma: рођак
+  translation: rudă, văr
+- form: за сваки случај
+  lemma: за сваки случај
+  translation: pentru orice eventualitate
+- form: шали
+  lemma: шалити се
+  translation: a glumi
+- form: прекорима
+  lemma: прекор
+  translation: reproș
+- form: оптужују
+  lemma: оптуживати
+  translation: a acuza
+- form: изабрали
+  lemma: изабрати
+  translation: a alege
+- form: труд
+  lemma: труд
+  translation: efort
+- form: ценити
+  lemma: ценити
+  translation: a prețui
+- form: обећања
+  lemma: обећање
+  translation: promisiune
+- form: испуњавају
+  lemma: испуњавати
+  translation: a îndeplini
+- form: иностранству
+  lemma: иностранство
+  translation: străinătate
+- form: доказује
+  lemma: доказивати
+  translation: a dovedi
+- form: преводе
+  lemma: преводити
+  translation: a traduce
+- form: заледи
+  lemma: заледити се
+  translation: a îngheța
+- form: уштеђевину
+  lemma: уштеђевина
+  translation: economii
+- form: стекли
+  lemma: стећи
+  translation: a dobândi
+- form: очекивања
+  lemma: очекивање
+  translation: așteptare
+- form: у међувремену
+  lemma: у међувремену
+  translation: între timp
+- form: спакују
+  lemma: спаковати
+  translation: a împacheta
+- form: задржимо
+  lemma: задржати
+  translation: a reține
+- form: вреди
+  lemma: вредети
+  translation: a merita, a valora
+- form: тавану
+  lemma: таван
+  translation: pod (al casei)
+questions:
+- question: Зашто је кофер био испод кревета?
+  choices: [јер је стан био мали, 'за сваки случај, ако се Стефан врати', јер је био покварен]
+  answer: за сваки случај, ако се Стефан врати
+  explanation: „За сваки случај”, додаје и смеје се. (Pentru orice eventualitate.)
+- question: Због чега људи одлазе, према тексту?
+  choices:
+  - само због плате
+  - због празника
+  - не само због плате, него и због осећаја да ће се њихов труд више ценити
+  answer: не само због плате, него и због осећаја да ће се њихов труд више ценити
+  explanation: Људи ретко одлазе само због плате. (Contează și respectul pentru munca lor.)
+- question: Шта би могла да значи последња фотографија?
+  choices: [Стефан је изгубио кофер., Стефан је продао кофер., Стефан више није стално спреман за пут.]
+  answer: Стефан више није стално спреман за пут.
+  explanation: Кофер је сада на тавану. (Valiza nu mai stă la îndemână; textul lasă răspunsul deschis.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

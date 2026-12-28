@@ -1,0 +1,101 @@
+id: R63
+title: 'Cuvinte: în călătorie'
+level: A2
+order: 31
+kind: vocabulaire
+prerequisites: [R17]
+review_status: a_relire
+glossary_terms: [instrumental]
+explanation: |
+  La casa de bilete ceri **једну карту за Нови Сад** (un bilet pentru Novi Sad). Biletul poate fi **у једном правцу** (numai dus) sau **повратна карта** (dus-întors).
+
+  „A pleca” se spune **полазити** pentru trenuri și autobuze (**Воз полази у осам.**), iar „a sosi” este **стизати** sau **долазити**.
+
+  La hotel întrebi: **Имате ли слободну собу?** (Aveți o cameră liberă?)
+forms_table:
+  caption: La gară și la aeroport
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [карта, bilet]
+  - [повратна карта, bilet dus-întors]
+  - [перон, peron]
+  - [полазак, plecare]
+  - [долазак, sosire]
+  - [кашњење, întârziere]
+  - [ред вожње, 'orar, mersul trenurilor']
+  - [шалтер, ghișeu]
+  - [пртљаг, bagaj]
+  - [кофер, valiză]
+  - [ранац, rucsac]
+  - [пасош, pașaport]
+  - [лична карта, carte de identitate]
+  - [граница, graniță]
+  - [царина, vamă]
+more_tables:
+- caption: Pe drum
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [путовање, călătorie]
+  - [пут, 'drum, dată']
+  - [возач, șofer]
+  - [путник, călător]
+  - [седиште, 'loc, scaun']
+  - [гужва, aglomerație]
+  - [аутопут, autostradă]
+  - [бензинска пумпа, benzinărie]
+  - ['полазити, полазим', a pleca]
+  - ['стизати, стижем', 'a ajunge, a sosi']
+  - ['путовати, путујем', a călători]
+  - ['возити, возим', a conduce]
+- caption: La hotel
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [рецепција, recepție]
+  - [слободна соба, cameră liberă]
+  - [једнокреветна соба, cameră cu un pat]
+  - [двокреветна соба, cameră cu două paturi]
+  - [резервација, rezervare]
+  - [доручак је укључен, micul dejun este inclus]
+  - [кључ, cheie]
+  - [ноћење, noapte de cazare]
+  - [гост, oaspete]
+- caption: De văzut
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [туриста, turist]
+  - [водич, ghid]
+  - [разгледница, 'carte poștală, vedere']
+  - [споменик, monument]
+  - [тврђава, cetate]
+  - [манастир, mănăstire]
+  - [плажа, plajă]
+  - [острво, insulă]
+  - [планинарење, drumeție pe munte]
+  - [поглед, 'vedere, priveliște']
+  - [сувенир, suvenir]
+exceptions:
+- '**Карта** este biletul; **лична карта** este cartea de identitate.'
+- '**Туриста** se termină în -а, dar este masculin: **страни туриста**.'
+- '**Пут** are două sensuri: **дуг пут** (drum lung) și **први пут** (prima dată).'
+typical_errors:
+- wrong: Једна карта за Ниш, молим.
+  right: Једну карту за Ниш, молим.
+  why: Cu молим, ce ceri stă la acuzativ.
+- wrong: Путујем са возом.
+  right: Путујем возом.
+  why: Mijlocul de transport stă la instrumental, fără са.
+examples:
+- target: Једну повратну карту за Нови Сад, молим.
+  translation: Un bilet dus-întors pentru Novi Sad, vă rog.
+- target: Са ког перона полази воз?
+  translation: De la ce peron pleacă trenul?
+- target: Воз касни двадесет минута.
+  translation: Trenul are douăzeci de minute întârziere.
+- target: Имамо резервацију на име Попеску.
+  translation: Avem o rezervare pe numele Popescu.
+- target: Да ли је доручак укључен у цену?
+  translation: Micul dejun este inclus în preț?

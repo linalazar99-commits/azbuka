@@ -1,0 +1,74 @@
+id: R48
+title: 'Întrebările: ко, шта, где, када, како, зашто'
+level: A1
+order: 15
+kind: grammaire
+prerequisites: [R09]
+review_status: a_relire
+glossary_terms: [nominativ, acuzativ]
+explanation: |
+  Cuvântul de întrebare stă la început, ca în română: **Где радиш?** (Unde lucrezi?) Dacă în propoziție este o formă scurtă, ea vine imediat după el: **Како си?**, **Где је Ана?**
+
+  Dacă răspunsul este „da” sau „nu”, începi cu **да ли**, care nu se traduce: **Да ли радиш данас?** (Lucrezi astăzi?)
+
+  **Који** (care), **чији** (al cui) și **какав** (ce fel de) se schimbă după gen, ca un adjectiv.
+
+  La „de ce?” se răspunde cu **зато што** (pentru că): **Зашто учиш српски? Зато што волим Београд.** **Јер** leagă două propoziții: **Учим српски јер волим Београд.**
+forms_table:
+  caption: Cuvinte de întrebare
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [ко, cine]
+  - [шта, ce]
+  - [где, unde]
+  - [куда, încotro]
+  - [одакле, de unde]
+  - ['када, кад', când]
+  - [како, cum]
+  - [зашто, de ce]
+  - [колико, 'cât, câți']
+  - [да ли, (începe o întrebare cu „da” sau „nu”)]
+more_tables:
+- caption: Răspunsuri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [зато што, pentru că]
+  - [јер, pentru că]
+  - [овде, aici]
+  - [тамо, acolo]
+  - [сада, acum]
+  - [можда, poate]
+  - [не знам, nu știu]
+  - [мислим да да, cred că da]
+  - [мислим да не, cred că nu]
+- caption: Care, al cui, ce fel de
+  target_columns: [1, 2, 3]
+  headers: [Înseamnă, masculin, feminin, neutru]
+  rows:
+  - [care, који, која, које]
+  - [al cui, чији, чија, чије]
+  - [ce fel de, какав, каква, какво]
+exceptions:
+- '**Где** întreabă unde stai, **куда** încotro mergi. În vorbirea de zi cu zi auzi des **где** și pentru mers: **Где идеш?**'
+- 'La acuzativ, **ко** devine **кога**: **Кога чекаш?** (Pe cine aștepți?) **Шта** nu se schimbă.'
+- '**Шта је ово?** întreabă despre un lucru, **Ко је то?** despre o persoană.'
+typical_errors:
+- wrong: Зашто учиш? Зашто волим језик.
+  right: Зашто учиш? Зато што волим језик.
+  why: La întrebare зашто, la răspuns зато што.
+- wrong: Где Ана је?
+  right: Где је Ана?
+  why: Forma scurtă је vine imediat după cuvântul de întrebare.
+examples:
+- target: Шта радиш сутра?
+  translation: Ce faci mâine?
+- target: Чија је ово књига?
+  translation: A cui este cartea aceasta?
+- target: Када почиње филм?
+  translation: Când începe filmul?
+- target: Који је данас дан?
+  translation: Ce zi este astăzi?
+- target: Зашто не спаваш?
+  translation: De ce nu dormi?

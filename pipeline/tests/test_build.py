@@ -41,7 +41,7 @@ def test_le_contenu_du_depot_se_construit(tmp_path):
     assert set(bundles) == {"sr"}
     for lang, bundle in bundles.items():
         assert errors("content-bundle", bundle) == []
-        assert bundle["schema_version"] == 3
+        assert bundle["schema_version"] == 4
         assert (tmp_path / "out" / f"{lang}.json").exists()
     assert bundles["sr"]["course"]["source_language"] == "ro"
     index = yaml.safe_load((tmp_path / "out" / "index.json").read_text(encoding="utf-8"))
@@ -111,3 +111,24 @@ def test_id_absent_du_registre_refuse(content_copy, tmp_path):
     edit_exercises(content_copy, add)
     with pytest.raises(BuildError, match="E99999 : id absent"):
         one(content_copy, tmp_path / "out")
+
+
+def test_textes_a_lire_publies_quand_ils_sont_valides(content_copy, tmp_path):
+    path = content_copy / "texts" / "T01.yaml"
+    path.write_text(path.read_text(encoding="utf-8").replace("status: valide", "status: a_relire"), encoding="utf-8")
+    bundle = one(content_copy, tmp_path / "out")
+    ids = [t["id"] for t in bundle["texts"]]
+    assert "T01" not in ids and "T02" in ids and all("review" not in t for t in bundle["texts"])
+
+
+def test_id_de_texte_absent_du_registre(content_copy, tmp_path):
+    shutil.copy(content_copy / "texts" / "T01.yaml", content_copy / "texts" / "T99.yaml")
+    path = content_copy / "texts" / "T99.yaml"
+    path.write_text(path.read_text(encoding="utf-8").replace("id: T01", "id: T99"), encoding="utf-8")
+    with pytest.raises(BuildError, match="T99"):
+        one(content_copy, tmp_path / "out")
+
+
+def test_cinq_textes_par_niveau(tmp_path):
+    levels = [t["level"] for t in one(ROOT / "content" / "sr", tmp_path / "out")["texts"]]
+    assert {n: levels.count(n) for n in set(levels)} == {n: 5 for n in ("A1", "A2", "B1", "B2", "C1")}

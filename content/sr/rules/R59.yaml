@@ -1,0 +1,64 @@
+id: R59
+title: 'Primul, al doilea și data: први мај, петог маја'
+level: A2
+order: 39
+kind: grammaire
+prerequisites: [R13, R21]
+review_status: a_relire
+glossary_terms: [genitiv, adjectiv]
+explanation: |
+  **Primul, al doilea** se schimbă ca un adjectiv: **први дан**, **прва улица**, **прво место**. De la 5 în sus, adaugi de obicei **-и** la număr: **пет** → **пети**, **десет** → **десети**.
+
+  Ziua lunii este un astfel de cuvânt. La întrebarea „În cât suntem?” răspunzi cu nominativul: **Данас је пети мај.** La „când?” folosești genitivul: **петог маја** (pe cinci mai).
+
+  În cifre, numărul ordinal are **punct**: **5. мај**. După anul scris în cifre pui tot punct: **2027. године**.
+forms_table:
+  caption: Numerele ordinale
+  target_columns: [1, 2]
+  headers: [Înseamnă, Nominativ, 'Când? (genitiv)']
+  rows:
+  - ['întâi, primul', први, првог]
+  - [al doilea, други, другог]
+  - [al treilea, трећи, трећег]
+  - [al patrulea, четврти, четвртог]
+  - [al cincilea, пети, петог]
+  - [al șaselea, шести, шестог]
+  - [al șaptelea, седми, седмог]
+  - [al optulea, осми, осмог]
+  - [al zecelea, десети, десетог]
+  - [al douăzecilea, двадесети, двадесетог]
+  - [al douăzeci și unulea, двадесет први, двадесет првог]
+more_tables:
+- caption: Luna, la genitiv
+  target_columns: [0, 1]
+  headers: [Luna, De exemplu]
+  rows:
+  - [јануар, седмог јануара]
+  - [март, осмог марта]
+  - [мај, првог маја]
+  - [јун, другог јуна]
+  - [август, петнаестог августа]
+  - [децембар, тридесет првог децембра]
+exceptions:
+- 'La numerele compuse, doar ultimul cuvânt se schimbă: **двадесет трећег јуна**.'
+- '**Други** înseamnă și „al doilea”, și „alt, altul”.'
+- '**Датум** este masculin: **Који је данас датум?**'
+- 'La lunile în **-ар** cu а mobil, а dispare: **септембар** → **септембра**. Dar **јануар** → **јануара** îl păstrează.'
+typical_errors:
+- wrong: Рођена сам пети мај.
+  right: Рођена сам петог маја.
+  why: Când? Data stă la genitiv.
+- wrong: Данас је петог мај.
+  right: Данас је пети мај.
+  why: 'Aici spui ce zi este: nominativ.'
+examples:
+- target: Рођендан ми је деветог октобра.
+  translation: Ziua mea este pe nouă octombrie.
+- target: Који је данас датум? Други април.
+  translation: În cât suntem astăzi? Doi aprilie.
+- target: Живимо на трећем спрату.
+  translation: Locuim la etajul trei.
+- target: Рођен сам двадесет првог марта.
+  translation: Sunt născut pe douăzeci și unu martie.
+- target: Ово је моја прва посета Србији.
+  translation: Aceasta este prima mea vizită în Serbia.

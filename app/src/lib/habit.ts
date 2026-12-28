@@ -49,8 +49,18 @@ function daysBefore(now: Date, n: number): Date {
 
 const INITIALS = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];
 
-export function buildHabit(answers: readonly AnswerRecord[], goal: number, now: Date): Habit {
+/** Travail fait hors des séances (questions et mots d'un texte), compté comme autant d'exercices. */
+export interface OtherWork {
+  date: string;
+  count: number;
+}
+
+export function buildHabit(answers: readonly AnswerRecord[], goal: number, now: Date, other: readonly OtherWork[] = []): Habit {
   const counts = new Map<string, number>();
+  for (const o of other) {
+    const day = localDay(new Date(o.date));
+    counts.set(day, (counts.get(day) ?? 0) + o.count);
+  }
   for (const a of answers) {
     const day = localDay(new Date(a.date));
     counts.set(day, (counts.get(day) ?? 0) + 1);

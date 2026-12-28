@@ -1,0 +1,89 @@
+id: T01
+level: A1
+order: 1
+title: Моја породица
+title_translation: Familia mea
+rules: [R07, R10, R47]
+paragraphs:
+- - target: Здраво! Ја сам Ивана и живим у Новом Саду.
+    translation: Bună! Eu sunt Ivana și locuiesc la Novi Sad.
+  - target: Имам мужа, ћерку и сина.
+    translation: Am un soț, o fiică și un fiu.
+  - target: Мој муж се зове Дејан.
+    translation: Soțul meu se numește Dejan.
+  - target: Он је возач аутобуса и ради од понедељка до петка.
+    translation: El este șofer de autobuz și lucrează de luni până vineri.
+- - target: Наша ћерка Сара има дванаест година.
+    translation: Fiica noastră, Sara, are doisprezece ani.
+  - target: Она воли музику и учи енглески.
+    translation: Ei îi place muzica și învață engleza.
+  - target: Наш син Лука има пет година.
+    translation: Fiul nostru, Luka, are cinci ani.
+  - target: Он воли псе, али ми немамо пса.
+    translation: Lui îi plac câinii, dar noi nu avem câine.
+- - target: Моја мама живи близу нас.
+    translation: Mama mea locuiește aproape de noi.
+  - target: Она је пензионерка и има велику башту.
+    translation: Ea este pensionară și are o grădină mare.
+  - target: Недељом сви ручамо код ње.
+    translation: Duminica luăm toți prânzul la ea.
+  - target: Тада је кућа пуна и весела.
+    translation: Atunci casa este plină și veselă.
+words:
+- form: мужа
+  lemma: муж
+  translation: soț
+- form: ћерка
+  lemma: ћерка
+  translation: fiică
+- form: син
+  lemma: син
+  translation: fiu
+- form: возач
+  lemma: возач
+  translation: șofer
+- form: година
+  lemma: година
+  translation: an
+- form: псе
+  lemma: пас
+  translation: câine
+- form: близу
+  lemma: близу
+  translation: aproape
+- form: пензионерка
+  lemma: пензионерка
+  translation: pensionară
+- form: башту
+  lemma: башта
+  translation: grădină
+- form: сви
+  lemma: сав
+  translation: tot, (la plural) toți
+- form: ручамо
+  lemma: ручати
+  translation: a lua prânzul
+- form: пуна
+  lemma: пун
+  translation: plin
+- form: весела
+  lemma: весео
+  translation: vesel
+questions:
+- question: Ce meserie are Dejan?
+  choices: [Este medic., Este pensionar., Este șofer de autobuz.]
+  answer: Este șofer de autobuz.
+  explanation: Он је возач аутобуса.
+- question: Ce îi place lui Luka?
+  choices: [Engleza, Muzica, Câinii]
+  answer: Câinii
+  explanation: Он воли псе, али ми немамо пса.
+- question: Unde ia familia prânzul duminica?
+  choices: [La mama Ivanei, La școală, La restaurant]
+  answer: La mama Ivanei
+  explanation: Недељом сви ручамо код ње.
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

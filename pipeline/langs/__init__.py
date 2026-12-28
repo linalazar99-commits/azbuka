@@ -19,12 +19,15 @@ Ce qu'un module de langue peut fournir (tout est facultatif, generic.py donne le
                              pas encore vues dans une fiche, mélange de lettres latines et cyrilliques) ;
 - check_sheets(content, lexicon) -> list[str]
                              mots des fiches et du glossaire absents du lexique de référence ;
+- check_text_words(text, lexicon) -> list[str]
+                             mots d'un texte à lire absents du lexique de référence ;
 - check_exercise(ex, vocab, rep, order)
                              contrôles sur l'exercice entier (choix, réponses…) ; ajoute des remarques à rep ;
 - load_lexicon() -> objet | None
                              lexique de référence (méthode check(forme) -> .exists, .lemma) ;
 - fetch_lexicon()            télécharge le lexique (python3 pipeline/lexicon.py --fetch) ;
 - LEMMA_CHECKED              catégories dont le mot de base est vérifié dans le lexique ;
+- SILENT_TABLE_OK            la table de lemmes a de grands trous : son silence n'est pas une alerte ;
 - derived_variants(phrase) -> list[str]
                              réponses toujours justes dérivées d'une phrase (pronom sujet omis…) ;
 - HAS_RULE_DETECTORS         True si chaque règle doit avoir un détecteur (sinon : « doute »).

@@ -1,0 +1,139 @@
+id: T20
+level: B2
+order: 20
+title: Двадесет истих почетака
+title_translation: Douăzeci de începuturi identice
+rules: [R35, R85]
+paragraphs:
+- - target: Професорка Марија Костић је прошлог пролећа добила двадесет осам састава на тему „Мој град”.
+    translation: Profesoara Marija Kostić a primit primăvara trecută douăzeci și opt de compuneri pe tema „Orașul meu”.
+  - target: Двадесет их је почињало истом реченицом.
+    translation: Douăzeci dintre ele începeau cu aceeași propoziție.
+  - target: „Тада сам схватила”, каже, „да нисам оцењивала ученике, него програм.”
+    translation: „Atunci am înțeles”, spune ea, „că nu evaluam elevii, ci un program.”
+- - target: Откако постоје програми који пишу уместо нас, школе траже одговор на питање шта је уопште домаћи задатак.
+    translation: De când există programe care scriu în locul nostru, școlile caută un răspuns la întrebarea ce este, de fapt, o temă pentru acasă.
+  - target: Неке су такве алате забраниле, друге их уводе у наставу, а треће се праве да проблем не постоји.
+    translation: Unele au interzis asemenea instrumente, altele le introduc în predare, iar altele se prefac că problema nu există.
+- - target: Присталице нове технологије подсећају да је некада постојао сличан отпор према калкулатору.
+    translation: Adepții noii tehnologii amintesc că odinioară a existat o împotrivire asemănătoare față de calculatorul de buzunar.
+  - target: По њиховом мишљењу, програм може стрпљиво да објасни градиво ученику који се стиди да пита.
+    translation: După părerea lor, programul îi poate explica cu răbdare materia unui elev căruia îi este rușine să întrebe.
+  - target: За децу чији родитељи не могу да плате приватне часове то није мала ствар.
+    translation: Pentru copiii ai căror părinți nu pot plăti ore particulare, acesta nu este un lucru mic.
+- - target: Скептици одговарају да поређење није сасвим оправдано.
+    translation: Scepticii răspund că această comparație nu este întru totul justificată.
+  - target: 'Калкулатор нам је олакшао множење, али писање није само резултат: док тражимо реч, ми заправо мислимо.'
+    translation: 'Calculatorul de buzunar ne-a ușurat înmulțirea, dar scrisul nu este doar un rezultat: cât timp căutăm un cuvânt, de fapt gândim.'
+  - target: Ко прескочи тај напор, добиће уредан текст, али неће добити мисао.
+    translation: Cine sare peste acest efort va obține un text îngrijit, dar nu va obține un gând.
+  - target: Осим тога, програми умеју убедљиво да измисле чињенице, а ученик који не зна градиво то неће приметити.
+    translation: În plus, programele știu să inventeze fapte în mod convingător, iar elevul care nu cunoaște materia nu va observa acest lucru.
+- - target: Професорка Костић није ништа забранила.
+    translation: Profesoara Kostić nu a interzis nimic.
+  - target: Уместо тога, ученици сада на часу усмено бране своје саставе, као адвокати пред судом.
+    translation: În schimb, elevii își apără acum compunerile oral, în clasă, ca avocații în fața tribunalului.
+  - target: Један дечак је признао да му је програм написао цео рад, али да је три вечери провео исправљајући га.
+    translation: Un băiat a recunoscut că programul i-a scris toată lucrarea, dar că a petrecut trei seri corectând-o.
+  - target: „Дала сам му највишу оцену”, каже она. „Не за састав, него за те три вечери.”
+    translation: „I-am dat cea mai mare notă”, spune ea. „Nu pentru compunere, ci pentru acele trei seri.”
+words:
+- form: састава
+  lemma: састав
+  translation: compunere
+- form: реченицом
+  lemma: реченица
+  translation: propoziție
+- form: схватила
+  lemma: схватити
+  translation: a înțelege
+- form: оцењивала
+  lemma: оцењивати
+  translation: a evalua, a da note
+- form: откако
+  lemma: откако
+  translation: de când
+- form: алате
+  lemma: алат
+  translation: unealtă, instrument
+- form: забраниле
+  lemma: забранити
+  translation: a interzice
+- form: наставу
+  lemma: настава
+  translation: predare, învățământ
+- form: праве
+  lemma: правити се
+  translation: a se preface
+- form: присталице
+  lemma: присталица
+  translation: adept
+- form: отпор
+  lemma: отпор
+  translation: împotrivire, rezistență
+- form: градиво
+  lemma: градиво
+  translation: materie (școlară)
+- form: стиди
+  lemma: стидети се
+  translation: a se rușina
+- form: поређење
+  lemma: поређење
+  translation: comparație
+- form: оправдано
+  lemma: оправдан
+  translation: justificat
+- form: олакшао
+  lemma: олакшати
+  translation: a ușura
+- form: множење
+  lemma: множење
+  translation: înmulțire
+- form: прескочи
+  lemma: прескочити
+  translation: a sări peste
+- form: напор
+  lemma: напор
+  translation: efort
+- form: мисао
+  lemma: мисао
+  translation: gând
+- form: убедљиво
+  lemma: убедљиво
+  translation: convingător
+- form: измисле
+  lemma: измислити
+  translation: a inventa
+- form: чињенице
+  lemma: чињеница
+  translation: fapt
+- form: усмено
+  lemma: усмено
+  translation: oral
+- form: бране
+  lemma: бранити
+  translation: a apăra
+- form: признао
+  lemma: признати
+  translation: a recunoaște
+- form: исправљајући
+  lemma: исправљати
+  translation: a corecta
+questions:
+- question: Шта је професорка приметила?
+  choices: [Саставе су писали родитељи., Нико није написао састав., Двадесет састава почињало је исто.]
+  answer: Двадесет састава почињало је исто.
+  explanation: Двадесет их је почињало истом реченицом. (Douăzeci începeau la fel.)
+- question: Који је главни аргумент скептика?
+  choices: ['Док пишемо, ми заправо мислимо.', Рачунари брзо застаревају., Програми су прескупи.]
+  answer: Док пишемо, ми заправо мислимо.
+  explanation: Док тражимо реч, ми заправо мислимо. (Scrisul este gândire.)
+- question: Зашто је дечак добио највишу оцену?
+  choices: [Најлепше је говорио., Три вечери је исправљао текст., Сам је написао цео рад.]
+  answer: Три вечери је исправљао текст.
+  explanation: „Не за састав, него за те три вечери.” (Pentru efortul de a corecta.)
+status: valide
+review:
+  lexicon: ok
+  reviewer: ok
+  human: non_fait

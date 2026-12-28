@@ -1,0 +1,96 @@
+id: R61
+title: 'Cuvinte: la cumpărături'
+level: A2
+order: 30
+kind: vocabulaire
+prerequisites: [R16]
+review_status: a_relire
+glossary_terms: [dativ]
+explanation: |
+  La magazin auzi aproape mereu **Изволите?** (Poftiți, cu ce vă ajut?). Poți răspunde **Само гледам** (Doar mă uit) sau **Тражим…** (Caut…).
+
+  „Îmi stă bine” se spune cu dativul: **Добро ми стоји.** La fel **Свиђа ми се** (Îmi place).
+
+  La mărime întrebi **Имате ли већи број?** (Aveți un număr mai mare?)
+forms_table:
+  caption: Magazine
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [продавница, magazin]
+  - [самопослуга, supermarket]
+  - [тржни центар, centru comercial]
+  - [пекара, brutărie]
+  - [месара, măcelărie]
+  - [књижара, librărie]
+  - [пијаца, piață]
+  - [каса, casă (de marcat)]
+  - [излог, vitrină]
+  - [радно време, program de lucru]
+more_tables:
+- caption: A cumpăra
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['куповати, купујем', a cumpăra (de obicei)]
+  - ['купити, купим', a cumpăra (o dată)]
+  - ['плаћати, плаћам', a plăti (de obicei)]
+  - ['платити, платим', a plăti (o dată)]
+  - ['трошити, трошим', a cheltui]
+  - ['тражити, тражим', 'a căuta, a cere']
+  - ['пробати, пробам', a proba]
+  - ['заменити, заменим', a schimba]
+  - ['вратити, вратим', a înapoia]
+- caption: Bani și preț
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [цена, preț]
+  - [новац, bani]
+  - [динар, dinar]
+  - [кусур, rest]
+  - [рачун, 'bon, notă de plată']
+  - [готовина, numerar]
+  - [картица, card]
+  - [попуст, reducere]
+  - [распродаја, 'solduri, lichidare']
+  - ['јефтин, јефтина', 'ieftin, ieftină']
+  - ['скуп, скупа', 'scump, scumpă']
+- caption: Mărime și fel
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [величина, mărime]
+  - [број, număr]
+  - [већи, mai mare]
+  - [мањи, mai mic]
+  - ['широк, широка', 'larg, largă']
+  - ['узак, уска', 'îngust, îngustă (strâmt, strâmtă)']
+  - [кожа, piele]
+  - [памук, bumbac]
+  - [вуна, lână]
+  - [кабина, cabină de probă]
+  - [кеса, 'pungă, sacoșă']
+  - [комад, bucată]
+  - [кило, kilogram]
+exceptions:
+- '**Новац** este la singular în sârbă: **Новац је на столу.** În vorbirea familiară se spune **паре**.'
+- '**Број** înseamnă și „număr”, și „mărime” la pantofi și la haine.'
+typical_errors:
+- wrong: Колико коштају овај капут?
+  right: Колико кошта овај капут?
+  why: 'Un singur palton: verbul la singular.'
+- wrong: Мени се свиђа ове ципеле.
+  right: Свиђају ми се ове ципеле.
+  why: 'Pantofii sunt la plural, deci și verbul: свиђају се.'
+examples:
+- target: Колико кошта ова јакна?
+  translation: Cât costă geaca aceasta?
+- target: Имате ли мањи број?
+  translation: Aveți un număr mai mic?
+- target: Да ли могу да платим картицом?
+  translation: Pot să plătesc cu cardul?
+- target: Ова хаљина ти добро стоји.
+  translation: Rochia aceasta îți stă bine.
+- target: Скупо је, нема попуста.
+  translation: Este scump, nu este nicio reducere.

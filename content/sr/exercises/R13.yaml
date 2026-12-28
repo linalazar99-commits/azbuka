@@ -1,0 +1,621 @@
+# Exercices de la règle R13.
+- id: E00492
+  rule_id: R13
+  word_ids: [W0202, W0080, W0309, W0109]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Пијем кафу без шећера.
+  translation: Beau cafea fără zahăr.
+  prompt: Пијем кафу без ___.
+  choices: [шећера, шећеру, шећер]
+  accepted_answers: [шећера]
+  explanation: 'Без cere genitivul: без шећера.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00493
+  rule_id: R13
+  word_ids: [W0005, W0152, W0311, W0174]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ја сам из Румуније.
+  translation: Eu sunt din România.
+  prompt: Ја сам из ___.
+  choices: [Румуније, Румунији, Румунија]
+  accepted_answers: [Румуније]
+  explanation: 'Из cere genitivul: из Румуније.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00494
+  rule_id: R13
+  word_ids: [W0289, W0008, W0316, W0101]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Апотека је поред школе.
+  translation: Farmacia este lângă școală.
+  prompt: Апотека је поред ___.
+  choices: [школа, школу, школе]
+  accepted_answers: [школе]
+  explanation: 'Поред cere genitivul: поред школе.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00495
+  rule_id: R13
+  word_ids: [W0233, W0051]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Нема хлеба.
+  translation: Nu este pâine.
+  prompt: Нема ___.
+  choices: [хлебу, хлеба, хлеб]
+  accepted_answers: [хлеба]
+  explanation: 'După нема vine genitivul: хлеба.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00496
+  rule_id: R13
+  word_ids: [W0124, W0008, W0029, W0009, W0055]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Ово је ауто мог брата.
+  translation: Aceasta este mașina fratelui meu.
+  prompt: Ово је ауто мог ___.
+  choices: [брату, брат, брата]
+  accepted_answers: [брата]
+  explanation: 'A cui este? Genitiv: мог брата.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00497
+  rule_id: R13
+  word_ids: [W0201, W0313, W0162]
+  type: choix_multiple
+  instruction: Alege prepoziția potrivită.
+  target: Идем код лекара.
+  translation: Merg la medic.
+  prompt: Идем ___ лекара.
+  choices: [у, на, код]
+  accepted_answers: [код]
+  explanation: La o persoană mergi cu код și genitivul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00498
+  rule_id: R13
+  word_ids: [W0314, W0133, W0201, W0107, W0283]
+  type: phrase_a_trou
+  instruction: Pune посао la forma potrivită.
+  target: После посла идем кући.
+  translation: După serviciu merg acasă.
+  prompt: После ___ идем кући.
+  accepted_answers: [посла]
+  explanation: 'После cere genitivul: посла.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00499
+  rule_id: R13
+  word_ids: [W0235, W0317, W0291]
+  type: phrase_a_trou
+  instruction: Pune биоскоп la forma potrivită.
+  target: Чекамо испред биоскопа.
+  translation: Așteptăm în fața cinematografului.
+  prompt: Чекамо испред ___.
+  accepted_answers: [биоскопа]
+  explanation: 'Испред cere genitivul: биоскопа.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00500
+  rule_id: R13
+  word_ids: [W0039, W0201, W0280, W0290, W0318, W0320]
+  type: phrase_a_trou
+  instruction: Pune киша la forma potrivită.
+  target: Не идемо у парк због кише.
+  translation: Nu mergem în parc din cauza ploii.
+  prompt: Не идемо у парк због ___.
+  accepted_answers: [кише]
+  explanation: 'Због cere genitivul: кише.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00501
+  rule_id: R13
+  word_ids: [W0063, W0310, W0191, W0312, W0193]
+  type: phrase_a_trou
+  instruction: Pune петак la forma potrivită.
+  target: Радим од понедељка до петка.
+  translation: Lucrez de luni până vineri.
+  prompt: Радим од понедељка до ___.
+  accepted_answers: [петка]
+  explanation: 'До cere genitivul, iar а din петак dispare: петка.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00502
+  rule_id: R13
+  word_ids: [W0232, W0060, W0319, W0321]
+  type: phrase_a_trou
+  instruction: Pune време la forma potrivită.
+  target: Имам мало времена.
+  translation: Am puțin timp.
+  prompt: Имам мало ___.
+  accepted_answers: [времена]
+  explanation: 'După мало vine genitivul: времена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00503
+  rule_id: R13
+  word_ids: [W0007, W0008, W0107, W0009, W0140]
+  type: phrase_a_trou
+  instruction: Pune бака la forma potrivită.
+  target: То је кућа моје баке.
+  translation: Aceea este casa bunicii mele.
+  prompt: То је кућа моје ___.
+  accepted_answers: [баке]
+  explanation: 'A cui este casa? Genitiv: моје баке.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00504
+  rule_id: R13
+  word_ids: [W0315, W0245, W0100]
+  type: phrase_a_trou
+  instruction: Pune вечера la forma potrivită.
+  target: Пре вечере читам.
+  translation: Înainte de cină citesc.
+  prompt: Пре ___ читам.
+  accepted_answers: [вечере]
+  explanation: 'Пре cere genitivul: вечере.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00505
+  rule_id: R13
+  word_ids: [W0295, W0008, W0316, W0297]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Hotelul este lângă râu”.
+  target: Хотел је поред реке.
+  translation: Hotelul este lângă râu.
+  tokens: [Хотел, је, поред, реке]
+  accepted_answers: [Хотел је поред реке., Поред реке је хотел.]
+  explanation: 'Поред cere genitivul: реке.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00506
+  rule_id: R13
+  word_ids: [W0165, W0008, W0311, W0068]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Ana este din Belgrad”.
+  target: Ана је из Београда.
+  translation: Ana este din Belgrad.
+  tokens: [Ана, је, из, Београда]
+  accepted_answers: [Ана је из Београда., Из Београда је Ана.]
+  explanation: 'Из cere genitivul: Београда.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00507
+  rule_id: R13
+  word_ids: [W0031, W0201, W0313, W0140]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Mâine mergem la bunica”.
+  target: Сутра идемо код баке.
+  translation: Mâine mergem la bunica.
+  tokens: [Сутра, идемо, код, баке]
+  accepted_answers: [Сутра идемо код баке., Идемо сутра код баке., Код баке идемо сутра., Сутра код баке идемо., Идемо код баке сутра.]
+  explanation: La o persoană mergi cu код și genitivul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00508
+  rule_id: R13
+  word_ids: [W0293, W0201, W0312, W0092]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Autobuzul merge până la spital”.
+  target: Аутобус иде до болнице.
+  translation: Autobuzul merge până la spital.
+  tokens: [Аутобус, иде, до, болнице]
+  accepted_answers: [Аутобус иде до болнице., До болнице иде аутобус.]
+  explanation: 'До cere genitivul: болнице.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00509
+  rule_id: R13
+  word_ids: [W0233, W0321]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Немам времена.
+  translation: Nu am timp.
+  accepted_answers: [Немам времена., Ја немам времена.]
+  explanation: 'După немам, време trece la genitiv: времена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00510
+  rule_id: R13
+  word_ids: [W0093, W0309, W0109, W0047]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Чај без шећера, молим.
+  translation: Un ceai fără zahăr, vă rog.
+  accepted_answers: ['Чај без шећера, молим.', Молим чај без шећера., 'Један чај без шећера, молим.', Молим један чај без шећера., 'Чај без шећера, молим вас.', 'Молим вас, чај без шећера.', 'Један чај
+      без шећера, молим вас.', 'Молим вас, један чај без шећера.']
+  explanation: 'Без cere genitivul: шећера.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00511
+  rule_id: R13
+  word_ids: [W0005, W0152, W0311, W0064]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Ја сам из Србије.
+  translation: Eu sunt din Serbia.
+  accepted_answers: [Ја сам из Србије., Из Србије сам.]
+  explanation: 'Из cere genitivul: Србије.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00512
+  rule_id: R13
+  word_ids: [W0117, W0009, W0028, W0008, W0034]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Књига моје сестре је нова.
+  translation: Cartea surorii mele este nouă.
+  accepted_answers: [Књига моје сестре је нова., Нова је књига моје сестре.]
+  explanation: 'A cui este cartea? Genitiv: моје сестре.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00513
+  rule_id: R13
+  word_ids: [W0233, W0052]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Нема млека.
+  translation: Nu este lapte.
+  accepted_answers: [Нема млека., Млека нема.]
+  explanation: 'După нема vine genitivul: млека.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00514
+  rule_id: R13
+  word_ids: [W0317, W0107, W0008, W0060, W0290]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Испред куће је мали парк.
+  translation: În fața casei este un parc mic.
+  accepted_answers: [În fața casei este un parc mic., În fața casei e un parc mic., Un parc mic este în fața casei., Un parc mic e în fața casei., În fața casei este un mic parc., În fața casei e un mic
+      parc.]
+  explanation: 'Испред cere genitivul: куће.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00515
+  rule_id: R13
+  word_ids: [W0314, W0083, W0201, W0280, W0032]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: После филма идемо у ресторан.
+  translation: După film mergem la restaurant.
+  accepted_answers: [După film mergem la restaurant., După film mergem la un restaurant.]
+  explanation: 'После cere genitivul: филма.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00516
+  rule_id: R13
+  word_ids: [W0202, W0023, W0310, W0240]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Пијем сок од јабуке.
+  translation: Beau suc de mere.
+  accepted_answers: [Beau suc de mere., Beau un suc de mere., Beau suc de măr., Eu beau suc de mere.]
+  explanation: Од arată din ce este făcut.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00517
+  rule_id: R13
+  word_ids: [W0039, W0062, W0318, W0080]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Не спавам због кафе.
+  translation: Nu dorm din cauza cafelei.
+  accepted_answers: [Nu dorm din cauza cafelei., Eu nu dorm din cauza cafelei.]
+  explanation: 'Због cere genitivul: кафе.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00518
+  rule_id: R13
+  word_ids: [W0124, W0008, W0130, W0009, W0137]
+  type: transformation
+  instruction: Arată a cui este camera.
+  target: Ово је соба мог сина.
+  translation: Aceasta este camera fiului meu.
+  prompt: Ово је соба. (мој син)
+  accepted_answers: [Ово је соба мог сина., Ово је соба мојег сина.]
+  explanation: 'A cui? Genitiv: мог сина.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00519
+  rule_id: R13
+  word_ids: [W0005, W0152, W0317, W0290]
+  type: transformation
+  instruction: Începe cu Ја сам испред.
+  target: Ја сам испред парка.
+  translation: Eu sunt în fața parcului.
+  prompt: Идем у парк. (Ја сам испред…)
+  accepted_answers: [Ја сам испред парка.]
+  explanation: 'Испред cere genitivul: парка.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00520
+  rule_id: R13
+  word_ids: [W0233, W0048]
+  type: transformation
+  instruction: Începe cu Нема.
+  target: Нема воде.
+  translation: Nu este apă.
+  prompt: Имамо воду. (Нема…)
+  accepted_answers: [Нема воде.]
+  explanation: 'După нема vine genitivul: воде.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00521
+  rule_id: R13
+  word_ids: [W0038, W0008, W0313, W0162]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Она је код лекара.
+  translation: Ea este la medic.
+  choices: [Она је код лекара., Он је код лекара., Она је код куће.]
+  accepted_answers: [Она је код лекара.]
+  explanation: Код se folosește cu o persoană.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00522
+  rule_id: R13
+  word_ids: [W0235, W0317, W0101]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Чекам испред школе.
+  translation: Aștept în fața școlii.
+  choices: [Чекам испред школе., Чекам испред куће., Чекам поред школе.]
+  accepted_answers: [Чекам испред школе.]
+  explanation: Испред este „în fața”, поред „lângă”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00523
+  rule_id: R13
+  word_ids: [W0314, W0244, W0202, W0080]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: После ручка пијем кафу.
+  translation: După prânz beau cafea.
+  choices: [После вечере пијем чај., Пре ручка пијем кафу., После ручка пијем кафу.]
+  accepted_answers: [После ручка пијем кафу.]
+  explanation: После este „după”, пре „înainte de”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00524
+  rule_id: R13
+  word_ids: [W0201, W0310, W0107, W0312, W0101]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Идемо од куће до школе.
+  translation: Mergem de acasă până la școală.
+  choices: [Идемо од школе до куће., Идемо из куће у школу., Идемо од куће до школе.]
+  accepted_answers: [Идемо од куће до школе.]
+  explanation: Од arată începutul drumului, до sfârșitul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00525
+  rule_id: R13
+  word_ids: [W0318, W0320, W0201, W0107, W0283]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Због кише идемо кући.
+  translation: Din cauza ploii mergem acasă.
+  choices: [Због посла идемо кући., После кише идемо кући., Због кише идемо кући.]
+  accepted_answers: [Због кише идемо кући.]
+  explanation: Због înseamnă „din cauza”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00526
+  rule_id: R13
+  word_ids: [W0202, W0080, W0309, W0052]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Пијем кафу без млека.
+  translation: Beau cafea fără lapte.
+  accepted_answers: [Пијем кафу без млека.]
+  explanation: 'Без cere genitivul: млека.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00527
+  rule_id: R13
+  word_ids: [W0232, W0060, W0319, W0321]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Имамо мало времена.
+  translation: Avem puțin timp.
+  accepted_answers: [Имамо мало времена.]
+  explanation: 'După мало vine genitivul: времена.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00528
+  rule_id: R13
+  word_ids: [W0292, W0008, W0316, W0290]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Станица је поред парка.
+  translation: Stația este lângă parc.
+  accepted_answers: [Станица је поред парка.]
+  explanation: 'Поред cere genitivul: парка.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00529
+  rule_id: R13
+  word_ids: [W0037, W0008, W0311, W0174]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Он је из Румуније.
+  translation: El este din România.
+  choices: [Он је из Србије., Она је у Румунији., Он је из Румуније.]
+  accepted_answers: [Он је из Румуније.]
+  explanation: Из înseamnă „din”, у înseamnă „în”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00530
+  rule_id: R13
+  word_ids: [W0100, W0315, W0245]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Читам пре вечере.
+  translation: Citesc înainte de cină.
+  choices: [Читам пре ручка., Читам после вечере., Читам пре вечере.]
+  accepted_answers: [Читам пре вечере.]
+  explanation: Пре este „înainte de”, после „după”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait

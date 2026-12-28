@@ -2,6 +2,7 @@ id: R05
 title: "Alfabetul 5: Ц Ч Ш, adică ț, ci și ș"
 level: A1
 order: 5
+kind: alphabet
 prerequisites: [R04]
 review_status: valide
 letters: [Ц, Ч, Ш]

@@ -1,0 +1,98 @@
+id: R83
+title: 'Cuvinte: societate și politică'
+level: B2
+order: 69
+kind: vocabulaire
+prerequisites: [R32]
+review_status: a_relire
+glossary_terms: [participiu_pasiv]
+explanation: |
+  În știri, pasivul apare mereu: **Закон је усвојен.** (Legea a fost adoptată.) **Очекује се да влада поднесе оставку.** (Se așteaptă ca guvernul să demisioneze.)
+
+  **Грађанин** înseamnă cetățean, iar **грађани** este felul obișnuit de a spune „populația, oamenii”.
+
+  Uită-te la perechile verb + substantiv: **донети закон** (a adopta o lege), **расписати изборе** (a convoca alegeri).
+forms_table:
+  caption: Statul
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [држава, stat]
+  - [влада, guvern]
+  - ['министар, министарка', 'ministru, ministră']
+  - ['председник, председница', 'președinte, președintă']
+  - [скупштина, 'parlament, adunare']
+  - ['посланик, посланица', 'deputat, deputată']
+  - [странка, partid]
+  - [опозиција, opoziție]
+  - [власт, 'putere, autoritate (f.)']
+  - [закон, lege]
+  - [устав, constituție]
+  - ['градоначелник, градоначелница', 'primar, primăriță']
+more_tables:
+- caption: Alegeri
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [избори, alegeri (pl.)]
+  - ['гласати, гласам', a vota]
+  - [глас, 'vot, voce']
+  - [бирач, alegător]
+  - [кампања, campanie]
+  - [већина, majoritate]
+  - [мањина, minoritate]
+  - ['кандидат, кандидаткиња', 'candidat, candidată']
+  - ['обећати, обећам', a promite]
+  - ['победити, победим', 'a câștiga, a învinge']
+  - ['изгубити, изгубим', a pierde]
+- caption: Societatea
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - [друштво, societate]
+  - ['грађанин, грађанка', 'cetățean, cetățeană']
+  - [право, drept]
+  - [слобода, libertate]
+  - [једнакост, egalitate (f.)]
+  - [сиромаштво, sărăcie]
+  - [незапосленост, șomaj (f.)]
+  - [избеглица, refugiat]
+  - [насиље, violență]
+  - [дискриминација, discriminare]
+  - [удружење, asociație]
+  - [добровољац, voluntar]
+- caption: Acțiuni
+  target_columns: [0]
+  headers: [În sârbă, Înseamnă]
+  rows:
+  - ['донети закон, донесем закон', a adopta o lege]
+  - ['поднети оставку, поднесем оставку', a demisiona]
+  - ['штрајковати, штрајкујем', a face grevă]
+  - [протест, protest]
+  - ['захтевати, захтевам', 'a cere, a pretinde']
+  - ['подржати, подржим', a susține]
+  - ['критиковати, критикујем', a critica]
+  - [расправа, dezbatere]
+  - [одлука, decizie]
+  - [споразум, acord]
+exceptions:
+- '**Право** înseamnă „drept” (ce ai voie), „drept” ca știință și „drept înainte”.'
+- '**Странка** este un partid, dar la un avocat sau la ghișeu este „clientul”.'
+typical_errors:
+- wrong: Влада је донела закона.
+  right: Влада је донела закон.
+  why: 'Закон este un lucru: acuzativul este ca nominativul.'
+- wrong: Избори је сутра.
+  right: Избори су сутра.
+  why: Избори are doar plural.
+examples:
+- target: Закон је усвојен већином гласова.
+  translation: Legea a fost adoptată cu majoritate de voturi.
+- target: Грађани захтевају боље услове живота.
+  translation: Cetățenii cer condiții de viață mai bune.
+- target: Министар је поднео оставку после протеста.
+  translation: Ministrul a demisionat după proteste.
+- target: Сви имају право на слободу изражавања.
+  translation: Toți au dreptul la libertatea de exprimare.
+- target: Расправа у скупштини трајала је до поноћи.
+  translation: Dezbaterea din parlament a durat până la miezul nopții.

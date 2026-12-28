@@ -1,0 +1,573 @@
+# Exercices de la règle R12.
+- id: E00456
+  rule_id: R12
+  word_ids: [W0198, W0280, W0068]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Живим у Београду.
+  translation: Locuiesc la Belgrad.
+  prompt: Живим у ___.
+  choices: [Београда, Београду, Београд]
+  accepted_answers: [Београду]
+  explanation: 'Stai acolo, deci locativ: у Београду.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00457
+  rule_id: R12
+  word_ids: [W0201, W0280, W0101]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Идем у школу.
+  translation: Merg la școală.
+  prompt: Идем у ___.
+  choices: [школи, школу, школа]
+  accepted_answers: [школу]
+  explanation: 'Mergi într-acolo, deci acuzativ: у школу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00458
+  rule_id: R12
+  word_ids: [W0001, W0008, W0280, W0119]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Мама је у кухињи.
+  translation: Mama este în bucătărie.
+  prompt: Мама је у ___.
+  choices: [кухињу, кухиња, кухињи]
+  accepted_answers: [кухињи]
+  explanation: 'Este acolo, deci locativ: у кухињи.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00459
+  rule_id: R12
+  word_ids: [W0038, W0008, W0281, W0133]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Она је на послу.
+  translation: Ea este la serviciu.
+  prompt: Она је на ___.
+  choices: [посла, послу, посао]
+  accepted_answers: [послу]
+  explanation: 'Este acolo, deci locativ: на послу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00460
+  rule_id: R12
+  word_ids: [W0213, W0282, W0083]
+  type: choix_multiple
+  instruction: Alege forma potrivită.
+  target: Причамо о филму.
+  translation: Vorbim despre film.
+  prompt: Причамо о ___.
+  choices: [филма, филму, филм]
+  accepted_answers: [филму]
+  explanation: 'О (despre) cere locativul: о филму.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00461
+  rule_id: R12
+  word_ids: [W0117, W0008, W0281, W0134]
+  type: choix_multiple
+  instruction: Alege prepoziția potrivită.
+  target: Књига је на столу.
+  translation: Cartea este pe masă.
+  prompt: Књига је ___ столу.
+  choices: [у, о, на]
+  accepted_answers: [на]
+  explanation: „Pe” se spune на.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00462
+  rule_id: R12
+  word_ids: [W0251, W0152, W0281, W0285]
+  type: phrase_a_trou
+  instruction: Pune факултет la forma potrivită.
+  target: Студенти су на факултету.
+  translation: Studenții sunt la facultate.
+  prompt: Студенти су на ___.
+  accepted_answers: [факултету]
+  explanation: 'Sunt acolo, deci locativ: на факултету.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00463
+  rule_id: R12
+  word_ids: [W0201, W0281, W0284]
+  type: phrase_a_trou
+  instruction: Pune пијаца la forma potrivită.
+  target: Идем на пијацу.
+  translation: Merg la piață.
+  prompt: Идем на ___.
+  accepted_answers: [пијацу]
+  explanation: 'Mergi într-acolo, deci acuzativ: на пијацу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00464
+  rule_id: R12
+  word_ids: [W0165, W0198, W0280, W0287]
+  type: phrase_a_trou
+  instruction: Pune Букурешт la forma potrivită.
+  target: Ана живи у Букурешту.
+  translation: Ana locuiește la București.
+  prompt: Ана живи у ___.
+  accepted_answers: [Букурешту]
+  explanation: 'Locuiește acolo, deci locativ: у Букурешту.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00465
+  rule_id: R12
+  word_ids: [W0215, W0201, W0281, W0286]
+  type: phrase_a_trou
+  instruction: Pune концерт la forma potrivită.
+  target: Увече идемо на концерт.
+  translation: Seara mergem la concert.
+  prompt: Увече идемо на ___.
+  accepted_answers: [концерт]
+  explanation: Acuzativul unui lucru la masculin este ca nominativul.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00466
+  rule_id: R12
+  word_ids: [W0056, W0152, W0280, W0101]
+  type: phrase_a_trou
+  instruction: Pune школа la forma potrivită.
+  target: Деца су у школи.
+  translation: Copiii sunt la școală.
+  prompt: Деца су у ___.
+  accepted_answers: [школи]
+  explanation: 'Sunt acolo, deci locativ: у школи.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00467
+  rule_id: R12
+  word_ids: [W0100, W0117, W0282, W0081]
+  type: phrase_a_trou
+  instruction: Pune музика la forma potrivită.
+  target: Читам књигу о музици.
+  translation: Citesc o carte despre muzică.
+  prompt: Читам књигу о ___.
+  accepted_answers: [музици]
+  explanation: 'Înainte de -и, к devine ц: музици.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00468
+  rule_id: R12
+  word_ids: [W0063, W0280, W0092]
+  type: phrase_a_trou
+  instruction: Completează cu у sau на.
+  target: Радим у болници.
+  translation: Lucrez la spital.
+  prompt: Радим ___ болници.
+  accepted_answers: [у]
+  explanation: Cu болница folosești у.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00469
+  rule_id: R12
+  word_ids: [W0009, W0028, W0198, W0280, W0174]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Sora mea locuiește în România”.
+  target: Моја сестра живи у Румунији.
+  translation: Sora mea locuiește în România.
+  tokens: [Моја, сестра, живи, у, Румунији]
+  accepted_answers: [Моја сестра живи у Румунији., У Румунији живи моја сестра.]
+  explanation: 'Locuiește acolo, deci locativ: у Румунији.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00470
+  rule_id: R12
+  word_ids: [W0225, W0201, W0107, W0283]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Când mergi acasă?”.
+  target: Када идеш кући?
+  translation: Când mergi acasă?
+  tokens: [Када, идеш, кући]
+  accepted_answers: ['Када идеш кући?']
+  explanation: „Merg acasă” este идем кући, fără prepoziție.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00471
+  rule_id: R12
+  word_ids: [W0031, W0201, W0280, W0034, W0032]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Mâine mergem la restaurantul nou”.
+  target: Сутра идемо у нови ресторан.
+  translation: Mâine mergem la restaurantul nou.
+  tokens: [Сутра, идемо, у, нови, ресторан]
+  accepted_answers: [Сутра идемо у нови ресторан., Идемо сутра у нови ресторан., У нови ресторан идемо сутра., Идемо у нови ресторан сутра., Сутра у нови ресторан идемо.]
+  explanation: Mergem într-acolo, deci acuzativ.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00472
+  rule_id: R12
+  word_ids: [W0039, W0213, W0282, W0133]
+  type: remise_en_ordre
+  instruction: Pune cuvintele în ordine ca să spui „Nu vorbesc despre serviciu”.
+  target: Не причам о послу.
+  translation: Nu vorbesc despre serviciu.
+  tokens: [Не, причам, о, послу]
+  accepted_answers: [Не причам о послу., О послу не причам.]
+  explanation: 'О cere locativul: о послу.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00473
+  rule_id: R12
+  word_ids: [W0201, W0107, W0283]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Идем кући.
+  translation: Merg acasă.
+  accepted_answers: [Идем кући., Ја идем кући.]
+  explanation: Când te duci acasă, spui кући; când ești acolo, код куће.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00474
+  rule_id: R12
+  word_ids: [W0198, W0280, W0060, W0067]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Живимо у малом граду.
+  translation: Locuim într-un oraș mic.
+  accepted_answers: [Живимо у малом граду., Ми живимо у малом граду., Живимо у једном малом граду., Ми живимо у једном малом граду.]
+  explanation: 'Și adjectivul trece la locativ: малом граду.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00475
+  rule_id: R12
+  word_ids: [W0037, W0008, W0280, W0130]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Он је у соби.
+  translation: El este în cameră.
+  accepted_answers: [Он је у соби., У соби је.]
+  explanation: 'Este acolo, deci locativ: у соби.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00476
+  rule_id: R12
+  word_ids: [W0228, W0201, W0224]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Куда идеш сада?
+  translation: Unde mergi acum?
+  accepted_answers: ['Куда идеш сада?', 'Куда сада идеш?', 'Где идеш сада?', 'Где сада идеш?', 'Куда ти идеш сада?']
+  explanation: Куда întreabă încotro; în vorbire se aude și где.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00477
+  rule_id: R12
+  word_ids: [W0201, W0281, W0286]
+  type: traduction_source_cible
+  instruction: Tradu în sârbă.
+  target: Идемо на концерт.
+  translation: Mergem la concert.
+  accepted_answers: [Идемо на концерт., Ми идемо на концерт.]
+  explanation: Cu концерт folosești на.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00478
+  rule_id: R12
+  word_ids: [W0080, W0008, W0281, W0134]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Кафа је на столу.
+  translation: Cafeaua este pe masă.
+  accepted_answers: [Cafeaua este pe masă., Cafeaua e pe masă.]
+  explanation: На înseamnă aici „pe”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00479
+  rule_id: R12
+  word_ids: [W0038, W0008, W0281, W0285, W0160, W0037, W0159, W0107]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Она је на факултету, а он је код куће.
+  translation: Ea este la facultate, iar el este acasă.
+  accepted_answers: ['Ea este la facultate, iar el este acasă.', 'Ea e la facultate, iar el e acasă.', 'Ea este la facultate, iar el acasă.', 'Ea e la facultate, iar el acasă.', 'Ea este la facultate, dar
+      el este acasă.', 'Ea e la facultate, dar el e acasă.']
+  explanation: Cu факултет folosești на.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00480
+  rule_id: R12
+  word_ids: [W0085, W0063, W0280, W0287]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: Шта радиш у Букурешту?
+  translation: Ce faci la București?
+  accepted_answers: ['Ce faci la București?', 'Ce faci în București?', 'Ce lucrezi la București?', 'Ce lucrezi în București?']
+  explanation: 'Locativ: у Букурешту.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00481
+  rule_id: R12
+  word_ids: [W0280, W0194, W0201, W0281, W0284]
+  type: traduction_cible_source
+  instruction: Tradu în română.
+  target: У суботу идемо на пијацу.
+  translation: Sâmbătă mergem la piață.
+  accepted_answers: [Sâmbătă mergem la piață., Sâmbăta aceasta mergem la piață., Sâmbăta asta mergem la piață.]
+  explanation: 'У суботу înseamnă „sâmbătă”: ziua stă la acuzativ.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00482
+  rule_id: R12
+  word_ids: [W0005, W0152, W0280, W0101]
+  type: transformation
+  instruction: 'Începe cu Ја сам: ești deja acolo.'
+  target: Ја сам у школи.
+  translation: Eu sunt la școală.
+  prompt: Идем у школу. (Ја сам…)
+  accepted_answers: [Ја сам у школи.]
+  explanation: 'Unde ești? Locativ: у школи.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00483
+  rule_id: R12
+  word_ids: [W0156, W0201, W0281, W0286]
+  type: transformation
+  instruction: 'Începe cu Они иду: sunt pe drum.'
+  target: Они иду на концерт.
+  translation: Ei merg la concert.
+  prompt: Они су на концерту. (Они иду…)
+  accepted_answers: [Они иду на концерт.]
+  explanation: 'Încotro merg? Acuzativ: на концерт.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00484
+  rule_id: R12
+  word_ids: [W0201, W0280, W0068]
+  type: transformation
+  instruction: 'Începe cu Идем: ești pe drum.'
+  target: Идем у Београд.
+  translation: Merg la Belgrad.
+  prompt: Ја сам у Београду. (Идем…)
+  accepted_answers: [Идем у Београд.]
+  explanation: 'Încotro mergi? Acuzativ: у Београд.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00485
+  rule_id: R12
+  word_ids: [W0201, W0280, W0130]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Идем у собу.
+  translation: Merg în cameră.
+  choices: [Идем у собу., Идем у школу., Ја сам у соби.]
+  accepted_answers: [Идем у собу.]
+  explanation: 'У собу: mergi într-acolo; у соби: ești deja acolo.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00486
+  rule_id: R12
+  word_ids: [W0038, W0008, W0281, W0284]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Она је на пијаци.
+  translation: Ea este la piață.
+  choices: [Она иде на пијацу., Он је на факултету., Она је на пијаци.]
+  accepted_answers: [Она је на пијаци.]
+  explanation: 'На пијаци: este acolo.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00487
+  rule_id: R12
+  word_ids: [W0201, W0281, W0285]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Идемо на факултет.
+  translation: Mergem la facultate.
+  choices: [Идемо на концерт., Идемо у болницу., Идемо на факултет.]
+  accepted_answers: [Идемо на факултет.]
+  explanation: Cu факултет folosești на.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00488
+  rule_id: R12
+  word_ids: [W0198, W0280, W0287]
+  type: ecoute_choix
+  instruction: Ascultă, apoi alege ce ai auzit.
+  target: Живе у Букурешту.
+  translation: Ei locuiesc la București.
+  choices: [Живим у Букурешту., Живе у Београду., Живе у Букурешту.]
+  accepted_answers: [Живе у Букурешту.]
+  explanation: Живе este „ei locuiesc”, живим „eu locuiesc”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00489
+  rule_id: R12
+  word_ids: [W0224, W0201, W0107, W0283]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Сада идем кући.
+  translation: Acum merg acasă.
+  accepted_answers: [Сада идем кући.]
+  explanation: Кући se folosește când te duci acasă.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00490
+  rule_id: R12
+  word_ids: [W0156, W0152, W0281, W0286]
+  type: dictee
+  instruction: Ascultă, apoi scrie cu litere chirilice.
+  target: Они су на концерту.
+  translation: Ei sunt la concert.
+  accepted_answers: [Они су на концерту.]
+  explanation: 'Sunt acolo, deci locativ: на концерту.'
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
+- id: E00491
+  rule_id: R12
+  word_ids: [W0213, W0282, W0067]
+  type: lecture_son
+  instruction: Citește, apoi alege sunetul potrivit.
+  target: Причамо о граду.
+  translation: Vorbim despre oraș.
+  choices: [Идемо у град., Причамо о филму., Причамо о граду.]
+  accepted_answers: [Причамо о граду.]
+  explanation: О înseamnă „despre”.
+  status: valide
+  review:
+    lexicon: ok
+    back_translation: non_fait
+    reviewer: ok
+    human: non_fait
