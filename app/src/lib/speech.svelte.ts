@@ -1,10 +1,11 @@
 /**
- * Lecture à voix haute avec la synthèse vocale de l'appareil (Web Speech API).
- * Aucun service externe : sur Android, c'est le moteur de synthèse du téléphone,
- * qui fonctionne hors ligne une fois la voix de la langue installée.
+ * Faire entendre la langue apprise : d'abord l'enregistrement livré avec l'appli (recordings.svelte.ts),
+ * sinon la synthèse vocale de l'appareil (Web Speech API). Aucun service externe.
  * La langue lue est celle du cours ouvert (course.speech_lang, ex. ro-RO).
  */
 import { course, courseNameLower } from './course.svelte';
+import { recordingFor, recordings } from './recordings.svelte';
+import { saveSettings, settings } from './settings.svelte';
 
 export type SpeakResult = 'ok' | 'pas_de_voix' | 'non_disponible';
 
@@ -46,17 +47,62 @@ export function voiceMissing(synth: Pick<SpeechSynthesis, 'getVoices'> | undefin
   return voices.length > 0 && !findVoice(voices);
 }
 
+/** Vrai quand la voix de l'appareil a été essayée sans qu'aucun son ne parte. */
+export const device = $state({ mute: false });
+
+/** Temps laissé à la voix pour commencer, avant de conclure qu'elle est muette. */
+export const START_TIMEOUT_MS = 3000;
+
+/** Ce texte peut-il s'entendre ici ? Un enregistrement suffit ; sinon il faut une voix qui marche. */
+export function canHear(text: string): boolean {
+  if (settings.readInstead) return false;
+  return recordingFor(text) !== null || (speechSupported() && !device.mute && !voiceMissing());
+}
+
+export function noSoundHelp(): string {
+  if (Object.keys(recordings.files).length > 0) {
+    return 'Monte le volume « multimédia » du téléphone (pas celui de la sonnerie), puis touche « Réessayer le son ».';
+  }
+  return speechSupported()
+    ? noVoiceHelp()
+    : "Cette fenêtre ne sait pas lire à voix haute. Ouvre l'appli dans Chrome pour entendre les mots.";
+}
+
 let noticeShown = false;
 
+function warn(auto: boolean) {
+  if (!auto || !noticeShown) speechNotice.text = noVoiceHelp();
+  noticeShown = true;
+}
+
+let player: HTMLAudioElement | undefined;
+
 /**
- * Lit `text` dans la langue du cours. Avec `auto` (lecture automatique), le message « pas de voix »
- * ne s'affiche qu'une fois, pour ne pas revenir à chaque exercice.
+ * Fait entendre `text` : l'enregistrement livré avec l'appli s'il existe, sinon la voix de l'appareil.
+ * Avec `auto` (lecture automatique), un avertissement ne s'affiche qu'une fois.
  */
 export function speak(
   text: string,
   synth: SpeechSynthesis | undefined = globalThis.speechSynthesis,
   { auto = false }: { auto?: boolean } = {},
 ): SpeakResult {
+  const url = recordingFor(cleanForSpeech(text));
+  if (url && typeof Audio !== 'undefined') {
+    synth?.cancel();
+    player ??= new Audio();
+    player.pause();
+    player.src = url;
+    player.play().catch((e: unknown) => {
+      // NotAllowedError : lecture automatique refusée ; AbortError : un autre son a pris la place. Le bouton marche.
+      const name = (e as { name?: string })?.name;
+      if (name !== 'NotAllowedError' && name !== 'AbortError') speakWithDevice(text, synth, auto);
+    });
+    return 'ok';
+  }
+  return speakWithDevice(text, synth, auto);
+}
+
+function speakWithDevice(text: string, synth: SpeechSynthesis | undefined, auto: boolean): SpeakResult {
   if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return 'non_disponible';
   const spoken = cleanForSpeech(text);
   if (!spoken) return 'ok';
@@ -64,8 +110,8 @@ export function speak(
   const voice = findVoice(voices);
   // Liste de voix connue mais sans la langue du cours : mieux vaut prévenir que lire avec une voix française.
   if (voices.length > 0 && !voice) {
-    if (!auto || !noticeShown) speechNotice.text = noVoiceHelp();
-    noticeShown = true;
+    device.mute = true;
+    warn(auto);
     return 'pas_de_voix';
   }
   const u = new SpeechSynthesisUtterance(spoken);
@@ -78,9 +124,47 @@ export function speak(
     }
   }
   u.rate = 0.85; // un peu plus lent, pour des apprenants
+  watch(u, auto);
   synth.cancel();
   synth.speak(u);
   return 'ok';
+}
+
+let timer: ReturnType<typeof setTimeout> | undefined;
+
+/** Une voix peut être annoncée par l'appareil sans être installée : rien ne sort, et rien ne le dit. On le repère. */
+function watch(u: SpeechSynthesisUtterance, auto: boolean) {
+  const silent = () => {
+    device.mute = true;
+    warn(auto);
+  };
+  clearTimeout(timer); // une seule lecture à la fois : la précédente est annulée
+  timer = setTimeout(silent, START_TIMEOUT_MS);
+  u.onstart = () => {
+    clearTimeout(timer);
+    device.mute = false;
+  };
+  u.onend = () => clearTimeout(timer);
+  u.onerror = (e) => {
+    clearTimeout(timer);
+    // interrompue par une autre lecture, ou lecture automatique refusée : ce n'est pas une panne
+    if (!['interrupted', 'canceled', 'not-allowed'].includes(e.error)) silent();
+  };
+}
+
+/** « Je n'entends rien » : on passe à la lecture en lettres latines, et on dit quoi faire. */
+export function reportNoSound() {
+  settings.readInstead = true;
+  saveSettings();
+  speechNotice.text = noSoundHelp();
+}
+
+/** Réessayer le son après une panne ou un « Je n'entends rien ». */
+export function retrySound() {
+  settings.readInstead = false;
+  saveSettings();
+  device.mute = false;
+  speechNotice.text = '';
 }
 
 // Certains navigateurs chargent la liste des voix plus tard.

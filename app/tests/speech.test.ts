@@ -1,11 +1,18 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ROMANIAN, setCourse } from '../src/lib/course.svelte';
-import { cleanForSpeech, findVoice, speak, speechNotice, voiceMissing } from '../src/lib/speech.svelte';
+import { loadRecordings, recordingFor, recordings, soundKey } from '../src/lib/recordings.svelte';
+import { settings } from '../src/lib/settings.svelte';
+import {
+  START_TIMEOUT_MS, canHear, cleanForSpeech, device, findVoice, reportNoSound, retrySound, speak, speechNotice, voiceMissing,
+} from '../src/lib/speech.svelte';
 
 class FakeUtterance {
   lang = '';
   voice: unknown = null;
   rate = 1;
+  onstart?: () => void;
+  onend?: () => void;
+  onerror?: (e: { error: string }) => void;
   constructor(public text: string) {}
 }
 
@@ -22,8 +29,12 @@ function synth(voices: SpeechSynthesisVoice[]) {
 beforeEach(() => {
   vi.stubGlobal('SpeechSynthesisUtterance', FakeUtterance);
   speechNotice.text = '';
+  vi.useFakeTimers();
 });
 afterEach(() => {
+  vi.useRealTimers();
+  retrySound();
+  recordings.files = {};
   vi.unstubAllGlobals();
   setCourse(ROMANIAN);
 });
@@ -105,5 +116,94 @@ describe('lecture automatique', () => {
     speechNotice.text = '';
     speak('Casa', s, { auto: true });
     expect(speechNotice.text).toBe('');
+  });
+});
+
+describe('voix muette', () => {
+  const said = (s: ReturnType<typeof synth>, i = 0) => s.speak.mock.calls[i][0] as FakeUtterance;
+
+  it("prévient si rien ne sort : voix annoncée par le téléphone mais pas installée", () => {
+    speak('Casa', synth([voice('ro-RO')]));
+    expect(speechNotice.text).toBe('');
+    vi.advanceTimersByTime(START_TIMEOUT_MS);
+    expect(device.mute).toBe(true);
+    expect(speechNotice.text).toContain('Installer des données vocales');
+  });
+
+  it('ne dit rien quand la voix commence', () => {
+    const s = synth([voice('ro-RO')]);
+    speak('Casa', s);
+    said(s).onstart!();
+    vi.advanceTimersByTime(START_TIMEOUT_MS * 2);
+    expect(device.mute).toBe(false);
+    expect(speechNotice.text).toBe('');
+  });
+
+  it('une lecture coupée par la suivante n’est pas une panne, une erreur de synthèse si', () => {
+    const s = synth([voice('ro-RO')]);
+    speak('Casa', s);
+    speak('Masa', s);
+    said(s, 0).onerror!({ error: 'interrupted' });
+    expect(device.mute).toBe(false);
+    said(s, 1).onerror!({ error: 'language-unavailable' });
+    expect(device.mute).toBe(true);
+  });
+
+  it('« Je n’entends rien » montre la lecture ; « Réessayer » revient au son', () => {
+    vi.stubGlobal('speechSynthesis', synth([voice('ro-RO')]));
+    expect(canHear('Casa')).toBe(true);
+    reportNoSound();
+    expect(settings.readInstead).toBe(true);
+    expect(canHear('Casa')).toBe(false);
+    expect(speechNotice.text).not.toBe('');
+    retrySound();
+    expect(canHear('Casa')).toBe(true);
+  });
+
+  it('sans synthèse vocale (fenêtre intégrée à une autre appli), conseille Chrome', () => {
+    expect(canHear('Casa')).toBe(false);
+    reportNoSound();
+    expect(speechNotice.text).toContain('Chrome');
+  });
+});
+
+describe('enregistrements livrés avec l’appli', () => {
+  class FakeAudio {
+    static last: FakeAudio;
+    static fail: string | null = null;
+    src = '';
+    pause = vi.fn();
+    play = vi.fn(() => (FakeAudio.fail ? Promise.reject({ name: FakeAudio.fail }) : Promise.resolve()));
+    constructor() {
+      FakeAudio.last = this;
+    }
+  }
+
+  it('une même clé pour « Мама је ту. » et « мама је ту »', () => {
+    expect(soundKey('Мама  је ту.')).toBe('мама је ту');
+    expect(soundKey('Ко је то?')).toBe('ко је то?');
+  });
+
+  it('lit l’enregistrement, même sur un appareil sans aucune voix', async () => {
+    await loadRecordings((async () => ({ ok: true, json: async () => ({ мама: 'a.mp3' }) })) as unknown as typeof fetch);
+    vi.stubGlobal('Audio', FakeAudio);
+    expect(canHear('Мама!')).toBe(true);
+    expect(speak('Мама!', undefined)).toBe('ok');
+    expect(FakeAudio.last.src).toContain('audio/a.mp3');
+    expect(recordingFor('тата')).toBeNull();
+  });
+
+  it('si le fichier ne se lit pas, la voix de l’appareil prend le relais', async () => {
+    recordings.files = { мама: 'a.mp3' };
+    vi.stubGlobal('Audio', FakeAudio);
+    FakeAudio.last.play.mockImplementation(() => Promise.reject({ name: 'NotSupportedError' }));
+    const s = synth([voice('ro-RO')]);
+    speak('мама', s);
+    await vi.waitFor(() => expect(s.speak).toHaveBeenCalled());
+  });
+
+  it('sans fichier d’enregistrements, rien ne change', async () => {
+    await loadRecordings((async () => ({ ok: false })) as unknown as typeof fetch);
+    expect(recordingFor('мама')).toBeNull();
   });
 });

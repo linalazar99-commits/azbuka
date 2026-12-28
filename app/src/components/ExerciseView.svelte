@@ -5,7 +5,7 @@
   import type { Exercise, Word } from '../lib/content/types';
   import { shuffle } from '../lib/session';
   import { settings } from '../lib/settings.svelte';
-  import { speak, speechSupported, voiceMissing } from '../lib/speech.svelte';
+  import { canHear, reportNoSound, retrySound, speak, speechSupported } from '../lib/speech.svelte';
   import { transliterate } from '../lib/translit';
   import Speak from './Speak.svelte';
   import TextAnswer from './TextAnswer.svelte';
@@ -44,17 +44,16 @@
   const heard = $derived(exercise.type === 'ecoute_choix' || exercise.type === 'dictee');
   const isSound = $derived(heard || exercise.type === 'lecture_son');
   /** Pas de son sur cet appareil : la lecture en lettres latines remplace la voix (sans compter comme une aide). */
-  let silent = $state(!speechSupported());
+  const silent = $derived(!canHear(exercise.target));
   const showReading = $derived(silent || showHelp);
 
   function play(sound: string, auto = false) {
-    if (speak(sound, undefined, { auto }) !== 'ok') silent = true;
+    speak(sound, undefined, { auto });
   }
 
   onMount(() => {
-    if (heard && settings.autoSpeak && !silent) play(exercise.target, true);
-    // « Son 1, Son 2… » muets : montrer tout de suite leur lecture, sans attendre un premier appui
-    if (exercise.type === 'lecture_son' && voiceMissing()) silent = true;
+    // sans voix, l'essai affiche une fois comment en installer une ; pas après un « Je n'entends rien »
+    if (heard && settings.autoSpeak && !settings.readInstead) play(exercise.target, true);
   });
 
   function submit(answer: string) {
@@ -98,7 +97,14 @@
     <p class="phrase ro mot" lang={course.language}>{exercise.target}</p>
   {/if}
   {#if isSound && silent}
-    <p class="muted petit sans-voix">Pas de voix sur cet appareil : le son est remplacé par sa lecture en lettres latines.</p>
+    <p class="muted petit sans-voix">
+      Pas de son ici : il est remplacé par sa lecture en lettres latines.
+      {#if speechSupported() || settings.readInstead}
+        <button type="button" class="lien" onclick={() => { retrySound(); play(exercise.target); }}>Réessayer le son</button>
+      {:else}
+        Ouvre l'appli dans Chrome pour entendre les mots.
+      {/if}
+    </p>
   {/if}
 
   {#if exercise.type === 'lecture_son'}
@@ -194,6 +200,7 @@
       <button type="button" class="discret" aria-expanded={showHelp} onclick={toggleHelp}>
         {showHelp ? 'Cacher l’aide' : 'Aide : lecture en lettres latines'}
       </button>
+      <button type="button" class="discret" onclick={reportNoSound}>Je n'entends rien</button>
       {#if showHelp}<p class="muted petit">Cette réponse comptera comme aidée.</p>{/if}
     </div>
   {:else if helpWords.length && !locked && !isSound}

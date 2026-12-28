@@ -31,7 +31,7 @@ export default defineConfig({
       },
       workbox: {
         // Tout ce qu'il faut pour fonctionner sans réseau, contenu compris.
-        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest,mp3}'],
         // La page de relecture n'est pas utile hors ligne.
         globIgnores: ['relecture/**'],
         navigateFallbackDenylist: [/\/relecture\//],

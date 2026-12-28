@@ -1,9 +1,10 @@
 <script lang="ts">
   /** Petit bouton « écouter » pour un texte dans la langue apprise. Caché si l'appareil ne sait pas lire. */
-  import { speak, speechSupported } from '../lib/speech.svelte';
+  import { recordingFor } from '../lib/recordings.svelte';
+  import { cleanForSpeech, speak, speechSupported } from '../lib/speech.svelte';
 
   let { text, label = 'Écouter', compact = false }: { text: string; label?: string; compact?: boolean } = $props();
-  const supported = speechSupported();
+  const supported = $derived(recordingFor(cleanForSpeech(text)) !== null || speechSupported());
 </script>
 
 {#if supported}

@@ -10,9 +10,10 @@
   import Feedback from './Feedback.svelte';
   import Week from './Week.svelte';
   import { saveSettings, settings } from '../lib/settings.svelte';
+  import { recordings } from '../lib/recordings.svelte';
   import { speechSupported } from '../lib/speech.svelte';
 
-  const canSpeak = speechSupported();
+  const canSpeak = $derived(speechSupported() || Object.keys(recordings.files).length > 0);
 
   let {
     build,

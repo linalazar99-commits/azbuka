@@ -25,7 +25,7 @@ Lexique de référence (`lexicon.py --fetch`, non commité, vérifié par emprei
 
 ## Appli
 
-- **Types sonores** : `ecoute_choix` (entendre, choisir le mot écrit), `lecture_son` (lire, choisir le son), `dictee` (entendre, écrire avec le clavier cyrillique, limité aux lettres déjà vues). Voix de l'appareil (Web Speech API, `sr-RS`) ; sans voix serbe, la lecture en lettres latines la remplace.
+- **Types sonores** : `ecoute_choix` (entendre, choisir le mot écrit), `lecture_son` (lire, choisir le son), `dictee` (entendre, écrire avec le clavier cyrillique, limité aux lettres déjà vues). Le son vient d'abord d'un enregistrement livré avec l'appli (`app/public/audio/`, fabriqué par `pipeline/audio.py`), sinon de la voix de l'appareil (Web Speech API, `sr-RS`). Si rien ne sort en 3 secondes, ou après « Je n'entends rien », la lecture en lettres latines remplace le son.
 - **Correction** : casse et ponctuation ignorées, diacritiques roumains oubliés tolérés avec un avertissement, variantes dans `accepted_answers`.
 - **Progression** : base IndexedDB `azbuka-progress`, séparée du contenu ; réglages dans `localStorage` (`azbuka-…`). Accès par l'interface `ProgressStore` seulement. Export et import en JSON.
 - **Révisions** : FSRS, par un autre exercice de la même leçon.

@@ -8,6 +8,7 @@
   import Stats from './components/Stats.svelte';
   import type { ContentBundle, CoursesIndex, Rule } from './lib/content/types';
   import { CURRENT_COURSE_KEY, loadContent, loadIndex, pickCourse } from './lib/content/load';
+  import { loadRecordings } from './lib/recordings.svelte';
   import { setCourse } from './lib/course.svelte';
   import { downloadExport, needsExportReminder } from './lib/backup';
   import { buildDailySession, buildReviewSession, buildRuleSession } from './lib/session';
@@ -112,7 +113,8 @@
     history.replaceState({ view: { name: 'accueil' }, depth: 0 } satisfies NavState, '');
     window.addEventListener('popstate', onPopState);
     try {
-      courses = (await loadIndex()).courses;
+      const [index] = await Promise.all([loadIndex(), loadRecordings()]);
+      courses = index.courses;
       await openCourse(localStorage.getItem(CURRENT_COURSE_KEY));
       await loadProfiles(localStorage.getItem(CURRENT_PROFILE_KEY));
       void requestPersistentStorage();

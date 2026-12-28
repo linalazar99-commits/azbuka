@@ -107,6 +107,7 @@ Plus tard, en option : sauvegarde automatique vers le serveur de l'utilisateur.
 - Validation du contenu : `python3 pipeline/validate.py` (`--write` pour enregistrer les résultats et les statuts)
 - Ajout d'exercices depuis un brouillon : `python3 pipeline/add_exercises.py brouillon.yaml --lang sr`
 - Retours du relecteur humain : `python3 pipeline/apply_review.py retours.json`
+- Enregistrements : `python3 pipeline/audio.py --list`, puis `--generate --engine <RHVoice-test>` (voix Dragana, CC0)
 - Tests de l'appli : `cd app && npm test` et `npm run check`
 
 ## Où en est le cours
