@@ -7,7 +7,7 @@ Deux parties séparées, liées par un contrat (`schemas/*.schema.json`).
 
 ```
 content/sr/        langue.yaml, words.yaml, glossaire.yaml, rules/, exercises/, texts/, registre_ids.json, lexique_homographes.yaml
-pipeline/          build.py, validate.py, add_exercises.py, review_page.py, apply_review.py, back_translate.py, lexicon.py
+pipeline/          build.py, validate.py, add_exercises.py, review_page.py, apply_review.py, back_translate.py, lexicon.py, audio.py, single_file.py
 pipeline/langs/    lexique.py (outils communs), generic.py (valeurs par défaut), sr/ (contrôles du serbe)
 schemas/           formats du contenu et de la sauvegarde
 app/src/           écrans (components/) et logique (lib/)

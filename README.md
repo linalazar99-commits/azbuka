@@ -15,6 +15,15 @@ pip install -r pipeline/requirements.txt
 cd app && npm install && npm run dev
 ```
 
+## Tout dans un seul fichier (ordinateur)
+
+```bash
+cd app && BASE_PATH=./ npm run build && cd ..
+python3 pipeline/single_file.py app/dist Azbuka.html
+```
+
+`Azbuka.html` (environ 63 Mo, sons compris) s'ouvre d'un double-clic, sans réseau ni installation. La progression reste dans le navigateur, liée à ce fichier : ne pas le déplacer ni le renommer, et exporter une sauvegarde de temps en temps. Essayé avec Chromium seulement. Sur téléphone, passer par l'adresse GitHub Pages : un fichier local n'y garde pas toujours la progression.
+
 ## Tests
 
 ```bash
